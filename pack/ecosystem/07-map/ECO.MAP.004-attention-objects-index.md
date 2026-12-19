@@ -12,10 +12,10 @@ related:
 s2r_families:
 - F0
 status: draft
-summary: A one-page guide for anyone responsible for a Work Product. It lists the
-  object types used to describe ecosystem systems, the authoritative registry for
-  each type, its identifier format, who maintains it, and how to add an entry. It
-  also shows where each system is described.
+summary: A single page for anyone responsible for a Work Product. It lists the object
+  types used to describe ecosystem systems, the authoritative registry for each type,
+  its identifier format, who maintains it, and how to add an entry. It also shows
+  where to find each system description.
 type: map
 updated: 2026-12-18
 ---
@@ -24,9 +24,9 @@ updated: 2026-12-18
 
 # [ECO.MAP.004] Attention Objects Index
 
-**Who this is for:** anyone responsible for a Work Product, and the AI agent that checks their work. **Question it answers:** what should I call the thing I am working with, where is it already recorded, and how do I add something new without creating my own vocabulary? **What you will not find here:** the entries themselves. The index only shows where to find them. ECO.ARCH.003 specifies what each work item must record in the system descriptions.
+**Who it is for:** anyone responsible for a Work Product and the AI agent that checks it. **What question it answers:** what should I call the object I am working with, where is it already recorded, and how do I add a new one without creating my own vocabulary? **What not to look for here:** the entries themselves. The index only shows where to find them. ECO.ARCH.003 defines what each work item must record in the system descriptions.
 
-The index does not introduce new concepts. If an object type is missing, do not create a new registry. Ask the index owner.
+The index does not introduce new concepts. If an object type is missing, do not create a registry. Ask the index owner.
 
 <details open><!-- fold -->
 <summary>
@@ -36,24 +36,24 @@ The index does not introduce new concepts. If an object type is missing, do not 
 
 </summary>
 
-| Object type | Kind (from the Concept and Kind Registry; “not established” means the term is absent from the registry) | Authoritative registry | Identifier | Who maintains it | How to add an entry |
+| Object type | Kind (according to the concept and kind registry; “not established” means the term does not appear in the registry) | Authoritative registry | Identifier | Who maintains it | How to add an entry |
 |---|---|---|---|---|---|
-| System | system | For the Platform and IWE, see DP.ARCH.001 §2 for boundaries, what does not count as a system, and the “Systems, Releases, and Release Owners” table, the single list of systems for Document 4. For ecosystem-level systems, see §2 below. | Name from the list (a permanent code remains an open question in ECO.ARCH.003) | — | Propose a row with the kind and boundary. The pilot decides disputed boundaries. |
-| Functional Subsystem | system (functional decomposition) | For the Platform, see the digital platform Pack’s [architecture-registry/](https://github.com/aisystant/PACK-digital-platform/tree/main/pack/digital-platform/architecture-registry) (readable copy: [architecture-registry.md](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/architecture-registry.md)), file subsystems.yaml. DP.ARCH.001 §4.1 draws its rows and the “Modules” column from that file. The section owner writes “What it does for the whole” by hand. For IWE, see DP.ARCH.001 §4.2 until the entries move to the registry. | Name based on the function (for example, “Knowledge Router”) and a permanent registry key | Owner of the relevant section | Send the request to the owner of the Platform or IWE section, as appropriate. The section owner updates the registry. For IWE, the owner first checks existing functions against DP.ARCH.001 §16. |
-| Module | system (structural decomposition) | For the Platform, see the digital platform Pack’s [architecture-registry/](https://github.com/aisystant/PACK-digital-platform/tree/main/pack/digital-platform/architecture-registry) (readable copy: [architecture-registry.md](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/architecture-registry.md)), files modules.yaml and environment.yaml (environment systems). For IWE, see DP.ARCH.001 §5.2 and §5.4. The tables in DP.ARCH.001 §5.1 and §5.3 are still maintained by hand. | Name of the program, service, or database | Owner of the relevant section | Send the request to the owner of the Platform or IWE section, as appropriate. The section owner updates the registry. |
-| Deployment placement | not established | For the Platform, see the digital platform Pack’s [architecture-registry/](https://github.com/aisystant/PACK-digital-platform/tree/main/pack/digital-platform/architecture-registry) (readable copy: [architecture-registry.md](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/architecture-registry.md)). Sites are in environment.yaml, and the “hosted on” relation is in links.yaml. For IWE, see DP.ARCH.001 §6.2. The table in DP.ARCH.001 §6.1 is still maintained by hand. | Site name | Owner of the relevant section | Send the request to the owner of the Platform or IWE section, as appropriate. The section owner updates the registry. |
-| “Subsystem → Module” or “Need → Subsystem → Module” mapping | not established | For the Platform’s “Subsystem → Module” mapping, see the “runs on” relation in links.yaml in the digital platform Pack’s [architecture-registry/](https://github.com/aisystant/PACK-digital-platform/tree/main/pack/digital-platform/architecture-registry) (readable copy: [architecture-registry.md](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/architecture-registry.md)). DP.ARCH.001 §4.1 and §11.1a show generated views. For IWE, see DP.ARCH.001 §11.1. For “Need → Subsystem → Module,” see DP.ARCH.001 §11.2. | Pair of names | Owner of the relevant section | Send the request to the owner of the Platform or IWE section, as appropriate. The section owner updates the registry. The program updates the views between the build markers. |
-| Role | role (type: a class of systems grouped by their contribution to the work); a role description is a description | DP.ROLE.001 and DP.ROLE.* descriptions (Platform and IWE); ECO.ROLE.001 (ecosystem) | DP.ROLE.NNN, ECO.ROLE.NNN | — | Add a role description to the Pack using neighboring entries as examples. |
-| Need | description | Document 2 (DP.MAP.005, ECO.MAP.003) | Need number | — | Submit a request. |
-| Promise | description | DP.SC.* (Platform Pack, section 08-service-clauses), ECO.SC.* (ecosystem Pack) | DP.SC.NNN, ECO.SC.NNN | The Promise Holder named in the promise | The Promise Holder writes the text. The maintainer of the Needs list links it to the Need. |
-| Change | description (a visible change to a system) | Document 4, “Status by Need”; its working records map each code to its Work Product. | Ts&lt;Need number&gt;-&lt;sequence number&gt; | The list maintainer maintains the list; the Work Product owner maintains the wording. | Submit a request. |
-| Result kind | not established | Result Kind Registry (Platform Pack, result-kinds-registry.yaml) | Kind name | Registry owner | Add a new kind only if it has a recognition rule and a way to verify it. |
-| Word kind | not established | Concept and Kind Registry (Platform Pack, concept-kinds-registry.yaml) | Word | Registry owner | If a word is absent from the registry, its kind is not established. The pilot decides whether to add a new word. |
-| Assertion, observation result, reconciliation result, Identifier Map (twin records; a twin object takes the kind of its subject) | not established | ECO.ARCH.002 §4. See ECO.ARCH.002 §3 for who maintains each subject registry. No maintainers are assigned yet. | As specified by the subject registry | Role that maintains the subject registry | Follow ECO.ARCH.002 §6. |
-| Characteristic | characteristic | DP.CHR.001 (Platform Pack) | DP.CHR.001.N | — | Add a row to DP.CHR.001. |
-| MCP server instructions for an AI client | description | The system description does not yet have a dedicated place for these instructions in DP.ARCH.001 §7. For now, see the Pack and the Method Library Repository. | — | Open Promise Holder | Open question: add a section in DP.ARCH.001 §7. |
-| Work Product and Phase | Work Product: not established; Phase: work plan | Work Product Registry and Work Product Cards in the author’s Strategizing Repository | WP-N, Phase N | Author | Follow the Opening protocol to create a Work Product. Use the next available number for a new Phase. |
-| Given–When–Then Check Scenario | not established | In the promise it checks. There is no separate registry. | Promise number and scenario number within the promise | Promise Holder | Add the scenario to the promise. |
+| System | system | Platform and IWE: DP.ARCH.001 §2 covers boundaries and what does not count as a system. Its “Systems, Releases, and Release Owners” table is the single list of systems for document 4. Ecosystem level: §2 below. | Name from the list. A permanent code remains an open question in ECO.ARCH.003. | The maintainers of this pack | Propose a row with the kind and boundary. The pilot resolves boundary disputes. |
+| Functional Subsystem | system (functional decomposition) | Platform: architecture registries in the digital platform pack, [architecture-registry/](https://github.com/aisystant/PACK-digital-platform/tree/main/pack/digital-platform/architecture-registry) (readable copy: [architecture-registry.md](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/architecture-registry.md)), file subsystems.yaml. DP.ARCH.001 §4.1 takes its rows and “Modules” column from this file. The “Contribution to the whole” column is maintained manually. IWE: DP.ARCH.001 §4.2 until the entries move to the registries. | Name based on the function (“Knowledge Router”), plus a permanent key in the registry | The maintainers of this pack | Send requests to the maintainers of this pack. The owner of the relevant section updates the registry. For IWE, the owner first checks the existing functions in DP.ARCH.001 §16. |
+| Module | system (structural decomposition) | Platform: architecture registries in the digital platform pack, [architecture-registry/](https://github.com/aisystant/PACK-digital-platform/tree/main/pack/digital-platform/architecture-registry) (readable copy: [architecture-registry.md](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/architecture-registry.md)), files modules.yaml and environment.yaml (systems in the environment). IWE: DP.ARCH.001 §5.2 and §5.4. DP.ARCH.001 §5.1 and §5.3 still use manually maintained tables. | Name of the program, service, or database | The maintainers of this pack | Send requests to the maintainers of this pack. The owner of the relevant section updates the registry. |
+| Placement | not established | Platform: architecture registries in the digital platform pack, [architecture-registry/](https://github.com/aisystant/PACK-digital-platform/tree/main/pack/digital-platform/architecture-registry) (readable copy: [architecture-registry.md](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/architecture-registry.md)). Hosting sites appear in environment.yaml, and the “hosted on” relationship appears in links.yaml. IWE: DP.ARCH.001 §6.2. DP.ARCH.001 §6.1 still uses a manually maintained table. | Hosting site name | The maintainers of this pack | Send requests to the maintainers of this pack. The owner of the relevant section updates the registry. |
+| “Subsystem → Module” and “Need → Subsystem → Module” mappings | not established | Platform “Subsystem → Module”: architecture registries in the digital platform pack, [architecture-registry/](https://github.com/aisystant/PACK-digital-platform/tree/main/pack/digital-platform/architecture-registry) (readable copy: [architecture-registry.md](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/architecture-registry.md)). The “runs on” relationship appears in links.yaml. DP.ARCH.001 §4.1 and §11.1a show generated views. IWE: DP.ARCH.001 §11.1. “Need → Subsystem → Module”: DP.ARCH.001 §11.2. | Pair of names | The maintainers of this pack | Send requests to the maintainers of this pack. The owner of the relevant section updates the registry. The program updates the views between the build markers. |
+| Role | role (a class of systems grouped by their contribution to a work item); a role description is a description | DP.ROLE.001 and the DP.ROLE.* descriptions (Platform and IWE); ECO.ROLE.001 (ecosystem) | DP.ROLE.NNN, ECO.ROLE.NNN | The maintainers of this pack | Add a role description to the pack using the neighboring entries as examples. |
+| Need | description | Document 2 (DP.MAP.005, ECO.MAP.003) | Need number | The maintainers of this pack | Send a request to the maintainers of this pack. |
+| Promise | description | DP.SC.* (platform pack, section 08-service-clauses), ECO.SC.* (ecosystem pack) | DP.SC.NNN, ECO.SC.NNN | The maintainer named in the promise | The promise owner writes the text. The maintainers of this pack link it to the Need. |
+| Change | description (a visible change to a system) | Document 4, “Status by Need” | Ts&lt;Need number&gt;-&lt;sequence number&gt; | The maintainers of this pack maintain the list. The owner of the change maintains its wording. | Send a request to the maintainers of this pack. |
+| Result Kind | not established | Result kind registry (platform pack, result-kinds-registry.yaml) | Kind name | The registry owner | Add a new kind only if it has a recognition rule and a way to verify it. |
+| Term Kind | not established | Concept and kind registry (platform pack, concept-kinds-registry.yaml) | Term | The registry owner | If the term is not in the registry, its kind is not established. The pilot decides whether to add a new term. |
+| Assertion, Observation Result, Reconciliation Result, Identifier Map (digital twin records; a digital twin object has the same kind as its subject) | not established | ECO.ARCH.002 §4. See ECO.ARCH.002 §3 for ownership of subject registries. No owners are assigned yet. | As defined in the subject registry | The role that maintains the subject registry | Follow ECO.ARCH.002 §6. |
+| Characteristic | characteristic | DP.CHR.001 (platform pack) | DP.CHR.001.N | The maintainers of this pack | Add a row to DP.CHR.001. |
+| MCP server instructions for the client AI | description | The system description has no place for these instructions yet. DP.ARCH.001 §7 does not set one aside. The instructions currently appear in the pack and the Method Library repository. | — | The Open promise owner | Open question: whether to add a section in DP.ARCH.001 §7. |
+| Work Product and Phase | Work Product: not established; Phase: work plan | Work Product registry and Work Product cards in the author’s strategizing repository | WP-N, Phase N | The author | Follow the Opening protocol to create a Work Product. Use the next available number for a new Phase. |
+| Given–When–Then Verification Scenario | not established | The promise that the scenario verifies. There is no separate registry. | Promise number and scenario number within that promise | The promise owner | Add the scenario to the promise. |
 
 </details><!-- /fold -->
 
@@ -63,48 +63,44 @@ The index does not introduce new concepts. If an object type is missing, do not 
 
 ## 2. Systems and their descriptions
 
-</summary>
-
-This section lists the systems that work items link to (ECO.ARCH.003 §3). The first table lists ecosystem-level systems. The second lists the systems that appear in the “System” column of Document 4.
+This section lists the systems to which work items link (ECO.ARCH.003 §3). The first table lists ecosystem-level systems. The second lists the systems used in the “System” column of document 4.
 
 | System | Where to find the description | Who maintains the description | Description status |
 |---|---|---|---|
-| Intelligence Development Ecosystem | ECO.ARCH.001, ECO.CONCEPT.001 | — | The breakdown by type remains open. |
-| Platform | DP.ARCH.001 (§4.1, §5.1, §6.1). Names and relations are in the digital platform Pack’s architecture registries. | — | Both decompositions and deployment placement are documented. |
-| IWE (a person’s instance) | DP.ARCH.001 (§4.2, §5.2, §6.2) | — | Both decompositions and deployment placement are documented. §5.2 and §6.2 do not describe the author’s IWE Modules on the tsekh-1 server (Workshop). They describe the server only as a Platform site. |
-| Iron Man (a person and their IWE) | DP.ARCH.001 §2; see the boundary below. | — | Boundary only. |
-| Person | See DP.ARCH.003 for the state store. This model does not describe the person. See the boundary below. | — | Boundary only. |
-| Aisystant Corp | No description. See the boundary below. | The pilot’s decision of 2 December 2026 covers boundary maintenance only. The full description waits until work on organization twins resumes (ECO.ARCH.002 §3). | Boundary only. The instance boundary for the twin remains undefined (ECO.ARCH.002 §3). |
-| Community of Engineer-Managers | The Community of Engineer-Managers pack (not published in English). See the boundary below. | The pilot’s decision of 2 December 2026 covers boundary maintenance only. The full description waits until work on organization twins resumes (ECO.ARCH.002 §3). | Boundary only. The instance boundary for the twin remains undefined (ECO.ARCH.002 §3). |
-| Participant Community | ECO.ARCH.001 §1; see the boundary below. | — | Boundary only. |
-| Piano practice tool | Work Product Card | Work Product owner | Personal system of the author, not tracked by the Platform. The owner develops the description as work progresses. |
-| Payment channel through an Armenian sole proprietorship | Work Product Card | Work Product owner | Personal system of the author, not tracked by the Platform. The owner develops the description as work progresses. |
+| Intelligence Development Ecosystem | ECO.ARCH.001, ECO.CONCEPT.001 | The maintainers of this pack | The breakdown by type remains open. |
+| Platform | DP.ARCH.001 (§4.1, §5.1, §6.1). See the architecture registries in the digital platform pack for names and relationships. | The maintainers of this pack | Both decompositions and the placement are documented. |
+| IWE (a person’s instance) | DP.ARCH.001 (§4.2, §5.2, §6.2) | The maintainers of this pack | Both decompositions and the placement are documented. Sections 5.2 and 6.2 do not describe the author’s IWE modules running on the author’s server. They describe the server only as a platform hosting site. |
+| Iron Human (a person and their IWE) | DP.ARCH.001 §2. See the boundary below. | The maintainers of this pack | Boundary only. |
+| Person | DP.ARCH.003 describes the state store. This model does not describe the person. See the boundary below. | The maintainers of this pack (the person’s digital twin) | Boundary only. |
+| Aisystant Corp | No description. See the boundary below. | The maintainers of this pack. On 2 December 2026, the pilot assigned them responsibility for the boundary and deferred the full description until work on organizational digital twins resumes (ECO.ARCH.002 §3). | Boundary only. The instance boundary for the digital twin remains undefined (ECO.ARCH.002 §3). |
+| Community of Engineer-Managers | The Community of Engineer-Managers pack (not published in English). See the boundary below. | The maintainers of this pack. On 2 December 2026, the pilot assigned them responsibility for the boundary and deferred the full description until work on organizational digital twins resumes (ECO.ARCH.002 §3). | Boundary only. The instance boundary for the digital twin remains undefined (ECO.ARCH.002 §3). |
+| Participant Community | ECO.ARCH.001 §1. See the boundary below. | The maintainers of this pack | Boundary only. |
 
-**Personal systems of the author** (pilot decision of 2 December 2026): Personal Work Products that the Platform does not track still name their system (ECO.ARCH.003 §3). If the system does not match any system above, add a row to the first table and label it “personal system of the author.” Maintain the description in the Work Product Card. Needs, promises, and Changes are not required.
+**Author’s personal systems** (pilot decision of 2 December 2026): personal Work Products outside platform tracking also name their system (ECO.ARCH.003 §3). If the system does not match any system above, add a row to the first table and label it “author’s personal system.” Keep the description in the Work Product card. No Needs, Promises, or Changes are required.
 
-“Template-based IWE” in Document 4 and DP.ARCH.001 §2 means all installations built from the Template, taken together as the recipient of its Releases. “IWE (a person’s instance)” means one specific installation. Each twin subject in ECO.ARCH.002 §3 maps to a System in this table: “IWE Installation” maps to a person’s instance, and “Platform” maps to the Platform. Name a developer instance as specified in ECO.ARCH.003 §3, item 4.
+“Template-based IWE” in document 4 and DP.ARCH.001 §2 refers to all installations built from the template as recipients of its Releases. “IWE (a person’s instance)” refers to one specific installation. Each digital twin subject in ECO.ARCH.002 §3 maps to a system in this table: “IWE installation” means a person’s instance, and “Platform” means the Platform. Name the developer instance according to ECO.ARCH.003 §3, item 4.
 
-**Boundaries of systems without descriptions** (under ECO.ARCH.003 §5; the pilot adopts them on 18 November 2026 based on the decisions of 31 October 2026):
+**Boundaries of systems without descriptions** (see ECO.ARCH.003 §5; the pilot accepted the boundaries on 18 November 2026):
 
 | System | Inside the boundary | Outside the boundary | Open questions |
 |---|---|---|---|
-| Person | The person | Their IWE; descriptions about them on the Platform (the state store in DP.ARCH.003); the communities and organizations they belong to | Use the Identifier Map in ECO.ARCH.002 §4 to identify a specific person for the twin. Determine the basis for processing and the scope of access before implementation (ECO.ARCH.002 §6, item 4). |
-| Iron Man | A person and their IWE instance working together | The Platform (the person uses its Services); other people | — |
-| Aisystant Corp | People in Roles, contracts, and accounts; publisher of the global version | The community; people outside those Roles; the Platform as a technical System (shared by both organizations, DP.ARCH.001 §2) | Instance boundary and the practical question of the twin (ECO.ARCH.002 §3); who maintains the description |
-| Community of Engineer-Managers | People in Roles, programs, and subscriptions in Russia | Same as for Aisystant Corp | Same as for Aisystant Corp |
-| Participant Community | Participants, chats, and groups | Organizations; the Platform | The “Membership State” axis defines the membership boundary (ECO.ARCH.001 §1). |
+| Person | The person | Their IWE, descriptions of the person on the Platform (the state store in DP.ARCH.003), and communities and organizations they belong to | Use the Identifier Map in ECO.ARCH.002 §4 for the person’s identifier in the digital twin. Establish the basis for processing and the scope of access before implementation (ECO.ARCH.002 §6, item 4). |
+| Iron Human | The person and their IWE instance working together | The Platform, whose services they use, and other people | — |
+| Aisystant Corp | People in roles, contracts, and accounts. The organization publishes the global edition. | The Community, people outside those roles, and the Platform as a technical system (both organizations share it, DP.ARCH.001 §2) | The instance boundary, the practical need for a digital twin (ECO.ARCH.002 §3), and who maintains the description. |
+| Community of Engineer-Managers | People in roles, programs, and regional subscriptions | Same as for Aisystant Corp | Same as for Aisystant Corp. |
+| Participant Community | Participants, chats, and groups | Organizations and the Platform | The “membership state” axis defines the membership boundary (ECO.ARCH.001 §1). |
 
-The “System” column of Document 4 lists parts of the Platform or IWE. It also lists systems from the first table above (for example, “Platform,” “Intelligence Development Ecosystem,” or “Community of Engineer-Managers”) when a Change affects the description or structure of that System as a whole. Do not put a Pack in this column: a Pack is a description, not a System (pilot decision of 2 December 2026). DP.ARCH.001 §2, “Systems, Releases, and Release Owners,” maintains the list. The table below is a read-only copy that only shows where to look in DP.ARCH.001. Document 4 sometimes names a group of systems, such as “Open (Open Aisystant, Open Community of Engineer-Managers).” If the work concerns only one System in the group, use the name from DP.ARCH.001 §2 (for example, “Open Aisystant”) and keep the group name in the Document 4 column:
+The “System” column of document 4 lists parts of the Platform or IWE. It also lists systems from the first table above, such as “Platform,” “Intelligence Development Ecosystem,” or “Community of Engineer-Managers,” when a Change affects the description or structure of the system as a whole. Do not list a Pack in this column: a Pack is a description, not a system. The pilot made this decision on 2 December 2026. DP.ARCH.001 §2, “Systems, Releases, and Release Owners,” maintains the list. The table below is a read-only copy that shows where to find the descriptions in DP.ARCH.001. Some names in document 4 refer to a group of systems, such as “Open (Open Aisystant, Open Community of Engineer-Managers).” If the work affects only one system in a group, use that system’s name from DP.ARCH.001 §2, such as “Open Aisystant,” and keep the group name in the column in document 4:
 
-| System (as listed in Document 4) | Description |
+| System (as listed in document 4) | Description |
 |---|---|
 | Template-based IWE | DP.ARCH.001 §4.2, §5.2 |
-| Open (Open Aisystant, Open Community of Engineer-Managers), Plus (Aisystant MCP, Community of Engineer-Managers MCP), transitional gateway mcp.aisystant.com | DP.ARCH.001 §7. The Method Library’s test MCP server and the Librarian Subsystem’s Module do not yet have descriptions. |
-| Regional IWE Test Environment | DP.ARCH.001 §2, §4.2 |
+| Open (Open Aisystant, Open Community of Engineer-Managers), Plus (Aisystant MCP, Community of Engineer-Managers MCP), transitional gateway mcp.aisystant.com | DP.ARCH.001 §7. The Method Library test MCP server and the module for the “Librarian” subsystem do not have descriptions yet. |
+| Regional IWE Testbed | DP.ARCH.001 §2, §4.2 |
 | Community of Engineer-Managers bot | DP.ARCH.001 §5.1 |
-| Platform sites | DP.ARCH.001 §5.1; see the Showcase Subsystem in §4.1 for their function. |
-| Other Platform programs (tracking, billing, sign-in, databases, event bus, AI executors, Method Library program) | DP.ARCH.001 §4.1, §5.1 |
-| Global Platform perimeter (GKE, Cloud SQL) | DP.ARCH.001 §2, §6.1 |
+| Platform websites | DP.ARCH.001 §5.1. See the “Showcase” subsystem in §4.1 for the function. |
+| Other platform programs (tracking, billing, sign-in, databases, event bus, AI executors, and the Method Library application) | DP.ARCH.001 §4.1, §5.1 |
+| Global Platform Perimeter (GKE, Cloud SQL) | DP.ARCH.001 §2, §6.1 |
 
 </details><!-- /fold -->
 

@@ -15,17 +15,17 @@ type: method
 
 # ECO.M.012: Ecosystem Health Metrics
 
-> **Purpose:** Measure the health of the entire system of interactions among participants, not just the health of the product (F2).
+> **Purpose:** This method measures the health of the entire system of interactions among participants, not just the health of the product (F2).
 
 ---
 
 ## 1. Definition
 
-Ecosystem Health is the state in which participants create value for one another, new members join, and existing members stay and deepen their involvement.
+Ecosystem Health is the state in which participants create value for one another, new participants join, and existing participants stay and become more involved.
 
 **Distinction:** Ecosystem Health ≠ Product Metrics. Product metrics (F2) measure the product from the user's perspective. Ecosystem health measures the *system of interactions*, including peer-to-peer value, partner engagement, and content generation.
 
-**SOTA 2025:** Vanity metrics (likes, followers) give way to depth metrics: authentic interactions, sustained participation, and real-time sentiment.
+**SOTA 2025:** Vanity metrics (likes, followers) give way to measures of depth: authentic interactions, sustained participation, and real-time sentiment.
 
 ---
 
@@ -35,17 +35,17 @@ _(Optional) The competing pressures this method balances._
 
 | Force | Tension |
 |-------|---------|
-| System coverage ↔ measurability | The method aims to measure the full system of interactions, including peer-to-peer exchanges and contributions. The broader the scope, the harder it is to find measurable proxies. Attention shifts to what is easy to count: product metrics. |
-| Composite score ↔ diagnostic value | A single Health Score (0–100) is convenient for Stakeholders, but averaging hides which of the four dimensions is slipping. Separate metrics reveal where the problem is but do not provide a single figure. |
-| Early warning ↔ false alarms | Sensitive thresholds flag decline early but can mistake seasonal changes for problems. Less sensitive thresholds flag problems too late. |
+| System coverage ↔ measurability | The method aims to measure the whole system of interactions, including peer-to-peer activity and contributions. The broader the coverage, the harder it is to find measurable proxies. Attention shifts to what is easy to count: product metrics. |
+| Composite score ↔ diagnostic detail | A single Health Score (0–100) is convenient for stakeholders, but averaging hides which of the four dimensions is weakening. Separate metrics show where the problem is but do not provide a single number. |
+| Early warning ↔ false alarms | Sensitive warning thresholds detect decline early but also flag seasonal changes. Less sensitive thresholds detect problems too late. |
 
 ---
 
-## 2. Four dimensions of health
+## 2. Four dimensions of ecosystem health
 
 | Dimension | Question | Key metrics |
-|-----------|----------|-------------|
-| **Engagement** | Do members actively participate? | DAU/MAU, session depth, interaction rate |
+|-----------|--------|-----------------|
+| **Engagement** | Do members participate actively? | DAU/MAU, session depth, interaction rate |
 | **Growth** | Is the ecosystem growing? | New member rate, net growth, referral rate |
 | **Retention** | Do members stay? | 30/60/90-day retention by cohort |
 | **Contribution** | Do members create value for one another? | UGC ratio, peer-to-peer %, answer rate |
@@ -57,7 +57,7 @@ _(Optional) The competing pressures this method balances._
 ### Engagement
 
 | Metric | Formula | Healthy benchmark |
-|--------|---------|-------------------|
+|---------|---------|-------------------|
 | Active Member Rate | Active / Total members | >20% |
 | Interaction Depth | Actions per active member per week | >3 |
 | Content Interaction Rate | Members who interact with content / Active | >30% |
@@ -66,7 +66,7 @@ _(Optional) The competing pressures this method balances._
 ### Growth
 
 | Metric | Formula | Healthy benchmark |
-|--------|---------|-------------------|
+|---------|---------|-------------------|
 | Net Member Growth | (New - Churned) / Total | >5% monthly |
 | Organic Acquisition % | Organic new / Total new | >30% |
 | Referral Rate | Members who invited / Active | >10% |
@@ -75,27 +75,27 @@ _(Optional) The competing pressures this method balances._
 ### Retention (cohort analysis)
 
 | Metric | Formula | Healthy benchmark |
-|--------|---------|-------------------|
+|---------|---------|-------------------|
 | D30 Retention | Active at Day 30 / Cohort size | >25% (community) |
 | D90 Retention | Active at Day 90 / Cohort size | >15% |
-| Reactivation Rate | Previously inactive members who return / Total inactive members | >5% monthly |
-| Churn Reason | Top 3 reasons from the exit survey | Track quarterly |
+| Reactivation Rate | Inactive members who return / Total inactive | >5% monthly |
+| Churn Reason | Top 3 reasons by exit survey | Track quarterly |
 
 ### Contribution (the most important dimension for the ecosystem)
 
 | Metric | Formula | Healthy benchmark |
-|--------|---------|-------------------|
+|---------|---------|-------------------|
 | UGC Ratio | User-generated content / Total content | >30% |
 | Peer-to-Peer % | Peer answers / Total answers | >50% |
 | Creator to Consumer | Members who create / Members who consume | >1:9 (1% rule) → target >1:5 |
-| Knowledge Sharing Index | Shared resources / Active members | >0.5/month |
+| Knowledge Sharing Index | Shared resources / Active members | >0.5 per month |
 
 ---
 
 ## 4. Ecosystem Health Score (composite)
 
 | Dimension | Weight | Maximum |
-|-----------|--------|---------|
+|-----------|-----|----------|
 | Engagement | 25% | 25 |
 | Growth | 20% | 20 |
 | Retention | 30% | 30 |
@@ -103,9 +103,9 @@ _(Optional) The competing pressures this method balances._
 | **Total** | **100%** | **100** |
 
 **Interpretation:**
-- 0–30: In crisis. The ecosystem cannot sustain itself.
+- 0–30: Crisis. The ecosystem cannot sustain itself.
 - 31–50: Vulnerable. The ecosystem depends on the core team's efforts.
-- 51–70: Healthy. Members participate organically.
+- 51–70: Healthy. The ecosystem generates organic activity.
 - 71–100: Thriving. The ecosystem sustains itself and benefits from network effects.
 
 ---
@@ -113,49 +113,49 @@ _(Optional) The competing pressures this method balances._
 ## 5. Early Warning Signals (red flags)
 
 | Signal | What it means | Threshold |
-|--------|---------------|-----------|
-| Falling peer-to-peer % | The community is fading. Moderators keep it going. | <30% and falling |
-| Rising share of inactive members | Members sign up but do not participate. | >60% inactive |
-| Declining UGC | Only the team creates content. | UGC <10% |
-| Rising churn without an increase in new members | The ecosystem is shrinking. | Net growth <0 for two months |
-| Falling event attendance | Members are losing interest in live interaction. | <10% attendance |
+|--------|-------------|-------|
+| Falling peer-to-peer % | The community is losing momentum, and moderators keep it going | <30% and falling |
+| More inactive members | People sign up but do not participate | >60% inactive |
+| Declining UGC | Only the team creates content | UGC <10% |
+| Rising churn without more new members | The ecosystem shrinks | Net growth <0 for two months |
+| Falling event attendance | Members lose interest in live interaction | <10% attendance |
 
 ---
 
 ## 6. Applying the method to IWE
 
 | Dimension | What to measure | Data source |
-|-----------|-----------------|-------------|
-| **Engagement** | Club activity and bot interactions | Discourse API, bot analytics |
-| **Growth** | New members and acquisition sources | LMS, referral tracking |
-| **Retention** | Retention by cohort for courses and the Club | Neon DB, Digital Twin |
-| **Contribution** | Club posts by members and mentoring | Discourse API |
+|-----------|-------------|----------------|
+| **Engagement** | Club activity, interactions with the bot | Discourse API, bot analytics |
+| **Growth** | New members, acquisition source | LMS, referral tracking |
+| **Retention** | Cohort analysis for courses and the club | Neon DB, Digital Twin |
+| **Contribution** | Club posts by members, mentoring | Discourse API |
 
 ---
 
 ## 7. Failure modes
 
-| ID | Error | Consequence |
-|----|-------|-------------|
-| FM.EH.001 | Measure only vanity metrics (followers, likes) | The ecosystem looks healthier than it is. |
-| FM.EH.002 | Do not track contribution | Decline in the community goes unnoticed. |
-| FM.EH.003 | Ignore cohort analysis | Averages hide deterioration. |
-| FM.EH.004 | React to metrics rather than causes | The response treats symptoms rather than causes. |
-| FM.EH.005 | Use one dashboard for everyone | Different Stakeholders need different metrics. |
+| ID | Mistake | Consequence |
+|----|--------|-------------|
+| FM.EH.001 | Measure only vanity metrics (followers, likes) | The ecosystem looks healthier than it is |
+| FM.EH.002 | Do not track contribution | The community's decline goes unnoticed |
+| FM.EH.003 | Ignore cohort analysis | Averages hide decline |
+| FM.EH.004 | React to metrics rather than investigate causes | The response treats symptoms, not causes |
+| FM.EH.005 | Use one dashboard for everyone | Different stakeholders need different metrics |
 
 ---
 
 ## Bias-Annotation
 
-_(Optional) Where the Practitioner's attention tends to drift. This section complements `## 7. Failure modes`: that section describes what can go wrong, while this one describes where attention drifts._
+_(Optional) Where the Practitioner's attention tends to drift. `## 7. Failure modes` covers what goes wrong. This section covers what draws attention away from what matters._
 
 | Bias | Direction of distortion |
 |------|--------------------------|
-| Favoring what is easy to count and show | Attention shifts to metrics that are easy to count and show (followers, likes, DAU) and away from peer-to-peer value, which is harder to measure. The dashboard fills with what is measurable rather than what matters. This is the root of FM.EH.001. |
-| Bias toward averages | Readers focus on aggregates (overall retention, average growth) that hide deterioration within cohorts. They see that things look fine on average but miss who is leaving. This is the root of FM.EH.003. |
-| Bias toward the active minority | Attention goes to visible, active members: those who create and post. A noisy ecosystem looks healthy, while the quiet majority goes unnoticed. |
+| Favoring what is easy to count and show | Attention shifts toward metrics that are easy to count and show (followers, likes, DAU) and away from peer-to-peer value, which is harder to measure. The dashboard fills with what is measurable rather than what matters. This drives FM.EH.001. |
+| Bias toward averages | Readers focus on aggregates (overall retention, average growth) that hide declines within cohorts. They see that the average looks fine, but miss which members are leaving. This drives FM.EH.003. |
+| Bias toward the active minority | Attention goes to visible, active members who create content and post. A noisy ecosystem appears healthy while the silent majority goes unnoticed. |
 
 ---
 
-> 2026-07-14 — Pilot migration to the expanded card format (Forces + Bias-Annotation). Reference template: `SPF/pack-template/03-methods/_method-card-template.md`.
+> Format reference: `SPF/pack-template/03-methods/_method-card-template.md`.
 

@@ -17,21 +17,21 @@ type: distinction
 
 | | Product | Platform | Ecosystem |
 |---|---|---|---|
-| **What it is** | A solution to a specific problem | Infrastructure for building solutions | A System of interacting actors |
-| **Who creates value** | The product team | The team and third parties through the API | All participants create value for one another |
-| **Scaling** | Linear (more features → more people) | Through third parties (they extend the Platform) | Network effects (each new participant adds value for everyone) |
+| **What it is** | A solution to a specific problem | Infrastructure for building solutions | A system of interacting actors |
+| **Who creates value** | The product team | The team and third parties through an API | All participants create value for one another |
+| **How it scales** | Linearly (more features → more people) | Through third-party extensions | Through network effects (each new participant adds value for everyone) |
 | **Competitive advantage** | Features, UX, price | Size of the developer network | Density of interactions |
 | **Strategic question** | What do we build? | Who do we let build? | How do we help participants create value for one another? |
-| **Valuation (SOTA 2025)** | 1× | 2-3× | 3-5× |
-| **Example** | Zoom (video calls) | Shopify (store + apps) | Apple (devices + App Store + developers + users) |
+| **Valuation (SOTA 2025)** | 1× | 2–3× | 3–5× |
+| **Example** | Zoom (video calls) | Shopify (online store + apps) | Apple (devices + App Store + developers + users) |
 
-## Why the Distinction matters
+## Why the distinction matters
 
-**Mistaking a Product for a Platform:** A Product with an API is not yet a Platform. It becomes a Platform when a third party can use your API to create value *for your users*. An API for internal Integration is an engineering Practice, not a Platform strategy.
+**Mistaking a Product for a Platform:** A product with an API is not necessarily a platform. A platform emerges when third parties can use your API to create value *for your users*. Using an API for internal integration is an engineering practice, not a platform strategy.
 
-**Mistaking a Platform for an Ecosystem:** A Platform with apps is not yet an Ecosystem. An Ecosystem forms when participants interact *with one another* without the Platform acting as an intermediary. A marketplace for apps is a Platform. A community where users help one another and create content is an Ecosystem.
+**Mistaking a Platform for an Ecosystem:** A platform with apps is not necessarily an ecosystem. An ecosystem emerges when participants interact *with one another* without the platform acting as an intermediary. An app marketplace is a platform. A community where users help one another and create content is an ecosystem.
 
-**Mistaking an Ecosystem for a Product:** An Ecosystem without a core Product is a set of disconnected Services. Without a value proposition of its own, it has nothing to scale.
+**Confusing an Ecosystem with its Product:** An ecosystem without a core product is a set of disconnected services. Without a value proposition of its own, there is nothing to scale.
 
 ## Strategic progression
 
@@ -39,23 +39,23 @@ type: distinction
 Product → Platform → Ecosystem
 ```
 
-This is not a linear path but an **expansion**: the Product remains the core, the Platform adds extension points, and the Ecosystem adds interactions among participants.
+This is not a linear path. It is an **expansion**: the Product remains the core, the Platform adds extension points, and the Ecosystem adds interactions among participants.
 
 **Critical mistake:** Trying to build an Ecosystem without a working Product. Network effects amplify what is already there. If the core is weak, there is little to amplify.
 
 ## Example (IWE)
 
-| Level | What it looks like in IWE |
+| Level | What it means in IWE |
 |---------|---------------|
 | **Product** | Systems Thinking courses and methodology |
 | **Platform** | LMS + Digital Twin + Agent SDK (third parties build agents) |
-| **Ecosystem** | Methodology + AI agents + community + mentoring partners + graduates who become authors |
+| **Ecosystem** | Methodology + AI agents + Community + partners who serve as Mentors + graduates who publish as authors |
 
 ## Failure modes
 
 | ID | Mistake | Consequence |
 |----|--------|-------------|
-| FM.PPE.001 | Calling a Product an “Ecosystem” for marketing purposes | Inflated investor expectations and no real network effects |
-| FM.PPE.002 | Building a Platform before achieving product-market fit | Investment in extensibility with no users |
-| FM.PPE.003 | Closing off the Platform and destroying the Ecosystem | Loss of the value third parties create (Twitter API, 2023) |
+| FM.PPE.001 | Calling a product an "ecosystem" for marketing purposes | Inflated investor expectations and no real network effects |
+| FM.PPE.002 | Building a platform before achieving product-market fit | Investment in extensibility with no users |
+| FM.PPE.003 | Closing off the platform and undermining the ecosystem | Loss of value created by third parties (Twitter API, 2023) |
 

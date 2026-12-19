@@ -24,11 +24,11 @@ type: method
 valid_from: 2026-07-10
 ---
 
-# ECO.M.027 — Benchmark Showcase: benchmarking against one well-known competitor
+# ECO.M.027 — Benchmark Showcase: benchmarking a public product showcase against one well-known alternative
 
 ## Definition
 
-A Method for designing a public product showcase: choose one well-known competitor (a “niche champion”) and build the showcase around the question “What makes this better than X?” rather than presenting the niche in abstract terms.
+A Method for designing a public product showcase. Choose one well-known competitor (a “niche champion”) and build the showcase around the question “How is this better than X?” rather than presenting the niche in abstract terms.
 
 ## Forces
 
@@ -36,48 +36,44 @@ _(Optional) The competing pressures this Method balances._
 
 | Force | Tension |
 |-------|---------|
-| Benchmark recognition ↔ fair comparison | Items 1 and 2 of “Benchmark Selection Rule”: the audience must recognize the benchmark without explanation, and the competitor must have genuine strengths. The stronger the competitor, the harder it is to show a clear advantage. |
-| One benchmark ↔ multiple audience segments | “Constraints”: one benchmark = one audience segment. The Method gains focus by using one recognizable competitor, but different audience segments may know different niche champions. |
-| Simple contrast ↔ evidence of an advantage | “Constraints”: the Method requires your own data to support the claimed advantage. Without that data, the claim is indistinguishable from vendor messaging (ECO.FM.003). Yet the approach works because it asks a simple question: “What makes this better than X?” |
+| Benchmark recognition ↔ fair comparison | Points 1 and 2 of “Benchmark Selection Rule”: The audience must recognize the benchmark without explanation, and the competitor must have real strengths. The stronger the competitor, the harder it is to make a favorable comparison. |
+| One benchmark ↔ multiple audience segments | “Constraints”: One benchmark serves one audience segment. Focusing on one recognizable competitor makes the Method effective, but limits its reach. Different segments may know different niche champions. |
+| Clear contrast ↔ evidence of superiority | “Constraints”: The Method requires your own data to substantiate the advantage. Without it, the claim is indistinguishable from a vendor self-report (ECO.FM.003). Yet the approach works because it asks a simple question: “How is this better than X?” |
 
 ## IPO
 
-- **Input:** a product or Platform entering a niche with established alternatives; the target audience
-- **Process:** choose one recognizable competitor with genuine strengths → state what makes your product better → build the showcase around that contrast
-- **Output:** a showcase that answers “What makes this better than X?” for a specific competitor
+- **Input:** A product or Platform entering a niche with established alternatives, and its target audience
+- **Process:** Choose one recognizable competitor with real strengths → explain how your product compares → build the showcase around that contrast
+- **Output:** A showcase that answers “How is this better than X?” for a specific X
 
 ## Benchmark Selection Rule
 
 The benchmark (X) must:
-1. **Be recognizable** to the target audience without explanation
-2. **Have genuine strengths** so the audience sees the comparison as fair
-3. **Serve the same niche** so the audience has seen or heard of X and can make the comparison
+1. **Be recognizable** to the target audience without explanation.
+2. **Have real strengths** so the audience sees the comparison as fair.
+3. **Occupy the same niche** so the audience knows X and can make the comparison.
 
-Poor choices include broad labels such as “the AI tools market” or “other solutions.” The audience does not know what to compare the product with.
+Poor benchmarks include the abstract “AI tools market” or “other solutions”. The audience does not know what to compare the product with.
 
-## Application Example
+## Example
 
-IWE showcase: Instead of “IWE is a Platform for working with AI agents,” ask “IWE vs. claude-obsidian: What makes IWE better for knowledge management with AI?” The target audience recognizes claude-obsidian, and it has genuine strengths, so the comparison makes sense.
+IWE showcase: Instead of “IWE is a Platform for working with AI agents” → “IWE vs claude-obsidian: How is IWE better for managing Knowledge with AI?” The target audience recognizes claude-obsidian, and claude-obsidian has real strengths, so the comparison is meaningful.
 
 ## Applicability
 
-Use this Method for any product entering a niche with well-known, established alternatives. Test: “Does this niche have a champion my audience knows?” If yes, use this Method.
+Use this Method for any product entering a niche with established, well-known alternatives. Ask: “Does the niche have a champion my audience knows?” If yes, use the Method.
 
 ## Bias-Annotation
 
-_(Optional) Where the practitioner's attention tends to drift._
+_(Optional) Where the Practitioner's attention tends to drift._
 
 | Bias | Direction of distortion |
 |------|--------------------------|
-| Benchmark recognition vs. your own data | The author focuses on choosing a recognizable competitor (“Benchmark Selection Rule”) and overlooks the Requirement in “Constraints” to back up the comparison with their own dataset. Without it, the claim is indistinguishable from vendor messaging (ECO.FM.003). |
-| One niche champion vs. multiple audience segments | The author focuses on a successful example (“Application Example,” IWE vs. claude-obsidian) and overlooks the caveat in “Constraints”: one benchmark may not work for every audience segment. |
+| Benchmark recognition vs your own data | The showcase author focuses on finding a recognizable competitor (“Benchmark Selection Rule”) and overlooks the requirement in “Constraints” to substantiate the comparison with their own dataset. Without it, the claim is indistinguishable from a vendor self-report (ECO.FM.003). |
+| One niche champion vs multiple audience segments | The showcase author focuses on a successful example (“Example”, IWE vs claude-obsidian) and gives too little weight to the caveat in “Constraints”: one benchmark may not work for all audience segments. |
 
 ## Constraints
 
-- Use your own data to support any claimed advantage (ECO.FM.003: a claim without a dataset is indistinguishable from vendor messaging).
-- One benchmark = one audience segment. If you address multiple segments, you may need separate showcases with different benchmarks.
-
----
-
-> 2026-07-23 — Migration to the expanded card format (Forces + Bias-Annotation). Reference Template: `SPF/pack-template/03-methods/_method-card-template.md`.
+- Use your own data to substantiate the advantage. Without your own dataset, a superiority claim is indistinguishable from a vendor self-report (ECO.FM.003).
+- One benchmark serves one audience segment. If you have multiple segments, you may need separate showcases with different benchmarks.
 

@@ -15,27 +15,27 @@ type: method
 
 # ECO.M.011: Pricing Strategy (Freemium, Tiered, Usage-Based)
 
-> **Purpose:** A Method for choosing and designing a pricing model for an ecosystem product that combines EdTech and AI.
+> **Purpose:** A method for choosing and designing a pricing model for an ecosystem product that combines EdTech and AI.
 
 ---
 
 ## 1. Definition
 
-A pricing strategy determines who pays, what they pay for, how much they pay, and when. In an ecosystem, pricing affects not only revenue but also adoption, network effects, and ecosystem health.
+Pricing strategy defines who pays, what they pay for, how much they pay, and when. In an ecosystem, pricing affects not only revenue but also adoption, network effects, and ecosystem health.
 
-**Distinction:** Pricing ≠ Monetization. Pricing is the specific model (for example, freemium or $X/month). Monetization is the broader strategy for generating revenue. It includes pricing, upselling, cross-selling, data, and marketplace commissions.
+**Distinction:** Pricing ≠ Monetization. Pricing is the specific model, such as freemium or $X/month. Monetization is the overall strategy for generating revenue, including pricing, upselling, cross-selling, data, and marketplace commissions.
 
 ---
 
 ## Forces
 
-_(Optional) The competing pressures this Method balances._
+_(Optional) The competing pressures this method balances._
 
 | Force | Tension |
 |-------|---------|
-| Free-tier generosity ↔ pressure to convert users | A generous free tier speeds up adoption and strengthens the viral loop (§3), but it weakens free-to-paid conversion (see metrics in §3). Balance the risks in FM.PR.001 and FM.PR.002. |
-| One simple price ↔ segmentation by ICP | One price is easier to communicate, but the ICP analysis (§5, Step 1) and the K-12, Higher Ed, and Individual segments (§6) call for different models. One price leads to FM.PR.003. |
-| Pricing flexibility (A/B testing and quarterly Review, §5, Step 6) ↔ stability for existing customers | Frequent pricing changes improve monetization, but customers churn if they cannot keep their existing terms (FM.PR.004). |
+| Generous free tier ↔ pressure to convert | A generous free tier speeds up adoption and strengthens the viral loop (§3), but reduces Free → Paid conversion (see metrics in §3). The goal is to avoid both FM.PR.001 and FM.PR.002. |
+| One simple price ↔ segmentation by ICP | One price is easier to communicate, but the ideal customer profile (§5, step 1) and the differences between K-12, higher education, and individual customers (§6) call for different models. A single price leads to FM.PR.003. |
+| Pricing flexibility (A/B testing and quarterly review, §5, step 6) ↔ stability for existing customers | Frequent reviews improve monetization, but changing prices without letting existing customers keep their terms leads to churn (FM.PR.004). |
 
 ---
 
@@ -43,50 +43,50 @@ _(Optional) The competing pressures this Method balances._
 
 | Model | How it works | When it works | EdTech fit |
 |-------|--------------|---------------|------------|
-| **Freemium** | Free tier + paid Features | B2C, mass adoption, viral loops | ⭐⭐⭐ (92% of teachers try products through a free tier) |
-| **Tiered (3–4 tiers)** | Good/Better/Best packages | Different segments and a clear upgrade path | ⭐⭐⭐ (EdTech standard) |
+| **Freemium** | Free tier plus paid features | B2C, mass adoption, viral loops | ⭐⭐⭐ (92% of teachers try products through the free tier) |
+| **Tiered (3–4 tiers)** | Good/Better/Best packages | Different customer segments, a clear upgrade path | ⭐⭐⭐ (EdTech standard) |
 | **Per-seat** | Price per seat × number of users | B2B, teams, organizations | ⭐⭐ (schools, universities) |
-| **Usage-based** | Pay per API call or active user | Developers, integrators | ⭐⭐ (Agent SDK, API access) |
-| **Outcome-based** | Pay for results (job placement, Skill gains) | Enterprise customers in high-trust relationships | ⭐ (outcomes are hard to measure in education; cash flow gaps and adverse selection are risks. In 2026, US school districts are testing outcome-based contracts.) |
-| **Hybrid** | Combines models (subscription + usage) | Complex ecosystems | ⭐⭐⭐ (target model for IWE) |
+| **Usage-based** | Charge per API call or active user | Developers, integrators | ⭐⭐ (Agent SDK, API access) |
+| **Outcome-based** | Charge for results such as job placement or skill gains | Enterprise, high-trust relationships | ⭐ (Outcomes are hard to measure in education. The model also creates cash flow gaps and a risk of adverse selection. In 2026, US school districts are testing outcome-based contracts.) |
+| **Hybrid** | Combine subscription and usage-based pricing | Complex ecosystems | ⭐⭐⭐ (target model for IWE) |
 
 ---
 
-## 3. How Freemium Works in EdTech
+## 3. Freemium in EdTech
 
 ### Three Ways to Separate Free and Paid Access
 
 | Boundary | How it works | Example (IWE) |
 |----------|--------------|---------------|
-| **Feature-gated** | Core Features are free. Premium Features cost extra. | Free courses → paid AI coaching |
-| **Usage-gated** | The free tier limits usage. | 5 questions per day for the Digital Twin on the free tier → unlimited questions on the paid tier |
-| **Time-gated** | Users get full access for N days. | 14-day trial with all Features |
+| **Feature-gated** | Offer core features for free and charge for premium features | Free courses → paid AI coaching |
+| **Usage-gated** | Cap free usage | 5 Digital Twin questions per day for free → unlimited questions on a paid plan |
+| **Time-gated** | Offer full access for N days | 14-day trial with full access |
 
 ### SOTA 2026: Freemium + AI Upsell
 
-Put AI Features in the middle and upper tiers to encourage upgrades:
+Offer AI features in mid-level and higher tiers to encourage upgrades:
 - **Free:** Basic content, community access
 - **Pro:** AI coaching, personalization, Digital Twin
-- **Enterprise:** API access, analytics, custom Integrations
+- **Enterprise:** API access, analytics, custom integrations
 
 ### Freemium Metrics
 
 | Metric | EdTech benchmark |
 |--------|------------------|
-| Free-to-paid conversion | 2–5% (B2C), 10–15% (B2B) |
+| Free → Paid conversion | 2–5% (B2C), 10–15% (B2B) |
 | Time to conversion | 30–90 days |
-| Free user lifetime value (LTV) from referrals | $5–15 |
+| Free user LTV (from referrals) | $5–15 |
 
 ---
 
-## 4. Tiered Pricing Structure
+## 4. Tiered Pricing: Structure
 
 ### The “3 Tiers + Enterprise” Rule
 
 | Tier | Goal | Price anchor |
 |------|------|--------------|
-| **Free / Starter** | Acquisition and adoption | $0 |
-| **Pro / Growth** | Main source of revenue | Mid-market anchor |
+| **Free / Starter** | Acquisition, adoption | $0 |
+| **Pro / Growth** | Main source of revenue | Mid-market price |
 | **Team / Business** | Serve organizations | 2–3× the Pro price |
 | **Enterprise** | Meet custom needs | On request |
 
@@ -95,67 +95,63 @@ Put AI Features in the middle and upper tiers to encourage upgrades:
 | Value metric | Who pays | Example |
 |--------------|----------|---------|
 | Number of users | Organizations | Per-seat pricing |
-| AI usage volume | Power users | Tokens or queries |
-| Number of Integrations | Developers | API calls |
-| Content access | Individuals | Courses or Modules |
+| AI usage | Power users | Tokens or queries |
+| Number of integrations | Developers | API calls |
+| Content access | Individuals | Courses or modules |
 
 ---
 
 ## 5. How to Choose a Model
 
-1. **Define the ICP** (Ideal Customer Profile) → Who is the main payer?
-2. **Define the value metric** → What are they willing to pay for?
-3. **Benchmark competitors** → What do competitors charge for comparable products?
-4. **Research willingness to pay** → Use the Van Westendorp or Gabor-Granger test.
+1. **Define the ICP** (Ideal Customer Profile) → Who is the primary payer?
+2. **Choose a value metric** → What are customers willing to pay for?
+3. **Benchmark competitors** → What do they charge for comparable products?
+4. **Research willingness to pay** → Run a Van Westendorp or Gabor-Granger test.
 5. **Design the tiers** → Create 3–4 packages with a clear upgrade path.
-6. **Iterate** → Run A/B tests and hold a quarterly Review.
+6. **Iterate** → Run A/B tests and review pricing quarterly.
 
 ---
 
-## 6. Applying the Model to IWE
+## 6. Applying the Method to IWE
 
 ### Recommended Model: Hybrid (Freemium + Tiered + Usage-Based)
 
-| Tier | Price | Includes |
+| Tier | Price | Included |
 |------|-------|----------|
 | **Free** | $0 | Introductory courses, read-only community access, limited Digital Twin usage |
 | **Pro** | $X/month | All courses, AI coaching, full community access, unlimited Digital Twin usage |
-| **Team** | $Y/seat/month | Pro + team analytics, shared workspaces |
+| **Team** | $Y/seat/month | Pro plus team analytics and shared workspaces |
 | **API** | Usage-based | Agent SDK access, Digital Twin API, webhooks |
 
 ### EdTech-Specific Factors
 
 - **K-12:** Schools are sensitive to per-student pricing. Prefer a flat rate per school.
 - **Higher Ed:** License by department, with per-seat pricing and volume discounts.
-- **Individual:** A subscription with a 20–30% annual discount is standard.
+- **Individual:** A subscription with a 20–30% discount for annual billing is standard.
 - **Transparency:** Educational institutions need predictable pricing to approve purchases.
 
 ---
 
 ## Bias-Annotation
 
-_(Optional) Where the Practitioner's attention tends to drift. This section differs from `## 7. Failure modes`: that section describes what goes wrong, while this one describes where attention drifts._
+_(Optional) Where practitioners' attention tends to drift. `## 7. Failure modes` describes what goes wrong. This section describes where attention drifts._
 
 | Bias | Direction of distortion |
 |------|--------------------------|
-| Competitor benchmarking replaces willingness-to-pay research | The Practitioner focuses on what competitors charge (§5, Step 3) and skips Van Westendorp or Gabor-Granger testing (§5, Step 4). Copying is easier than measuring, which leads to FM.PR.005. |
-| A generous free tier seems like a safe way to grow | More free Features seem to help adoption with no downside. The Practitioner underestimates the effect on free-to-paid conversion (§3), leading to FM.PR.001. |
-| One price replaces segmentation | The Practitioner focuses on the simplicity of one price for everyone and overlooks segmentation by ICP (K-12 / Higher Ed / Individual, §6). The result serves neither B2B nor B2C well (FM.PR.003). |
+| Benchmarking competitors instead of researching willingness to pay (WTP) | Practitioners focus on what competitors charge (§5, step 3) and skip the Van Westendorp or Gabor-Granger test (§5, step 4). Copying prices is easier than measuring willingness to pay, which leads to FM.PR.005. |
+| Assuming a generous free tier can only help growth | Practitioners focus on how more free features drive adoption and underestimate the effect on Free → Paid conversion (§3). This leads to FM.PR.001. |
+| Favoring one price over segmentation | Practitioners focus on the simplicity of one price for everyone and overlook the needs of each customer segment (K-12, higher education, and individuals; see §6). The result can alienate both B2B and B2C customers (FM.PR.003). |
 
 ---
 
 ## 7. Failure modes
 
-| ID | Error | Consequence |
-|----|-------|-------------|
-| FM.PR.001 | Free tier is too generous | Users have no reason to upgrade, so revenue is zero. |
-| FM.PR.002 | Free tier is too restrictive | No one tries the product, so adoption stalls. |
-| FM.PR.003 | One price for everyone | The price is too low for B2B or too high for B2C, so the product loses one of those markets. |
-| FM.PR.004 | Change prices without letting existing customers keep their terms | Existing customers churn. |
-| FM.PR.005 | Set prices without willingness-to-pay research | Guesswork, not market evidence, determines the price. |
+| ID | Mistake | Consequence |
+|----|---------|-------------|
+| FM.PR.001 | Make the free tier too generous | Users have no reason to upgrade. Revenue is zero. |
+| FM.PR.002 | Make the free tier too restrictive | No one tries the product, so adoption stalls. |
+| FM.PR.003 | Charge one price for everyone | Lose B2B customers if the price is too low or B2C customers if it is too high. |
+| FM.PR.004 | Change prices without letting existing customers keep their terms | Existing customers leave. |
+| FM.PR.005 | Set prices without WTP research | Prices reflect guesswork, not market evidence. |
 | FM.PR.006 | Hide limits | Customers lose trust and leave negative reviews. |
-
----
-
-> 2026-07-23 — Migration to the expanded Method card format (Forces + Bias-Annotation). Format reference: `SPF/pack-template/03-methods/_method-card-template.md`.
 

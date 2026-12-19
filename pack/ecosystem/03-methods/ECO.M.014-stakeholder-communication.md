@@ -15,7 +15,7 @@ type: method
 
 # ECO.M.014: Stakeholder Communication (investors, partners, regulators)
 
-> **Purpose:** This Method establishes regular communication with external Stakeholders to maintain trust, attract resources, and manage risks.
+> **Purpose:** Communicate systematically with external stakeholders to maintain trust, secure resources, and manage risks.
 
 ---
 
@@ -23,19 +23,19 @@ type: method
 
 Stakeholder Communication is a systematic approach to identifying, analyzing, and communicating with all parties that have an interest in or influence over the ecosystem.
 
-**Distinction:** Stakeholder communication ≠ Marketing. Marketing → attracts customers (F1). Stakeholder communication → manages relationships with groups other than customers: investors, partners, regulators, and media (F3).
+**Distinction:** Stakeholder communication ≠ Marketing. Marketing → customer acquisition (F1). Stakeholder communication → managing relationships with groups other than customers: investors, partners, regulators, and the media (F3).
 
 ---
 
 ## Forces
 
-_(Optional) The competing pressures this Method balances._
+_(Optional) The competing pressures this method balances._
 
 | Force | Tension |
 |-------|---------|
-| One message ↔ messages tailored to each group | §3 sets different schedules and formats for investors, partners, and regulators. The pressure to use one message for everyone leads to FM.SC.002. |
-| Openness about problems ↔ maintaining trust | The Monthly Investor Update Template (§3, item 4, “Challenges”) calls for honest reporting of problems, but disclosing risks can make it harder to sustain momentum and investor trust. |
-| Close attention to high-influence groups ↔ limited time on a founder-led team | The matrix in §2 calls for close attention to investors and key partners, but a seed-stage team (§5) cannot sustain that level of communication with every high-influence group at once. |
+| One message ↔ tailored messages for each group | §3 sets different schedules and formats for investors, partners, and regulators. The temptation to use one message for everyone leads to FM.SC.002. |
+| Transparency about problems ↔ maintaining trust | The Monthly Investor Update Template (§3, item 4, “Challenges”) calls for naming problems honestly. Yet disclosing risks can make it harder to sustain momentum and investor confidence. |
+| Managing high-influence stakeholders closely ↔ limited time in a founder-led team | The matrix in §2 calls for close attention to investors and key partners. A seed-stage team (§5) cannot sustain that level of communication with every high-influence group at once. |
 
 ## 2. Stakeholder Map (Interest × Influence)
 
@@ -46,7 +46,7 @@ _(Optional) The competing pressures this Method balances._
 
 ---
 
-## 3. Communication plan by group
+## 3. Communication Plan by Group
 
 ### Investors (pre-deal and post-deal)
 
@@ -62,12 +62,12 @@ _(Optional) The competing pressures this Method balances._
 2. **KPIs** — 5–7 metrics with trend indicators (↑↓→)
 3. **Wins** — 2–3 achievements
 4. **Challenges** — 1–2 problems and a plan to address them
-5. **Asks** — specific requests (intros, advice, resources)
+5. **Asks** — specific requests (introductions, advice, resources)
 6. **Burn & Runway** — cash balance, monthly burn, months remaining
 
 ### Partners
 
-| Partner type | Cadence | Focus |
+| Partner Type | Cadence | Focus |
 |-------------|---------|-------|
 | Technology (API) | Monthly sync | Integration health, roadmap alignment |
 | Content (authors, Mentor Coaches) | Every two weeks | Content pipeline, feedback |
@@ -80,18 +80,18 @@ _(Optional) The competing pressures this Method balances._
 |-----------|---------|-----|
 | Monitor regulatory changes | Continuous | Founder + legal |
 | Compliance audit | Annual | External auditor |
-| Regulatory reports | As required | Legal + ops |
+| Regulatory reports | As required | Legal + operations |
 | Proactive engagement | When major changes occur | Founder |
 
 ---
 
-## 4. Five steps for building the communication plan
+## 4. Five Steps to Set Up Communication
 
-1. **Identify** — list all Stakeholders.
-2. **Analyze** — map each group by Interest × Influence and identify its Needs.
-3. **Plan** — set a cadence and format and assign an owner for each group.
-4. **Execute** — communicate on a regular schedule, not ad hoc.
-5. **Review** — revisit the map quarterly to account for new Stakeholders and changes in Interest or Influence.
+1. **Identify** — list all stakeholders.
+2. **Analyze** — use the Interest × Influence matrix and identify each group's Needs.
+3. **Plan** — set the cadence and format, and assign an owner for each group.
+4. **Execute** — communicate on schedule rather than ad hoc.
+5. **Review** — revisit the map quarterly to account for new stakeholders and changes among existing stakeholders.
 
 ---
 
@@ -100,7 +100,7 @@ _(Optional) The competing pressures this Method balances._
 | Stakeholder | Interest | Influence | Strategy |
 |-------------|---------|-----------|-----------|
 | Potential investors | High | High | Manage closely: pitch, data room, follow-up |
-| aisystant (LMS partner) | High | High | Manage closely: weekly sync |
+| Aisystant (LMS partner) | High | High | Manage closely: weekly sync |
 | Club (community) | High | Medium | Keep informed: weekly digest, feedback loops |
 | Regulators (GDPR, data) | Low | High | Keep satisfied: compliance, privacy policy |
 | Media (EdTech press) | Medium | Medium | Keep informed: case studies, launches |
@@ -109,13 +109,13 @@ _(Optional) The competing pressures this Method balances._
 
 ## Bias-Annotation
 
-_(Optional) Where the Practitioner's attention tends to drift. `## 6. Failure modes` describes what can go wrong. This section describes where attention goes._
+_(Optional) Where the Practitioner's attention tends to drift. `## 6. Failure modes` describes what goes wrong. This section describes where attention goes instead._
 
 | Bias | Direction of distortion |
 |------|--------------------------|
-| High-influence groups draw attention away from others | Attention shifts toward “Manage closely” (§2: investors and key partners) and away from “Keep informed” (§5: the community). The community's Influence can grow without anyone noticing. |
-| Fundraising gets too much attention, and post-deal cadence gets too little | Communication peaks before the deal (§3, “Investors”). After the deal closes, monthly or quarterly updates get less attention. |
-| Wins get too much attention, and Challenges get too little | In the Monthly Investor Update (§3, items 3–4), attention goes to describing successes. A candid, detailed account of problems gets delayed or shortened. |
+| High-influence stakeholders draw more attention | Attention shifts toward “Manage closely” (§2: investors and key partners) and away from “Keep informed” (§5: the community), even as the community's influence may grow unnoticed. |
+| Fundraising gets too much attention; the post-deal schedule gets too little | Communication peaks before the deal (§3, “Investors”). Once the deal closes, monthly or quarterly updates receive less attention. |
+| Wins get too much attention; Challenges get too little | When writing the Monthly Investor Update (§3, items 3–4), the Practitioner tends to focus on describing successes and puts off or cuts short a candid account of the problems. |
 
 ---
 
@@ -123,13 +123,13 @@ _(Optional) Where the Practitioner's attention tends to drift. `## 6. Failure mo
 
 | ID | Mistake | Consequence |
 |----|--------|-------------|
-| FM.SC.001 | Communicate only during fundraising | Investors lack context, so due diligence takes longer. |
-| FM.SC.002 | Use the same message for everyone | Regulators and investors need different information. |
-| FM.SC.003 | Hide problems from investors | Investors lose trust when they discover the problems. |
-| FM.SC.004 | Communicate without a regular cadence | Ad hoc communication leads to missed updates and weaker relationships. |
-| FM.SC.005 | Ignore regulators until a problem arises | Fines and required product changes. |
+| FM.SC.001 | Communicate only when fundraising | Investors lack context → due diligence takes longer |
+| FM.SC.002 | Send the same message to everyone | Regulators and investors need different information |
+| FM.SC.003 | Hide problems from investors | Investors lose trust when they discover the problems |
+| FM.SC.004 | Communicate without a regular schedule | Ad hoc communication → missed updates → relationships cool |
+| FM.SC.005 | Ignore regulators until a problem arises | Fines, required product changes |
 
 ---
 
-> 2026-07-23 — the Method card moves to an expanded format (Forces + Bias-Annotation). Format reference: `SPF/pack-template/03-methods/_method-card-template.md`.
+> On 23 July 2026, this method card moved to the expanded format (Forces + Bias-Annotation). Format reference: `SPF/pack-template/03-methods/_method-card-template.md`.
 

@@ -11,142 +11,142 @@ s2r_families:
 - F0
 - F5
 status: active
-summary: 'How the ecosystem works: its participants and their state axes, the pipeline
-  roles and how to perform them, the streams from method to recognition, the types
-  of economic relationships, and how to change shared rules.'
+summary: 'How the ecosystem works: its participants and their state axes, pipeline
+  roles and how participants perform them, flows from Method to Recognition, types
+  of economic relationships, and how shared rules change.'
 type: architecture
 ---
 
 # Intelligence Development Ecosystem Architecture
 
-> **How to read this document.** This document describes the ecosystem as a type: who acts in it, what they do, what flows where, which relationships involve payment, and how shared rules change. The Intelligence Development Ecosystem Concept (ECO.CONCEPT.001) explains why the ecosystem exists. The Intelligence Development Ecosystem Principles (ECO.PRIN.001) set out the rules for acting in it. The domain contract (ECO.BC.001) defines what is in scope and who owns the content. This document does not cover specific products, prices, figures, or participation options for the current year. Those belong in the organization's strategy and the Platform Pack. The text is concise so that an AI agent can use it: objects, relationships, and rules.
+> **How to read this document.** This document describes how this type of ecosystem works: who acts in it, what they do, what flows where, which relationships involve payment, and how shared rules change. The Intelligence Development Ecosystem Concept (ECO.CONCEPT.001) explains why the ecosystem exists. The Intelligence Development Ecosystem Principles (ECO.PRIN.001) set out the rules for acting within it. The domain contract (ECO.BC.001) defines the scope and who owns the content. This document does not cover specific products, prices, figures, or forms of participation for the current year. Those belong in the organization's strategy and the Platform Pack. The text is concise so that an AI agent can use it directly: objects, relationships, and rules.
 
 ## 1. Participants and their state axes
 
-The ecosystem has four types of participants: organizations, people, communities, and technical systems. See ECO.BC.001, §3 for details. Four independent axes describe a participant's state. None of them is a Role.
+The ecosystem has four types of participants (see ECO.BC.001, §3): organizations, people, communities, and technical systems. Four independent axes describe a participant's state. None is a Role.
 
 | Axis | What it shows | Example values | What it does not show |
 |---|---|---|---|
-| Mastery stage | Which Methods a person has mastered and how they apply them | The Creator Pack (PACK-personal) defines the values | Membership and relationship with the Platform |
+| Mastery stage | Which methods a person masters and how they apply them | The Creator Pack (PACK-personal) defines the values | Membership and relationship with the Platform |
 | Membership state | How a person relates to the community | Outside the club, in the club, in the active core | Mastery and relationship with the Platform |
-| AI environment option | Where the person's AI Environment runs and what it covers | Provider-hosted (a provider's chat or a Community of Engineer-Managers setup with Platform MCP), template-based, self-managed | Mastery stage, membership, and relationship with the Platform |
-| Relationship with the Platform | Which Platform Services a person uses | No account, an account, or paid access to a non-portable contribution (something they cannot move to their own agent without losing functionality; see section 5) | Mastery and Role |
+| AI Environment option | Where the person's Environment runs and what it supports | Vendor-hosted (a vendor chat or a Community of Engineer-Managers test environment with Platform MCP), template-based, self-managed | Mastery stage, membership, and relationship with the Platform |
+| Relationship with the Platform | Which Platform Services a person uses | No account, an account, paid access to non-portable contributions (what a person cannot move to their own agent without losing functionality; section 5) | Mastery and Role |
 
-The AI environment option depends on the person's work requirements, not on Mastery stage or payment (principle 3.5). The axes are independent: a value on one axis does not determine a value on another. Mastery stage is an axis in its own right. The Creator Pack defines its values, but they do not determine access or payment tiers.
+The AI Environment option depends on how the person works, not on Mastery stage or payment (principle 3.5). The axes are independent: a value on one axis does not determine a value on another. Mastery stage remains an axis in its own right, with values defined in the Creator Pack. It is not an access or payment tier.
 
 ### 1.1. Multiple organizations and a shared foundation
 
-One team can support the ecosystem while working for several organizations under different operating conditions. The team shares as much of the foundation as possible. It can maintain shared Knowledge, Method Library records, and references in one place, while the owners retain the source descriptions of their Methods (section 3.1 and ECO.BC.001, §4). Each organization handles separately what its operating conditions require, such as its knowledge access points. These have different operators but can share the same code. Source: Pack owner's decision, 3 November 2026.
+One team can support the ecosystem while working for several organizations under different operating conditions. The team shares as much of the foundation as possible. It can maintain shared Knowledge, information, and Method Library pointers in one place, while the owners retain the source material for Method descriptions (section 3.1; ECO.BC.001, §4). Each organization handles separately what its operating conditions require, such as access points to Knowledge. Different operators run these access points, but they can share the code.
 
-## 2. Pipeline roles
+## 2. Pipeline Roles
 
-The “Iron Man” is a hybrid System formed by a person and their AI Environment working together (ECO.D.029). Unlike the “agent with AI” in the MIMDEV collection, it includes both the person who acts and the Environment, which people develop separately. The Iron Man pipeline is a set of Roles that together create the conditions for the person and their AI Environment to develop. A Role is a Functional Position: it defines what to do and with what authority. It is not a person or a program. A System with a boundary performs the Role. This can be a person, an AI agent, a program, a community, or a combination of them (principle 3.1).
+An Iron Human is a hybrid System that a person and their AI Environment form by working together (ECO.D.029). It differs from the “agent with AI” in the MIMDEV set: it includes both the person as an actor and the Environment, which develops separately. The Iron Human pipeline is a set of Roles that together create the conditions for a person and their AI Environment to develop. A Role is a Functional Position that defines what to do and with what authority. It is not a person or a program. A System with a boundary performs the Role: a person, an AI agent, a program, a community, or a combination of these (principle 3.1).
 
-**Pipeline roles** (eight):
+**Pipeline Roles** (eight):
 
 | Role | Function |
 |---|---|
 | Leader | Sets an example and establishes the norm, inspiring the learner |
 | Promoter | Brings in new participants |
-| Tutor | Guides the learner along their Development Trajectory |
-| Subject Specialist | Identifies errors in domain-specific thinking and work |
+| Tutor | Guides the Development Trajectory |
+| Subject Specialist | Identifies errors in thinking and work in the Domain |
 | Assessor | Measures the result |
 | Certifier | Certifies what the participant achieves |
 | AI Environment Assembler | Assembles and configures the Environment for the person's work |
 | Study Group Organizer | Brings people together to work jointly |
 
-**Pipeline builder roles** (the Roles that build the pipeline itself; the names describe their functions, and the organization decides who performs them):
+**Pipeline creator Roles** (who builds the pipeline itself; the names describe the functions, and the organization decides who performs them):
 
 | Role | Function |
 |---|---|
-| Culture Advocate | Spreads a culture of development |
-| Methodologist | Develops Methods and the rules for developing them |
-| Instructional Methods Lead | Maintains the teaching approach shared by all programs, including lesson Steps, checks, hints, and practice. The organization keeps it in one source in its Pack. The lead checks how people apply the approach and advises course authors and Mentors. The Methodologist sets the rules for developing Methods. The Program Architect assembles the full program. The Community of Engineer-Managers pack (not published in English) calls this Role Program Designer (MIM.R.008). |
-| Program Architect | Assembles Methods and Roles into a program |
-| Dean | Takes responsibility for building and operating the pipeline |
+| Culture Advocate | Spreads the culture of development |
+| Methodologist | Develops methods and the rules for developing them |
+| Instructional Method Specialist | Maintains shared teaching methods for all programs in a single source in the organization's Pack. These methods cover how to teach: lesson steps, checks, hints, and practice. The specialist checks how Role Performers apply them and advises course authors and Mentors. The Methodologist sets the rules for developing methods. The Program Architect assembles the full program. The Community of Engineer-Managers pack (not published in English) calls this Role Program Designer (MIM.R.008). |
+| Program Architect | Combines methods and Roles into a program |
+| Dean | Oversees the construction and operation of the pipeline |
 | Mentor Trainer | Prepares people to perform Roles |
 | Component Supplier | Provides models, tools, and Environments |
 
-**Three ways to perform a Role.** A participant performs the Role with their own AI, delegates it to an AI agent from the organization, or delegates it to a person such as a Mentor or community member. Section 5 builds on this observation: a highly capable person can perform almost any Role themselves, but most people find it hard to get started. What people pay for arises from delegation.
+**Three ways to perform a Role.** A participant performs the Role themselves with their own AI, delegates it to the organization's AI agent, or delegates it to another person, such as a Mentor or Community Member. Section 5 builds on this observation: a highly capable person can perform almost any Role themselves, but most people find it hard to get started. Delegation is where paid value arises.
 
-**A community performs Roles. It is not a Role.** The community acts as Leader by setting norms, as Promoter by bringing in new participants, and as Subject Specialist during Case Reviews.
+**A community is a Role Performer, not a Role.** It performs the Leader Role by setting norms, the Promoter Role by bringing in new participants, and the Subject Specialist Role in Case Reviews.
 
-**Keep the terms distinct.** In this document, “pipeline” refers only to the role model. The promotion and production funnels (ECO.PIPE.001, ECO.PIPE.002) are funnels, not pipelines. A “Leader” is a Role; a “lead” is a potential participant (ECO.SYS.001).
+**Keep the terms distinct.** In this document, “pipeline” refers only to the Role model. The Promotion Funnel (ECO.PIPE.001) and the Talent Development Funnel (ECO.PIPE.002) are funnels, not pipelines. A Leader is a Role. A Lead is a prospective participant (ECO.SYS.001).
 
-## 3. Streams
+## 3. Flows
 
 Six things flow through the ecosystem. Each has a source, a recipient, and a condition.
 
-| Stream | From | To | Condition and rule |
+| Flow | From | To | Condition and rule |
 |---|---|---|---|
-| Method | Author | Method Library | The author keeps the source. The Method Library keeps a record and a reference. It preserves attribution, revisions, and the license. |
-| Application | Method Library | AI Environment and person | The person applies the Method in their work. The person or their Environment selects a Method that fits the task, conditions, and Role Performer. |
-| Evidence | Application | Method Library | Record who applied the Method, under what conditions, and with what result. Keep usage records to a minimum and exclude personal data. Comparison with a group requires participant consent. Distinguish between Methods that are described, verified, or backed by evidence. |
-| Recognition | Result | Record of the result | Only an authorized party grants recognition, using open criteria. The Verifier is independent of the person whose result they verify. The record is portable. |
-| Money | Participant | Organization | Participants pay only for what they cannot move to their own agent (section 5). |
-| Shared rules | Proposal | Pack and documents | Changes go through the section keeper (section 6). |
+| Method | Author | Method Library | The author retains the source. The Method Library keeps the information and a pointer. It preserves authorship, revisions, and the license. |
+| Application | Method Library | AI Environment and person | The person or their Environment selects a Method that fits the task, conditions, and performer. The performer applies it in their work. |
+| Evidence | Application | Method Library | Evidence shows who applied the Method, under what conditions, and with what result. The Library keeps minimal usage records without personal data. Comparison with a group requires the participant's consent. Method statuses distinguish “described,” “verified,” and “supported by evidence.” |
+| Recognition | Result | Record of the result | Only an authorized party grants Recognition against open criteria. The Verifier is independent of the person they assess. The person can take the record with them. |
+| Money | Participant | Organization | Payment covers only what the participant cannot move to their own agent (section 5). |
+| Shared rules | Proposal | Pack and documents | The Section Maintainer handles the proposal (section 6). |
 
 ### 3.1. Method Library
 
-The Method Library is open and federated. It incorporates Methods from other authors by linking to them and converting them as needed. The owner makes edits at the source. The Library distinguishes between a Method, its description, and Evidence from applying it. Records of a specific person's use, such as which Method they selected or mastered and in which revision, are separate from the Library and remain under that person's control. A separate project develops the Library's design. The current decision calls for one Repository and one record per Method. Each record points to the Method at the author's source. Changes from other authors follow the rules in section 6. Users need a task-based index and instructions for using the Library.
+The Method Library is open and federated. It links to and converts methods from other authors. Owners edit their methods at the source. The Method Library distinguishes the Method, its description, and evidence of its application. Information about a person's own use—which Method they choose, which they master, and which revision they use—is separate from the Method Library and remains under their control. The Method Library Architecture is still in development. The current design uses one Repository and one record per Method. Each record points to the author's source, and the rules in section 6 govern changes from other authors. Getting started requires a task-based index and instructions for using the Method Library.
 
-### 3.2. Evidence and verification
+### 3.2. Evidence and Verification
 
-A description or a successful test does not prove that a Method works. People serve as Method Verifiers. Different people optimize for different objectives, and Methods depend on context. The ecosystem therefore organizes testing and documents who verifies each Method and how. It does not declare any Method the best. The hypothesis is that the best verified Methods spread faster than the rest.
+A description or a successful test does not prove that a Method works. People act as Method Verifiers. Different people optimize for different objectives, and methods depend on context. The ecosystem therefore organizes testing and documents who verifies each Method and how. It does not declare a best Method. The hypothesis is that the best verified methods spread faster than the rest.
 
-The community assigns a Method description its status in the Library: described, verified, or backed by evidence. It uses Evidence from applying the Method and open criteria. The Verifiers are independent of the Method author (principle 8.2). Changes to the rules for assigning status go through the section keeper (principle 9.1). This is not recognition of a person's result. An authorized party grants that recognition through the Recognition stream in section 3. Who acts on behalf of the community and how they receive authority remain open. Source: Pack owner's decision, 3 November 2026.
+The community assigns a Method description its status in the Method Library: “described,” “verified,” or “supported by evidence.” It uses evidence of application, open criteria, and Verifiers who are independent of the Method author (principle 8.2). The Section Maintainer handles changes to the status rules (principle 9.1). This is separate from Recognition of a person's result, which an authorized party grants through the Recognition flow in section 3. Who acts on behalf of the community and how they receive that authority remain open questions.
 
-### 3.3. Key Distinctions from the MIMDEV collection
+### 3.3. Key Distinctions from the MIMDEV set
 
-These Distinctions are referenced, not copied. They establish who pays and who develops, where a difficulty goes back for resolution, what state a Method is in, when help is sufficient, and who owns the content. Without these Distinctions, sections 3.1–3.2 and 5 lose their conditions. The person who pays is not always the person who develops (MIMDEV52:3-4). A difficulty goes back to the branch that can resolve it (MIMDEV52:2.1). A Method can be in use, developed, or under development (MIMDEV52:8). Help is sufficient when changes in behavior are visible (MIMDEV52:7.2). Conflicts arise between levels; make the gains and losses explicit (MIMDEV1:2.3). The owner of the result that receives the content stores it (MIMDEV52:11-12).
+Use the references rather than copying the source. These five Distinctions establish who pays and who develops, where a difficulty goes back, what state a Method is in, when help is sufficient, and who owns the content. Without them, sections 3.1–3.2 and 5 leave out essential conditions. The person who pays is not always the person receiving development support (MIMDEV52:3-4). A difficulty goes back to the branch that can resolve it (MIMDEV52:2.1). A Method can be in use, fully developed, or under development (MIMDEV52:8). Help is sufficient when changes in behavior are visible (MIMDEV52:7.2). Conflicts arise between levels; state what each level gains and loses (MIMDEV1:2.3). The owner of the receiving result keeps the content (MIMDEV52:11-12).
 
-## 4. Entry into the ecosystem
+## 4. Entering the ecosystem
 
-There are several ways to enter, and none is mandatory. A person can benefit from open access through an AI provider without an account, create an account and join the club without buying anything, or get paid access to a non-portable contribution. The community selects people for its active core based on their involvement in joint work (principle 3.3). Joint work formats for the active core, such as Workshops, serve the core. The club is not the active core, and the core sets and applies the rules for access to those formats. Membership does not require a purchase. Nothing in the ecosystem requires a person to “climb a ladder.” No axis requires a particular value on another axis: membership does not require paid access, and joining the active core does not require a particular Mastery stage. AI environment options and relationships with the Platform are not stages.
+The ecosystem has several entry points. None is mandatory. A person can get value through open access with an AI vendor without creating an account. They can also create an account and join the club without buying anything, or pay for access to non-portable contributions. The community selects members of its active core based on their involvement in joint work (principle 3.3). The active core's joint work formats, such as Workshops, are for the core. The club is not one of these formats. The core sets and applies its own access rules. Membership does not require a purchase. Nothing in the ecosystem requires people to “move up a ladder.” No axis requires a particular value on another: membership does not require paid access, and joining the active core does not require a particular Mastery stage. AI Environment options and relationships with the Platform are not stages.
 
-The ecosystem does not silently lose track of participants. Each participant has a traceable state on the axes in section 1, so it is visible when someone gets stuck (principle 3.4).
+No participant drops out of view without anyone noticing. Each participant has a traceable state along the axes in section 1, so it is visible when someone gets stuck (principle 3.4).
 
-## 5. Economic relationships
+## 5. Economics by relationship type
 
-There is one basis for payment: a non-portable contribution, meaning something a person cannot move to their own agent without losing functionality. The table lists the types of contribution. The organization provides everything else for free or through an AI provider.
+Payment has one basis: a non-portable contribution, meaning something a person cannot move to their own agent without losing functionality. The table lists the types. The organization provides everything else for free or through an AI vendor.
 
 | Relationship type | What payment covers | What payment does not cover |
 |---|---|---|
-| Ongoing organizational contribution | A result that counts toward progress, Recognition, group comparison, organized joint work, and maintenance of a template-based Environment that the organization manages (principle 7.4). The case for charging for maintenance may change: providers are starting to give AI assistants their own computing resources. If those resources can provide the same maintenance without loss of functionality, remove maintenance from the paid offering. Check this whenever you review this section. | Methods, configured Roles, the Environment Template, and assignment checks by the person's own agent are free. |
-| Another person's time and commitment | Mentoring, organized streams, and Workshops. The buyer pays for a person's attention and commitment. | The subscription does not include these. |
-| Organizational contract | Accountability for the process and bringing people together when building a pipeline for a client organization. The client's own agent cannot replace the provider. | The organization does not sell this to individual participants. |
-| Author compensation | Royalties for Methods published in the Method Library. The organization's strategy defines the mechanism. | Publication is open. |
+| Ongoing contribution from the organization | A result that counts; Recognition; comparison with a group; organized joint work; and maintenance of a template-based Environment that the organization operates (principle 7.4). The basis for charging for maintenance may change: vendors are starting to give AI assistants their own compute resources. If these resources can reproduce the maintenance without loss of functionality, remove maintenance from paid access. Check this at each Review of this section. | Methods, configured Roles, the Environment Template, and assignment checks by the person's own agent are free. |
+| Another person's time and commitment | Mentoring, learning streams, and Workshops. The participant pays for a person's attention and commitment. | The subscription does not include these. |
+| Organizational contract | Taking responsibility for the process and bringing people together to build a pipeline for a client organization. The client's own agent cannot replace the provider. | The organization does not sell this to individual participants. |
+| Author compensation | Payments to authors for methods they publish in the Method Library. The organization's strategy defines the mechanism. | Publication is open. |
 
-**Points and bonuses.** Points recognize active participation. A person can tally their own points, but only the issuer can recognize them and accept them as payment. The issuer is the organization that issues the points and has the authority to accept them. Bonuses are separate: people can use them to pay. The Platform awards points as part of a game to help people see how their activity changes over time. A free account is enough (principle 7.3). A person can view their points by signing in, including from an AI provider's chat. The Platform Pack describes how this works. Paid access adds bonuses and the option to join a shared list and compare results with a group. A person appears on the list only with their consent. Points show activity and Recognition. They do not replace the five dimensions of development (ECO.CONCEPT.001, §9, “How development is verified”; principle 8.6).
+**Points and bonuses.** Points recognize active participation. A person can tally their own points, but only the issuer can officially recognize them and accept them as payment. The issuer is the organization that issues the points and has the authority to accept them. Bonuses are separate: people can use them to pay. The Platform awards points in game mode so people can see how their activity changes over time. A free account is enough for this (principle 7.3). A person can sign in to see their points, including from an AI vendor's chat. The Platform Pack describes how this works. Paid access adds bonuses and the option to join a shared list and compare results with a group. A person appears on the list only with their consent. Points show activity and Recognition. They do not replace the five dimensions of development (ECO.CONCEPT.001, §9, “How development is assessed”; principle 8.6).
 
-**Data.** People own their data and can always export or delete it, whether or not they pay (principle 5.3). When a person requests deletion, the Platform deletes its copy of their materials and the corresponding search index, anonymizes event records, and sends confirmation. The Platform Pack describes the procedure. When a person changes AI providers or AI environment options, the organization moves everything it is responsible for and makes sure it works at least as well with the new provider. The person moves whatever the provider stores, such as their chat history. The Platform collects data from multiple people for comparison only with their consent.
+**Data.** A person owns their data and can always export or delete it, whether or not they pay (principle 5.3). On request, the organization deletes its copy of the person's materials and their search index, anonymizes event records, and confirms the deletion to the person. The Platform Pack describes the procedure. When a person changes AI vendor or AI Environment option, the organization transfers everything it is responsible for and makes sure it works at least as well with the new vendor. The person transfers anything the vendor itself stores, such as chat history. The organization collects data from multiple people for comparison only with their consent.
 
-**The Platform makes five types of contribution:** computation without a model, data storage, maintenance and convenience, Recognition, and people's time and attention. An authorized organization grants Recognition. Payment for human contributions covers people's time.
+**The Platform contributes in five ways:** computation without a model, data storage, maintenance and convenience, Recognition, and people's time and attention. An authorized organization grants Recognition. Payment for people's contributions covers their time.
 
 ## 6. Changing shared rules
 
-The keeper of shared sections (definition, boundaries, Concept, principles, Architecture, and creation Methods) accepts or rejects proposals and explains why. Domain-specific sections, such as the promotion funnels, have a domain owner. Contributors submit proposals as pull requests and link to external sources. If two owners use conflicting definitions, the keeper decides and records the decision as a Distinction. Source: Pack owner's decision, 25 October 2026 (ECO.BC.001, §7).
+The Shared Sections Maintainer accepts or rejects proposals and explains why. The shared sections cover the definition, boundaries, Concept, principles, Architecture, and creation methods. Domain owners maintain Domain-specific sections, such as those on promotion funnels. Submit proposals as pull requests and link to external sources. If two owners use conflicting definitions, the maintainer decides and records the decision as a Distinction (ECO.BC.001, §7).
 
-The Environment can propose its own Improvements within its authority. A person decides (principle 9.3). For shared ecosystem rules, the agent drafts the proposal and the keeper decides.
+The Environment can propose improvements to itself within its authority. A person decides whether to accept them (principle 9.3). For shared ecosystem rules, the agent prepares the proposal and the maintainer decides.
 
-The rule that a person decides also applies to agents that run on the Platform on a schedule on someone's behalf. This mechanism differs from improving the Environment itself. The person receives the agent's result as a proposal in their AI Environment and accepts or rejects it. Payment for this Service rests on a non-portable contribution from the organization, as defined in section 5. Running on the Platform on a schedule does not in itself show that the contribution is non-portable (principle 7.1). Source: Pack owner's decision, 3 November 2026.
+The rule that a person decides also applies to agents that run on a schedule on the Platform on someone's behalf. This is separate from improvements to the Environment itself. The agent delivers its result as a proposal in the person's AI Environment, and the person accepts or rejects it. The basis for charging for this Service is the organization's non-portable contribution under section 5. Running on a schedule on the Platform does not by itself prove that the contribution is non-portable (principle 7.1).
 
 ## 7. Document readiness criterion
 
-A reader with only this document and the documents it references must be able to answer these questions: Who are the participants, and what are their four independent axes? What are the eight pipeline Roles, separate from the builder Roles, and the three ways to perform them? What are the six streams, and what is non-portable? What do people pay for, and what is free? How does someone propose a change to a shared rule?
+A reader who knows only this document and the documents it references can answer these questions: Who are the participants, and what are their four independent state axes? What are the eight pipeline Roles, and what are the three ways to perform them? The pipeline creator Roles are listed separately. What are the six flows, and what can participants not take with them? What do they pay for, and what is free? How does someone propose a change to a shared rule?
 
 ## Open questions
 
-- What qualifies someone to take over as keeper of shared sections, and who are all the domain owners (ECO.BC.001, §7)?
-- How should royalty payments reflect a Method's lifespan and the author's Role? The organization's strategy defines the mechanism.
-- For a local chapter, only the split is clear: a shared core (standards, Platform, classification schemes) and local edges (language, cases, compliance with local rules, local partners). It remains open who keeps the shared material, who owns the local material, how local cases make their way back into the Method Library, and how local chapters comply with providers' app catalog rules. There is no Method until there is practical experience. Section 1.1 gives the general principle for multiple organizations but does not define local chapters.
-- How should groupings based on multiple characteristics (beginner, expert, professional) relate to the axes in section 1? For now, the Platform Pack describes these groupings and does not treat them as stages.
+- What criterion governs the handover of the Shared Sections Maintainer Role, and who are all the Domain owners (ECO.BC.001, §7)?
+- How should the lifetime of a Method affect payments to its author? The organization's strategy defines the mechanism.
+- Local chapter: the only established split is between the shared core (standards, Platform, and classification schemes) and local edges (language, cases, compliance with local rules, and local partners). It remains open who maintains the shared parts, who owns the local parts, how local cases return to the Method Library, and how the arrangement fits AI vendors' app directory rules. No Method exists until there is practical experience. Section 1.1 gives the general principle for multiple organizations but does not define local chapters.
+- How do participant groupings based on several characteristics, such as novice, expert, or professional, relate to the axes in section 1? The Platform Pack describes these groupings. They do not introduce additional stages.
 
 ## What this document does not cover
 
-- The design of the Platform and IWE as Systems: see [Platform and IWE Architecture DP.ARCH.001](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/02-domain-entities/DP.ARCH.001-platform-architecture.md) (PACK-digital-platform). A separate section covers the types of Systems that make up the ecosystem and links to their descriptions.
-- Specific participation paths for the current year, Environment Configurations, prices, plans, figures, and timelines (the organization's strategy, the annual plan, PACK-digital-platform).
-- The Registry of subscription functions and the list of AI environment options (PACK-digital-platform).
+- The Platform and IWE as Systems: see [Platform and IWE Architecture DP.ARCH.001](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/02-domain-entities/DP.ARCH.001-platform-architecture.md) (PACK-digital-platform). A separate section will describe the Systems that make up the ecosystem by type and link to their descriptions.
+- Specific participation paths for the current year, Environment configurations, prices, rates, figures, or timelines. See the organization's strategy, annual plan, and PACK-digital-platform.
+- The Registry of subscription Features and the list of AI Environment options. See PACK-digital-platform.
 - Tokens, issuance, and the reward hierarchy.
-- A description of the Community of Engineer-Managers and its teaching approaches (the Community of Engineer-Managers pack (not published in English)).
+- The Community of Engineer-Managers and its methods. See the Community of Engineer-Managers pack (not published in English).
 

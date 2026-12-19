@@ -10,108 +10,108 @@ valid_from: 2026-10-25
 
 # Bounded Context: Intelligence Development Ecosystem
 
-> **How to read this file.** A Pack is a Knowledge Repository for one Domain. This Pack covers the Intelligence Development Ecosystem. This file defines the Domain’s boundaries: what it describes, what it leaves out, and who is responsible for the rest. Pack navigation tools use the metadata fields at the start of the file (id, s2r_families). Readers do not need them.
+> **How to read this document.** A Pack is a knowledge repository for one Domain. This Pack covers the Intelligence Development Ecosystem. This file sets the boundaries of the Domain: what it covers, what it does not cover, and who is responsible for the rest. The metadata fields at the top of the file (id, s2r_families) support navigation tools. Readers do not need them.
 
 ## 1. Definition
 
-The **Intelligence Development Ecosystem** brings together organizations, people, communities, and technical systems so that people and AI can develop together. It is the whole, not one of its parts. Organizations, communities, and the Platform participate in the ecosystem, but none of them is the ecosystem.
+The **Intelligence Development Ecosystem** brings together organizations, people, communities, and technical systems so that people and AI can develop together. It is the whole, not any one of its parts. An organization, a community, and a platform can each take part without being the ecosystem itself.
 
-There are four participant types, and each can include more participants than those listed here. Current examples include organizations (the Community of Engineer-Managers and Aisystant Corp); communities (the club and practice groups); technical systems (the Aisystant IT Platform, IWE, the open MCP server, and the Method Library); and people (Creators, Community of Engineer-Managers specialists, and Method authors). The Community of Engineer-Managers is an organization within the ecosystem. The IT Platform and IWE are technical components of the ecosystem.
+Participants fall into four types. Each type can include other participants beyond the current examples: organizations (the Community of Engineer-Managers and Aisystant Corp); communities (the club and practice groups); technical systems (the Aisystant IT platform, IWE, the open MCP server, and the Method Library); and people (Creators, specialists from the Community of Engineer-Managers, and method authors). The Community of Engineer-Managers is one organization within the ecosystem. The IT platform and IWE are technical components of the ecosystem.
 
-The Platform provides shared Knowledge and Services. IWE (Intelligent Working Environment) is the intelligent working environment of a specific person or team. It is one form of personal AI environment. The Platform can support it, but IWE also works without the Platform. MCP (Model Context Protocol) is the Protocol an AI client uses to call Platform Services. The open MCP server handles those calls without requiring an account.
+The Platform provides shared knowledge and services. IWE (Intelligent Working Environment) is the intelligent working environment of a particular person or team. It is one form of personal AI environment. The Platform can support it, but it also works without the Platform. MCP (Model Context Protocol) is the protocol an AI client uses to call Platform services. The open MCP server answers these calls without requiring an account.
 
-The Pack describes the ecosystem as a **type**: its composition, Roles, Flows, participation economics, how it recognizes results, its development culture, its principles, and how it changes shared rules. Each organization keeps its specific objectives, figures, prices, and Priorities in its own documents.
+The Pack describes the ecosystem as a **type**: its composition, Roles, streams, participation economics, how it recognizes results, its development culture, its Principles, and how it changes shared rules. The goals, figures, prices, and Priorities of a specific organization stay in that organization's own documents.
 
-**When to use this context** (scope of use, FPF A.1.1):
-- Question: Who and what make up the ecosystem? What Roles and Flows does it have? How does it recognize results and change shared rules?
-- Permitted action: Use these definitions when writing public materials, organizational strategies, Methods, and documents for other Packs.
-- When to stop or refer a claim back: Refer claims about a specific organization, the Platform, personal Mastery, or specific figures and prices to the content owner listed in Section 4.
+**When to use this context** (scope of application, FPF A.1.1):
+- Question: Who and what make up the ecosystem? What Roles and streams does it have? How does it recognize results and change shared rules?
+- Allowed action: Use these definitions when writing public materials, organizational strategies, Methods, or documents for other Packs.
+- When to stop or refer back: Refer claims about a specific organization, the Platform, personal Mastery, or specific figures and prices to the content owner listed in Section 4.
 
-## 2. Three systems and six levels
+## 2. Three Systems and Six Levels
 
-**Three systems develop:** the person, their AI environment, and the “Iron Human” (the hybrid System that the person and their AI environment form when they work together). The person participates under the “People” type and their AI environment under the “Technical systems” type. The “Iron Human” is not a separate participant type. It is the System they form when they work together. Here, “develop” answers what changes, not who participates. This is why the Pack treats the development of the AI environment separately from the development of the person. Each System has its own characteristics and indicators. A shared name for a characteristic does not make the indicators the same.
+**Three systems develop:** a person, their AI environment, and the Iron Human (the hybrid system the person and their AI environment form when they work together). The person participates under the people type, and their AI environment under the technical systems type. The Iron Human is not a separate participant type. It is the system they form by working together. Here, development is about what changes, not who participates. The Pack therefore treats the development of the AI environment separately from the development of the person. Each system has its own characteristics and metrics. Two characteristics can share a name without sharing a metric.
 
-**Six levels of analysis:** individual, team, organization, community, society, and civilization. These are levels at which you can observe Change, not stages you pass through in order.
+**Six levels of analysis:** individual, team, organization, community, society, and civilization. These are levels at which to observe Change, not stages to complete in order.
 
-ECO.CONCEPT.001, “Intelligence Development Ecosystem Concept,” describes the desired Changes at each level, self-sustaining development, the six components of development culture, and the competitive advantage hypothesis.
+The Intelligence Development Ecosystem Concept (ECO.CONCEPT.001) describes the desired changes at each level, self-sustaining development, the six components of development culture, and the competitive advantage hypothesis.
 
-## 3. Composition: participant types
+## 3. Composition: Participant Types
 
-| Type | Examples | What sets them apart |
+| Type | Examples | What sets it apart |
 |---|---|---|
 | Organizations | Community of Engineer-Managers, Aisystant Corp, client companies | Legal entities with budgets and obligations |
-| People | Creator, Community of Engineer-Managers specialist, Method author, team member | Hold Mastery and perform Roles |
-| Communities | Club, practice groups | Build social ties and share Experience; they are not organizations |
-| Technical systems | IT Platform, IWE, AI environments, open MCP server, Method Library (a Repository of Method descriptions and a Service for accessing them) | Execute Methods and store and transfer Knowledge |
+| People | Creator, specialist from the Community of Engineer-Managers, method author, team member | Possess Mastery and perform Roles |
+| Communities | Club, practice groups | Build social ties and share Experience; distinct from organizations |
+| Technical systems | IT platform, IWE, AI environments, open MCP server, Method Library (a repository of method descriptions and a service for accessing them) | Execute Methods, store Knowledge, and share it |
 
-**External sources and providers** sit alongside the ecosystem but remain outside it. They include AI model providers (organizations) and open Knowledge collections, primarily the FPF Library and MIMDEV (the First Principles Framework and documents on the development of the Community of Engineer-Managers, authored by Anatoly Levenchuk). The Method Library links to these collections and converts their content for use. The source owners maintain the originals.
+**External sources and providers** support the ecosystem but sit outside it. They include AI model providers (organizations) and open Knowledge collections, notably the FPF Library and the MIMDEV document set (First Principles Framework and documents on the development of the Community of Engineer-Managers). The Method Library links to these collections and converts their content for use. The source owners make edits.
 
-A participant type is not a Role. The forthcoming “Intelligence Development Ecosystem Architecture” section describes pipeline Roles: who does what work. The key point here is that a person, an AI agent, or a program can perform the same Role, and one person can perform several Roles. The community includes the club (anyone with an account can join without making a purchase) and the active core (a subset of club members selected based on their involvement in shared work).
+A participant type is not a Role. The Intelligence Development Ecosystem Architecture section is in preparation. It describes the pipeline Roles: who does what work. The key point here is that a person, an AI agent, or a program can perform the same Role, and one person can perform several Roles. The Community includes a club (anyone with an account can join without making a purchase) and an active core (a subset of club members selected for their involvement in shared work).
 
-## 4. Boundaries and content ownership
+## 4. Boundaries and Content Ownership
 
-Rule: The owner who accepts the result keeps the content. This is the person whose decision the content supports. Other locations link to the specific revision instead of keeping a copy. This Pack adopts the rule from MIMDEV (MIMDEV52:11-12, revision dated 13 October 2026).
+The rule is to store content with the owner who accepts the result: the person whose decision the content supports. Elsewhere, link to the specific revision rather than copying it. This Pack adopted the rule from the MIMDEV document set (MIMDEV52:11-12, revision of 13 October 2026).
 
 | Content | Where it lives | Who is responsible | What this Pack does |
 |---|---|---|---|
-| The ecosystem as a whole: composition, Roles, Flows, types of economic relationships, recognition, principles, and Methods for building it | This Pack | This Pack’s Keeper | Describes it |
-| The Community of Engineer-Managers as an organization and its development Methods | The Community of Engineer-Managers pack (not published in English) | The Pack Keeper named in its Manifest | Refers to it |
-| IT Platform, MCP, and data | PACK-digital-platform | PACK-digital-platform Keeper | Refers to it |
-| Creator characteristics and states | PACK-personal | PACK-personal Keeper | Refers to it |
-| Pack format and the process for adding content | SPF and FPF | SPF and FPF authors | Follows them |
-| Methods for how teams and companies work, and research programs | MIMDEV | Anatoly Levenchuk | Cites the specific revision without copying it |
-| Strategy of a specific organization: objectives, figures, prices, and Priorities | The organization’s strategy documents | The organization’s leader | Excludes it; those documents link to this Pack |
-| Course and program content | Course materials | Course authors | Excludes it |
+| Ecosystem as a whole: composition, Roles, streams, types of economic relationships, recognition, Principles, and creation Methods | This Pack | Maintainer of this Pack | Describes it |
+| The Community of Engineer-Managers and its development Methods | The Community of Engineer-Managers pack (not published in English) | The maintainers of that Pack | Refers to it |
+| IT platform, MCP, and data | PACK-digital-platform | Maintainer of PACK-digital-platform | Links to it |
+| Creator characteristics and states | PACK-personal | Maintainer of PACK-personal | Links to it |
+| Pack structure and the process for adding content | SPF and FPF | SPF and FPF authors | Follows them |
+| Methods for teams and companies, and Research Development Programs | MIMDEV document set | Author of the document set | Links to the specific revision without copying it |
+| Strategy for a specific organization: goals, figures, prices, and Priorities | The organization's strategy documents | Head of the organization | Does not include it; the strategy documents link to this Pack |
+| Course and program content | Course materials | Course authors | Does not include it |
 
-## 5. What the Pack covers and what it leaves out
+## 5. What This Pack Covers and What It Does Not
 
-**The Pack covers:** the ecosystem’s definition and composition; the three systems and six levels; development culture; principles and their status (adopted, in practice, or hypothesis); participant types and pipeline Roles; Flows between participants; types of economic relationships in participation; recognition of results; the process for changing shared rules; Methods for building and designing the ecosystem; typical promises to participants; common mistakes; and Domain Distinctions.
+**This Pack covers:** the ecosystem's definition and composition; three systems and six levels; development culture; Principles and their status (accepted, in practice, or hypothesis); participant types and pipeline Roles; streams between participants; types of economic relationships involved in participation; recognition of results; the process for changing shared rules; Methods for creating and designing an ecosystem; standard promises to participants; common mistakes; and Distinctions within the Domain.
 
-**The Pack leaves out:** organizational objectives, figures, and deadlines; specific products, plans, and prices; Platform implementation; course content; feature lists for specific Platform versions; and the specific ways to participate this year. These details change faster than the Pack. They belong in the organization’s strategy and the Platform Pack.
+**This Pack does not cover:** an organization's goals, figures, or deadlines; specific products, pricing plans, or prices; Platform implementation; course content; feature lists for a particular Platform version; or specific ways to participate in the current year. These details change faster than the Pack does and belong in the organization's strategy or the Platform Pack.
 
 ## 6. Relationship to MIMDEV
 
-This Pack uses “ecosystem” more broadly than Anatoly Levenchuk’s MIMDEV collection does. The distinction makes clear that the two uses differ by agreement, not by contradiction.
+This Pack uses the word “ecosystem” more broadly than the MIMDEV document set does. The comparison makes the agreed difference in scope explicit so readers do not mistake it for a contradiction.
 
-| Question | This Pack | MIMDEV | How to read the difference |
+| Question | This Pack | MIMDEV | How to read the comparison |
 |---|---|---|---|
-| The word “ecosystem” | The whole made up of organizations, people, communities, and technical systems | The “business ecosystem” is only the enterprise’s surroundings (MIMDEV1:2.3). Designing an ecosystem of independent participants is out of scope (MIMDEV1:6.1, MIMDEV15:7). | This Pack takes a broader view by decision of its owner. |
-| Levels | Six: individual, team, organization, community, society, civilization | Five: employee; employee with AI; team with AI; group of teams with corporate AI; external business ecosystem (MIMDEV1:2.3). MIMDEV treats a community not as a level, but as people connected through the transfer of Experience. | The MIMDEV levels describe the enterprise and its surroundings. This Pack does not establish a mapping to its six levels. |
-| Unit of development | Three systems, including the “Iron Human” | The agent, which includes the AI environment (MIMDEV1:1, :2.3) | In this Pack, the AI environment develops as a separate System, so “Iron Human” and “agent with AI” are not synonyms. |
+| The word “ecosystem” | The whole made up of organizations, people, communities, and technical systems | “Business ecosystem” means only the environment around an enterprise (MIMDEV1:2.3). Designing an ecosystem of independent participants is out of scope (MIMDEV1:6.1, MIMDEV15:7). | This Pack takes a broader view by decision of its owner. |
+| Levels | Six: individual, team, organization, community, society, and civilization | Five: employee; employee with AI; team with AI; group of teams with enterprise AI; and external business ecosystem (MIMDEV1:2.3). A community is not a level; it is a group of people connected through what they pass on to one another. | The MIMDEV levels describe an enterprise and its environment. This Pack does not define a mapping between the two sets of levels. |
+| Unit of development | Three systems, including the Iron Human | An agent that includes the AI environment (MIMDEV1:1, :2.3) | This Pack treats the AI environment as a system that develops in its own right, so “Iron Human” and “agent with AI” are not synonyms. |
 
-**Ideas drawn from MIMDEV** (paraphrased and cited, not copied):
+**Ideas this Pack draws from MIMDEV** (paraphrased and cited, not copied):
 
 | Idea | Reference |
 |---|---|
-| Development is a continuous cycle: each capability you gain is the starting point for the next. | MIMDEV1:1 |
-| Working with a Method you have mastered differs from developing the ability to do that work. | MIMDEV1:2.1-2.2 |
-| Levels can conflict: a gain at one level can be a loss at another. | MIMDEV1:2.3 |
-| The payer and the agent undergoing development are distinct. Developing the Service, providing it, and developing the client are separate kinds of work. | MIMDEV52:3-4 |
-| The owner who accepts the result keeps the content. | MIMDEV52:11-12 |
-| When a difficulty surfaces during use, it goes back to the relevant branch of work. | MIMDEV52:2.1 |
-| A Method can be applied, developed on a known foundation, or created. | MIMDEV52:8 |
-| Actual changes in behavior show whether the support is sufficient. | MIMDEV52:7.2 |
+| Development is an ongoing cycle: each new capability becomes the starting point for the next. | MIMDEV1:1 |
+| Working with a Method you have mastered is different from developing the ability to do that work. | MIMDEV1:2.1-2.2 |
+| Levels can conflict: a gain at one level can mean a loss at another. | MIMDEV1:2.3 |
+| The payer is not necessarily the agent who develops. Developing a Service, providing it, and developing the client are separate activities. | MIMDEV52:3-4 |
+| Content stays with the owner who accepts the result. | MIMDEV52:11-12 |
+| A difficulty that surfaces during use goes back to the relevant branch of work. | MIMDEV52:2.1 |
+| A Method is either applied, developed on an established basis, or created. | MIMDEV52:8 |
+| Actual changes in behavior show whether the help is sufficient. | MIMDEV52:7.2 |
 
-## 7. Pack Keeper and change process
+## 7. Pack Maintainer and Change Process
 
-**Status: adopted (the Pack owner confirms this on 25 October 2026).** The Pack Keeper approves Changes to the **shared sections** (definition, boundaries, Concept, principles, Architecture, and Methods for building the ecosystem). **Domain-specific sections** (for example, the promotion Service and its funnels) have a Domain owner who approves Changes to that section. The Pack refers to external sources without importing their content. Other authors submit proposals as pull requests. The Pack Keeper or Domain owner accepts or rejects each proposal and explains why. If definitions from two Domain owners conflict, the Keeper of the shared sections decides and records the decision as a Distinction. Open questions: the criterion for handing over the Pack Keeper Role and the full list of Domain owners.
+**Status: accepted (the Pack owner confirmed it on 25 October 2026).** The Pack maintainer accepts changes to **shared sections** (definition, boundaries, Concept, Principles, Architecture, and creation Methods). **Domain-specific sections** (such as the promotion service and its funnels) have Domain owners who accept changes to their sections. This Pack links to external sources rather than incorporating them. Other authors submit proposals as pull requests. The maintainer or Domain owner accepts or rejects each proposal and explains why. If definitions from two Domain owners conflict, the maintainer of the shared sections resolves the conflict and records the decision as a Distinction. Two questions remain open: the criterion for handing over the maintainer Role and the complete list of Domain owners.
 
-## 8. Truth criteria
+## 8. Criteria for Verifiability
 
-A claim about the ecosystem is verifiable if it:
-1. Names the participants and relationships it refers to.
-2. Identifies the source and status (adopted: the Pack owner makes a decision; in practice: people use it without a formal decision; hypothesis: someone proposes it, but no evidence supports it yet).
-3. For a claim about an effect, specifies what to measure: a project result; a Change in a person’s Mastery; a Change in the AI environment; the ability to start the next cycle without external prompting; or the spread of applicable Methods.
-4. Separates facts from targets: claims about gains already achieved and effects already observed require separate evidence.
+A claim about the ecosystem is verifiable if:
+1. It names the participants and relationships it refers to.
+2. It specifies the source and status (accepted: the Pack owner has made a decision; in practice: people use it without a formal decision; hypothesis: someone has proposed it, but no evidence supports it yet).
+3. If it claims an effect, it names what to measure: a project result, a change in a person's Mastery, a change in the AI environment, the ability to start the next cycle without external prompting, or the spread of applicable Methods.
+4. It separates fact from target: claims about gains already achieved or effects already observed need their own evidence.
 
-Subscriber counts and funnel conversion do not indicate autonomy or quality. They count people and transitions, not whether people can direct their own development.
+Subscriber counts and funnel conversion rates do not measure independence or quality. They count people and transitions, not a person's ability to direct their own development.
 
-## Relationship to other Packs
+## Relationship to Other Packs
 
 | Pack | Relationship |
 |---|---|
 | PACK-personal | Creator development: characteristics, states, and Mastery stages |
 | PACK-digital-platform | Technical layer: Platform, MCP, and data |
-| The Community of Engineer-Managers pack (not published in English) | The Community of Engineer-Managers as an organization: formats, programs, and Roles |
-| SPF, FPF | Format and first principles |
+| The Community of Engineer-Managers pack (not published in English) | Community of Engineer-Managers: formats, programs, and Roles |
+| SPF, FPF | Pack structure and first principles |
 

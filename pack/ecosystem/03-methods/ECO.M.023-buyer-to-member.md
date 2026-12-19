@@ -12,8 +12,9 @@ related:
 s2r_families:
 - F1
 status: draft
-summary: Method for moving from the 'buyer' boundary state to basic membership in
-  ECO.SYS.002/003. The club's quality gate distinguishes a purchase from membership.
+summary: A Method for moving from the 'Buyer' boundary state to basic membership in
+  ECO.SYS.002/003. The club's quality gate distinguishes buying a product from becoming
+  a member.
 type: method
 valid_from: 2026-07-10
 ---
@@ -22,51 +23,51 @@ valid_from: 2026-07-10
 
 ## 1. Definition
 
-This method moves a person from the 'buyer' boundary state (the output of `ECO.M.022-lead-to-buyer`) to state 1, 'basic member'. The person joins the `ECO.SYS.002-community` Aggregate and gains basic member status in `ECO.SYS.003-community-member` at the same time.
+This Method moves an instance from the 'Buyer' boundary state (the output of `ECO.M.022-lead-to-buyer`) to state 1, 'Basic Member'. It adds the instance to the `ECO.SYS.002-community` Aggregate and sets its individual status in `ECO.SYS.003-community-member`.
 
-The method formalizes a key Distinction: buying a course (Buyer) is not the same as joining the active core (Community Member). The first is a state. The second is a different Role. Moving from one to the other requires a method.
+Buying a course puts someone in the Buyer state. Joining the active core means taking on a different Role: Community Member. This Method defines the transition between them.
 
 ## Forces
 
-_(Optional) The competing pressures this method balances._
+_(Optional) The competing pressures this Method balances._
 
 | Force | Tension |
 |-------|---------|
-| Automatic bridge ↔ quality gate | In §3, channel 1 scales by moving people automatically after they buy a level 3+ product, without an explicit quality check. Channel 2 (the Introductory Suit Review) applies a deliberately selective quality gate that does not scale to the entire funnel. |
-| One method ↔ different transition modes | As §5 notes, the two entry channels share one method for simplicity. This can obscure the difference between buying a product and passing the quality gate as criteria for admission. |
-| Individual transition ↔ Aggregate health | As §2 notes, the method records one person's transition. The state of the `ECO.SYS.002` Aggregate does not change automatically. It depends on how many transitions accumulate. A successful transition for one person does not guarantee growth of the active core. |
+| Automatic bridge ↔ quality gate | §3: Channel 1 (automatic transition after purchase of a level 3+ product) scales without an explicit quality check. Channel 2 (the 'Introductory Suit Review' quality gate) is deliberately selective and does not scale to the entire funnel. |
+| One Method ↔ different transition modes | §5, 'Open Questions', leaves this unresolved: one Method covers both entry channels for simplicity, but combining them may obscure the difference between the acceptance criteria for buying a product and passing the quality gate. |
+| Individual transition ↔ Aggregate health | §2, 'Output': the Method records one person's transition. The state of `ECO.SYS.002` changes only as transitions accumulate. A successful transition for one person does not guarantee growth in the active core. |
 
 ## 2. Input/Output
 
-- **Input:** A person in the 'buyer' boundary state (see `ECO.SYS.001-lead.md §Boundary states`).
-- **Output:** A person in state 1 (`ECO.SYS.003-community-member`) who also counts toward the `ECO.SYS.002-community` Aggregate. The state of the Aggregate does not change automatically. It depends on how many transitions accumulate.
+- **Input:** An instance in the 'Buyer' boundary state (see `ECO.SYS.001-lead.md §Boundary states`).
+- **Output:** The instance reaches state 1 (`ECO.SYS.003-community-member`) and counts toward the `ECO.SYS.002-community` Aggregate. The Aggregate does not change state automatically. Its state depends on how many transitions accumulate.
 
-## 3. Two entry channels
+## 3. Two Entry Channels
 
-1. **Main funnel** — a person transitions automatically after buying a level 3+ product. For example, a graduate of the Personal AI Workshop receives a 1–3 month subscription to the Community of Engineer-Managers. This creates an explicit bridge.
-2. **Alternative channel — quality gate.** The Introductory Suit Review is a level 4a micro-product. It acts as a quality gate for the advancement funnel and offers a way to join the community without going through the main funnel. Alyona's original five Systems do not explicitly cover it. The proposal is to add it to `ECO.PIPE.001` as a Method or mode, not as a separate System.
+1. **Main funnel** — the transition happens automatically after purchase of a level 3+ product. For example, a graduate of the Personal AI Workshop receives a 1–3 month subscription to the IWE Workshop. This provides an explicit bridge to membership.
+2. **Alternative channel — quality gate.** The 'Introductory Suit Review' microproduct (level 4a) serves as a quality gate for the Promotion Funnel and offers a way to join the Community outside the main funnel. The original five Systems do not explicitly cover it. The proposal is to add it to the Promotion Funnel (`ECO.PIPE.001`) as a Method or transition mode, not as a separate System.
 
-## 4. Out of scope
+## 4. Out of Scope
 
-- Formation of the `ECO.SYS.002` active core (states 2–3). The core forms as many transitions accumulate, not as a direct result of any one transition.
-- The individual Trajectory `1→2→3→4` within `ECO.SYS.003` (Mentor → Master). This Trajectory requires separate Methods that are not yet formalized.
+- Formation of the active core in `ECO.SYS.002` (states 2–3). This is an Aggregate effect of many transitions, not part of the Method itself.
+- The individual Trajectory `1→2→3→4` within `ECO.SYS.003` (Mentor → Master). Separate Methods cover this Trajectory, but they are not yet formalized.
 
-## 5. Open questions
+## 5. Open Questions
 
-- Should the automatic bridge and the quality gate remain two modes of one Method or become two separate Methods? For now, this card treats them as one Method. Revisit the decision later or at Alyona's request.
+- Should the automatic bridge and the quality gate remain two modes of one Method or become separate Methods? For now, this card treats them as one Method. The maintainers of this pack can revisit the distinction when more detail is needed.
 
 ## Bias-Annotation (tentative)
 
 _(Optional) Where the Practitioner's attention tends to drift._
 
-This card is still a Draft. Practice has not yet calibrated these observations:
+Tentative — the card is still a draft and has not yet been calibrated through Practice:
 
 | Bias | Direction of distortion |
 |------|--------------------------|
-| Purchase versus membership | The Practitioner's attention shifts toward the purchase of a level 3+ product, an event that is easy to record (channel 1, §3). The less visible alternative channel, the Introductory Suit Review quality gate (§3), receives less attention. |
-| Individual transition versus Aggregate effect | Attention shifts toward completing the transition for one person (the checklist in §2). The Practitioner pays less attention to whether transitions add up to a meaningful change in `ECO.SYS.002` and leaves the Aggregate's state (2–3) unverified. |
+| Purchase vs membership | The Practitioner focuses on the easy-to-record purchase of a level 3+ product (channel 1, §3) and pays less attention to the alternative channel: the Introductory Suit Review quality gate (§3). |
+| Individual transition vs Aggregate effect | The Practitioner focuses on completing one transition (the §2 checklist) and may overlook whether enough transitions have accumulated to affect `ECO.SYS.002`. The Practitioner does not check whether the Aggregate has reached state 2 or 3. |
 
 ---
 
-> 2026-07-23 — Migration to the expanded card format (Forces + Bias-Annotation). Reference Template: `SPF/pack-template/03-methods/_method-card-template.md`.
+> Card format reference: `SPF/pack-template/03-methods/_method-card-template.md`.
 

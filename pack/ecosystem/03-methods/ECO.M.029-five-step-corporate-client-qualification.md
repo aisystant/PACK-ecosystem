@@ -11,28 +11,25 @@ type: method
 
 ## Definition
 
-Five steps: qualify the client → document the current state → map functional coverage → run a pilot with an explicit failure criterion → present a commercial proposal.
+Five steps: qualify the client → document the current setup → map coverage → run a pilot with an explicit failure criterion → present a commercial proposal.
 
-## Basis in the Existing Model
+## Existing Model
 
-The procedure uses an existing three-level functional model of the enterprise AI environment (objects → functions → modules). The model helps both sides agree on which function they need to cover before they debate a specific tool (“Why do we need GitHub?”).
+The procedure uses an existing three-level functional model of the enterprise AI environment (objects → functions → modules). The model keeps the conversation focused on which function the client needs to cover before either side debates a specific tool («Why do we need GitHub?»).
 
 ## Pilot Failure Criterion
 
-The pilot uses the existing stage model (“14 of 17 first-circle indicators”) instead of creating a separate sales metric. If the evidence does not establish whether the pilot meets the threshold, mark the result “unverified ≠ failed.” Missing data is not a negative result.
+Use the existing maturity model threshold («14 of 17 indicators for circle 1») instead of inventing a metric for the sale. If the evidence does not show whether the pilot meets the threshold, mark it «unverified ≠ failed». Missing data is not a negative result.
 
 ## Transferable Principle
 
-Use an existing maturity or stage model to qualify enterprise clients. Do not invent a one-off readiness criterion for a specific deal. This keeps pilot results comparable across clients.
+Use an existing maturity or stage model to qualify an enterprise client instead of creating a one-off readiness criterion for a particular deal. This keeps the pilot criterion comparable across clients rather than tying it to the circumstances of one sale.
 
-## Check
+## Review
 
-A fresh review before publication (version 0.5.1) identifies and resolves two discrepancies between the example and the corresponding level of the model.
+A fresh review before publication (version 0.5.1) identified and corrected two places where the example did not match the level of the model.
 
 ## Applies To
 
-Enterprise sales and client engagements where an existing maturity or stage model can provide a pilot criterion.
-
-## Links
-- Source: the functional model. Kimi concurs (`result_class: agreed`, `confidence: high`). The author checks the agreement directly rather than relying on the label alone.
+Enterprise sales and client engagements where an existing maturity or stage model can provide the pilot criterion.
 

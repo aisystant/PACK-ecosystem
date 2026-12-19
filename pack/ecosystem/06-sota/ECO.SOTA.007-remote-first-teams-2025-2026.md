@@ -15,17 +15,17 @@ type: sota
 
 ## Context
 
-Remote-first ≠ remote-friendly. Remote-first means working asynchronously by default and synchronously when needed. In 2026, the best engineering teams are async-first by design, not by accident.
+Remote-first ≠ remote-friendly. Remote-first teams work asynchronously by default and meet in real time when needed. In 2026, the best engineering teams make async work a deliberate choice.
 
 ---
 
 ## Async-First Principle
 
-### Sync vs. Async: Decision Rule
+### Sync vs Async: Decision Rule
 
 | Sync (real-time) | Async (recorded or written) |
-|------------------|-----------------------------|
-| Decisions that need debate | Status updates |
+|-----------------|-----------------------------|
+| Decisions that require debate | Status updates |
 | Brainstorming | Feature demos |
 | Relationship building | Code reviews |
 | Sensitive conversations | Weekly summaries |
@@ -39,19 +39,19 @@ Remote-first ≠ remote-friendly. Remote-first means working asynchronously by d
 
 | Layer | Tool | Cadence |
 |-------|------|---------|
-| **Real-time** | Slack / Discord (with channel norms) | Response times: 4 hours in async channels, 30 minutes for urgent requests |
+| **Real-time** | Slack / Discord (with team norms) | Reply within 4 hours in async channels or 30 minutes for urgent messages |
 | **Recorded** | Loom / async video | Stand-ups, demos, walkthroughs |
 | **Documented** | Notion / Confluence | Decisions, specs, runbooks |
 | **Task tracking** | Linear / GitHub Projects | Continuous |
-| **Deep work** | Calendar focus blocks | 2–4 protected hours daily |
+| **Deep work** | Focus blocks on the calendar | Protect 2–4 hours daily |
 
 ### Slack/Discord Norms
 
-- **#urgent** — respond within 30 minutes (emergencies only)
-- **#general** — respond within 4 hours during business hours
-- **#random** — optional social channel
-- **Always use threads** — do not post replies in the main channel
-- **Do not expect an instant reply** — use #urgent for emergencies
+- **#urgent** — reply in under 30 minutes (emergencies only)
+- **#general** — reply in under 4 hours (during business hours)
+- **#random** — optional, social
+- **Threads always** — keep replies out of the main channel
+- **No expectation of instant reply** — use #urgent for emergencies
 
 ---
 
@@ -65,7 +65,7 @@ Remote-first ≠ remote-friendly. Remote-first means working asynchronously by d
 | **Retrospective** | Every two weeks | Async document → 15-minute sync | 15 min |
 | **Social** | Once a week | Optional, informal | 30 min |
 
-**Rule:** Write an agenda before each meeting, share notes afterward, and assign each action item to an owner.
+**Rule:** Write an agenda before each meeting, assign owners to action items, and share notes afterward.
 
 ---
 
@@ -76,14 +76,14 @@ Remote-first ≠ remote-friendly. Remote-first means working asynchronously by d
 | Metric | What It Shows |
 |--------|---------------|
 | Sprint velocity | Delivery speed |
-| Cycle time | Time from PR opening to merge |
+| Cycle time | Time from opening a pull request to merging it |
 | Bug rate | Code quality |
-| Feature delivery % | Delivery predictability |
+| Feature delivery % | Predictability |
 
 ### Do Not Track Activity Through Surveillance
 
 | ❌ Antipattern | Why It Is Harmful |
-|----------------|------------------|
+|---------------|-------------------|
 | Screenshots | Undermine trust and creativity |
 | Keystroke tracking | Measures activity, not output |
 | Online status monitoring | Async teams do not need to stay online all the time |
@@ -95,23 +95,23 @@ Remote-first ≠ remote-friendly. Remote-first means working asynchronously by d
 
 ### Intentional Culture Design
 
-> Remote teams do not develop their culture by chance. Design it deliberately.
+> Remote teams build culture deliberately. It does not happen by chance.
 
-| Element | How to Put It Into Practice |
-|---------|----------------------------|
-| **Trust by default** | Assume competence and assess outcomes |
-| **Written-first** | Document decisions instead of relying on spoken discussion |
-| **Respect time zones** | Set shared working hours for sync and work asynchronously outside that window |
-| **Social glue** | Schedule informal time, pair programming, and virtual coffee chats |
-| **Transparency** | Share all-hands notes, keep channels open, and make documents public |
+| Element | How to Apply It |
+|---------|-----------------|
+| **Trust by default** | Assume competence and verify it through outcomes |
+| **Written-first** | Document decisions rather than relying on verbal discussions |
+| **Time zone respect** | Set shared working hours and work asynchronously outside them |
+| **Social connection** | Schedule informal time, pair programming, and virtual coffee chats |
+| **Transparency** | Share all-hands notes, use open channels, and make documents public |
 
 ### Remote Onboarding
 
 | Day | Focus |
 |-----|-------|
-| 1 | Set up access and tools, and assign a buddy |
-| 2–3 | Walk through the codebase (recorded and live) |
-| 4–5 | Submit a first small PR with a partner |
+| 1 | Set up access and tools, and assign an onboarding buddy |
+| 2–3 | Walk through the codebase in recorded and live sessions |
+| 4–5 | Open a first small pull request with a partner |
 | Week 2 | Complete a small task independently |
 | Month 1 | Participate fully in a sprint |
 
@@ -121,19 +121,19 @@ Remote-first ≠ remote-friendly. Remote-first means working asynchronously by d
 
 | AI Application | Benefit |
 |----------------|---------|
-| AI code review | Shorter cycle times and consistent quality |
-| Meeting summarization | Async participants stay informed |
-| Automated documentation | The Knowledge base stays current |
+| AI code review | Shorter cycle times and more consistent quality |
+| Meeting summarization | People who participate asynchronously stay informed |
+| Automated documentation | The knowledge base stays current |
 | AI pair programming | Developers working alone feel less isolated |
-| Automated testing | Teams gain confidence in changes without a dedicated QA team |
+| Automated testing | Teams can verify changes without a dedicated QA team |
 
 ---
 
 ## Key Takeaways for IWE
 
-1. **Async-first by design:** Document work, run async stand-ups in Loom, and keep meetings to a minimum.
-2. **AI as a force multiplier:** Use Claude Code and automated testing to help a lean team deliver more.
+1. **Async-first by design:** Write documentation, run async stand-ups with Loom, and keep meetings to a minimum.
+2. **AI = force multiplier:** Use Claude Code and automated testing to help a small team deliver more.
 3. **Written-first culture:** Record decisions in Notion or GitHub, not in Slack threads.
-4. **Time zone overlap:** Set aside 2–3 shared hours for sync and work asynchronously outside that window.
-5. **Trust by default:** Measure outcomes, such as shipped Features, not activity, such as hours logged.
+4. **Time zone overlap:** Set 2–3 hours of overlap for sync. Work asynchronously the rest of the time.
+5. **Trust by default:** Measure outcomes (shipped Features), not activity (hours logged).
 

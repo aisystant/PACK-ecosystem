@@ -4,13 +4,13 @@
 
 > **Repository type:** `Pack`
 
-> Pack (domain passport) for the Intelligence Development Ecosystem domain
+> Pack (domain reference) for the Intelligence Development Ecosystem domain
 
 ## What this is
 
-This Pack is the **source of truth** for the Intelligence Development Ecosystem domain. The **Intelligence Development Ecosystem** brings together organizations, people, communities, and technical systems so that people and AI can develop together. It includes the Community of Engineer-Managers, the community, the IT Platform, Aisystant Corp, personal and team AI environments, and other participants. The Community of Engineer-Managers is an organization within the ecosystem. The IT Platform and IWE are technical components of the ecosystem.
+This Pack is the **source of truth** for the Intelligence Development Ecosystem domain. The **Intelligence Development Ecosystem** brings together organizations, people, communities, and technical systems so that people and AI can develop together. It includes the Community of Engineer-Managers, the community, the IT Platform, Aisystant Corp, personal and team AI environments, and other participants. The Community of Engineer-Managers is an organization within the ecosystem. The IT Platform and IWE are technical Components of the ecosystem.
 
-**At the individual level, three systems develop: the person, their AI environment, and the “iron person,” the system they form by working together. The ecosystem has six levels of analysis: individual, team, organization, community, society, and civilization.** See the [domain boundaries](pack/ecosystem/01-domain-contract/01A-bounded-context.md) for a full description of the levels and what makes up the ecosystem's culture.
+**At the individual level, three Systems develop: the person, their AI environment, and the Iron Human, which is the System they form by working together. The ecosystem has six levels of analysis: individual, team, organization, community, society, and civilization.** For a full description of these levels and the elements of the ecosystem's culture, see the [domain boundaries](pack/ecosystem/01-domain-contract/01A-bounded-context.md).
 
 ## Repository type
 
@@ -31,10 +31,10 @@ PACK-ecosystem/
         │   ├── 01A-bounded-context.md
         │   └── 01B-distinctions.md
         ├── 02-domain-entities/        # Domain entities
-        ├── 03-methods/                # Assessment methods
+        ├── 03-methods/                # Assessment Methods
         ├── 04-work-products/          # Work Products
-        ├── 05-failure-modes/          # Common failure modes
-        ├── 06-sota/                   # SoTA annotations
+        ├── 05-failure-modes/          # Common mistakes
+        ├── 06-sota/                   # SoTA notes
         └── 07-map/                    # Relationship maps
 ```
 
@@ -42,15 +42,15 @@ PACK-ecosystem/
 
 | Concept | Description |
 |---------|-------------|
-| **Ecosystem** | A system of connected components that support intelligence development |
-| **Seamlessness** | The absence of barriers between components |
-| **Component** | A resource, service, or community in the ecosystem |
-| **Development Path** | A trajectory through the components |
+| **Ecosystem** | A System of connected Components for intelligence development |
+| **Seamlessness** | No barriers between Components |
+| **Component** | A resource, Service, or Community within the ecosystem |
+| **Development Path** | A Trajectory through the Components |
 
 ## Upstream
 
-- [TserenTserenov/SPF](https://github.com/TserenTserenov/SPF) — Second Principles Framework
-- [ailev/FPF](https://github.com/ailev/FPF) — First Principles Framework
+- [SPF](https://github.com/TserenTserenov/SPF) — Second Principles Framework
+- [FPF](https://github.com/ailev/FPF) — First Principles Framework
 
 ## Downstream
 
@@ -64,17 +64,17 @@ PACK-ecosystem/
 
 ---
 
-*This Pack follows SPF (Second Principles Framework)*
+*This Pack follows SPF (Second Principles Framework).*
 
 ## For subscribers (access through the Pack catalog)
 
-Your subscription gives you **read-only** access to this Pack. Use it without editing it. To get updates, run `git pull`. To make your own adaptations, copy the material into your own Pack and credit the source.
+A catalog subscription gives you **read-only** access to this Pack. Use it without editing it. Get updates with `git pull`. To adapt material, copy it to your own Pack and credit the source.
 
-**What to look for here (example prompts for your agent):**
+**What to look for here (example queries for your agent):**
 - “How do we position the ecosystem? Find the wording in the ecosystem Pack.”
-- “Describe the user's path from first contact to joining the community.”
-- “What services and resources are part of the ecosystem?”
+- “Describe the user journey from first contact to joining the Community.”
+- “Which Services and resources are part of the ecosystem?”
 - “Find out how our funnel differs from a traditional course.”
 
-**What you will not find here:** presentation techniques (see PACK-rhetoric) or event formats (see the Community of Engineer-Managers pack (not published in English)).
+**What is not here:** presentation techniques (see PACK-rhetoric) and event formats (see the Community of Engineer-Managers pack (not published in English)).
 

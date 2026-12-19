@@ -20,54 +20,54 @@ valid_from: 2026-05-31
 
 ## Distinction
 
-These two types of signals describe a payer's status in a subscription model. Confusing them distorts churn metrics and leads to incorrect conclusions about payer behavior.
+These are two types of signals about a payer's status in a subscription model. Mixing them up produces misleading churn metrics and leads to misreading user behavior.
 
 | Class | Nature of the signal | Source | Action by the payer |
-|-------|----------------|----------|--------------------------------|
-| **Retention signal** | Activity or a renewal payment during the period | Bot, platform, billing system | No explicit action required. Automatic renewal or continued use is enough. |
-| **Cancel** | Explicit end to the subscription relationship | The payer clicks “Unsubscribe,” the bank reverses the transaction, or the payer sends `/cancel` to the chatbot | The payer or a system must take explicit action, such as a chargeback. |
+|-------|----------------------|--------|---------------------|
+| **Retention signal** | Activity (or a renewal payment) during a period | Bot, Platform, billing system | NO explicit action required: automatic renewal or ordinary use is enough |
+| **Cancel** | An explicit end to the subscription relationship | The "Unsubscribe" button, a bank reversing a transaction, or the `/cancel` command sent to the chatbot | Requires an explicit action by the payer or the system (for example, a chargeback) |
 
-A **Retention signal** is a derived indicator that the person remains in the system. It draws on:
-- whether the last bot or app session occurred within the past N days,
-- how much the person uses the product (views, actions, slot_logged),
-- whether a renewal payment occurs in the current billing cycle.
+**Retention signal** is a derived indicator: "The person remains in the system." It draws on:
+- a bot or app session within the last N days,
+- product usage (views, actions, slot_logged),
+- a renewal payment in the current billing cycle.
 
-**Cancel** is an atomic event that marks the end of the subscription relationship. It has a timestamp and a reason (user-initiated, payment-failed, fraud, gdpr-erasure, and others).
+**Cancel** is an atomic event: "The subscription relationship ends." It has a timestamp and a reason (user-initiated, payment-failed, fraud, gdpr-erasure, and so on).
 
 ## Distinction tests
 
-1. **Can a user count as retained without taking explicit action?** Yes. Automatic subscription renewal and occasional visits still count as retention.
-2. **Can a user's subscription end without a pre-cancel signal?** Yes. Silent churn can occur if the bank revokes the card, the subscription expires without automatic renewal, or the billing system fails.
-3. **Can you reconstruct retention from logs after the fact?** Yes. Retention is a metric derived from activity_log. Cancel is a timestamped event that you cannot infer from activity alone.
+1. **"Can a user count as retained without taking an explicit action?"** Yes. A subscription that renews automatically still counts as retention even if the user rarely visits.
+2. **"Can a user's subscription end without a pre-cancel signal?"** Yes. This is silent churn: the bank revokes the card, the subscription expires without renewal because automatic renewal is off, or the billing system fails.
+3. **"Can you reconstruct retention from logs after the fact?"** Yes. Retention is a metric derived from activity_log. Cancel is a timestamped event. You cannot infer it from activity.
 
 ## GDPR note
 
-> Store retention data in line with the PII boundaries in [DP.SC.121](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/08-service-clauses/DP.SC.121-ontology-grounded-answers.md).
+> Store retention data according to [DP.SC.121](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/08-service-clauses/DP.SC.121-ontology-grounded-answers.md) (PII boundaries).
 >
-> When processing a `right-to-be-forgotten` request (B-004 in the Backlog), **delete the data subject's retention history along with their PII**. This includes `activity_log` events, payment history linked to ory_id, and all derived per-user Aggregates.
+> When processing a `right-to-be-forgotten` request (B-004 in the Backlog), **delete the data subject's retention history along with their PII**. This includes `activity_log` events, payment history linked to ory_id, and any per-user Derived Aggregates.
 >
-> Keep **cohort-level** caches and derived metrics (W{N}-cohort retention Aggregates and MRR/ARR by segment with no links to individual users) only in anonymized form. It must not be possible to reidentify the data subject.
+> Keep **cohort-level** caches and derived metrics (W{N}-cohort retention aggregates and MRR/ARR by segment with no links to individual users) only in anonymized form, so no one can reidentify the data subject.
 >
-> Record Cancel events with the reason `gdpr-erasure`. Keep enough metadata to verify the deletion in an Audit, but do not include PII.
+> Record Cancel events with the reason `gdpr-erasure`. Include enough metadata to audit the deletion, but do not include PII.
 
-## Related concepts (do NOT confuse)
+## Related terms (do not confuse)
 
-- **Churn** = the proportion of a cohort with a Cancel event during a period. It is a metric, not a signal.
-- **Inactive** ≠ Cancel. Inactive means there is no retention signal and no explicit Cancel event. A rule can turn inactivity into churn. For example, 90 days of inactivity can trigger a forced downgrade.
-- **Pause / Suspend** means the subscription is on hold. It is not Cancel because the relationship continues. It is not retention because billing is on hold. It is a separate class.
+- **Churn** = the share of the cohort with Cancel events during a period. It is a metric, not a signal.
+- **Inactive** ≠ Cancel. Inactive means there is no Retention signal but also no explicit Cancel event. A rule can make inactivity count as churn (for example, 90 days of inactivity → mandatory downgrade).
+- **Pause / Suspend** — a temporary halt to the subscription. It is not Cancel because the relationship remains in place. It is not retention because billing stops. It is a separate class.
 
 ## Applicability
 
 Use this Distinction when:
-- designing MRR, ARR, and churn metrics and deciding what to count or exclude,
-- configuring retention notifications to respond only to retention signals, not to Cancel events,
-- processing GDPR requests and deciding what to delete or anonymize,
+- designing MRR, ARR, and churn metrics (deciding what to count and what to exclude),
+- configuring retention notifications (trigger them only on Retention signals, not on Cancel events),
+- processing GDPR requests (deciding what to delete and what to anonymize),
 - separating silent churn from voluntary churn in reports for the pilot.
 
-## Related entries
+## Related references
 
 - [ECO.D.010](ECO.D.010-payment-models.md) — subscription ≠ purchase ≠ donation. Retention and Cancel apply to subscriptions.
-- [ECO.D.012](ECO.D.012-money-vs-balances.md) — transaction for payment ≠ balance tracking.
+- [ECO.D.012](ECO.D.012-money-vs-balances.md) — a transaction for consideration ≠ balance tracking.
 - [DP.SC.121](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/08-service-clauses/DP.SC.121-ontology-grounded-answers.md) — PII boundaries.
-- [DP.SC.112](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/08-service-clauses/DP.SC.112-subscription-billing.md) — how the platform handles cancellation, including a 7-day grace period.
+- [DP.SC.112](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/08-service-clauses/DP.SC.112-subscription-billing.md) — the Platform's cancellation flow (7-day grace period).
 

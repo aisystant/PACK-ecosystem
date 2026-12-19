@@ -2,41 +2,40 @@
 created: 2026-09-13
 epistemic_stage: observed
 id: ECO.D.024
-name: Monotonic Milestone ("At Least Once") ≠ Periodic Aggregate
+name: Monotonic “at least once” milestone ≠ Periodic aggregate
 trust: draft
 type: distinction
 ---
 
-# ECO.D.024: Monotonic Milestone ≠ Periodic Aggregate
+# ECO.D.024: Monotonic milestone ≠ Periodic aggregate
 
 ## Distinction
 
-| Parameter | Monotonic Milestone | Periodic Aggregate |
-|----------|---------------------|--------------------|
-| **Nature of the fact** | Constitutive — recording it establishes the fact | Derived — the system computes it from historical data |
-| **Expiry** | Never expires; once it happens, it remains true | Expires or refreshes each period (week, month) |
-| **Writer** | Has a writer — a specific action records it at a specific time | May have no dedicated writer — the system computes it |
-| **Follows the principle "N+1 is impossible without N"** | Yes — progress accumulates | Not always — an expiring status can roll back progress |
+| Parameter | Monotonic milestone | Periodic aggregate |
+|----------|----------------------|--------------------|
+| **Nature of the fact** | Constitutive — the act of recording establishes the fact | Derived — the system computes it from historical data |
+| **Expiration** | Never expires; once it happens, it remains true | Expires or refreshes each period (week or month) |
+| **Writer** | A specific action establishes the fact at a specific time | May have no dedicated writer; the system computes it |
+| **Follows the principle “N+1 is impossible without N”** | Yes — the progress map accumulates milestones | Not always — an expiring status can roll back progress |
 
 ## Antipattern
 
-A proposed design treats a participant checklist fact ("selected a personal project", "recorded the first Work Product of the week") like a Periodic Aggregate of activity ("Work Product of the week", a status that refreshes or expires for the current week). These are different kinds of facts. A Periodic Aggregate derives from historical data and has no dedicated writer. A participant checklist fact has a writer and a specific time of recording.
+Modeling a participant checklist fact (“the participant selects a personal project” or “the participant records the first Work Product of the week”) like a periodic activity metric (“Work Product of the week,” a status that refreshes or expires each week). These are different categories of facts. A periodic aggregate has no writer of its own and derives from historical data. A checklist fact has a writer and a specific time of recording.
 
 ## Rule
 
-Model a checklist fact as a Monotonic Milestone (read with `EXISTS`, no expiry) if removing it after a period of inactivity would roll back progress and violate the principle "N+1 is impossible without N" (you cannot confirm the second stage without confirming the first). If regularity or frequency matters, track it as a SEPARATE counter rather than combining it with the Monotonic Milestone. Technical fields such as `period_id` in the event payload can make writes idempotent, but they do not change how readers interpret the fact.
+Model a checklist fact as a monotonic milestone if removing it after a period of inactivity would roll back progress and violate the principle “N+1 is impossible without N.” You cannot confirm the second stage without confirming the first. The reader checks the fact with `EXISTS`, and the fact does not expire. If regularity matters, track it with a SEPARATE counter. Do not combine it with the monotonic milestone. Technical fields such as `period_id` in the event payload can make writes idempotent, but they do not change how the reader interprets the fact.
 
-## Distinction Test
+## Distinction test
 
-"If the participant does nothing for a period, should the fact disappear?" No → Milestone (monotonic, constitutive). Yes → Aggregate or counter (derived, expires).
+“If the participant does nothing for one period, should the fact disappear?” No → milestone (monotonic, constitutive). Yes → aggregate or counter (derived, expiring).
 
 ## Applicability
 
-Use this Distinction when designing participant facts for ecosystem checklists or progress maps and deciding whether a fact persists indefinitely or refreshes each period. It applies especially to the engagement pipeline: project selection, the first Work Product, and later milestones along the track.
+Use this Distinction when designing participant checklists or progress maps for the ecosystem and deciding whether a fact persists indefinitely or refreshes each period. It applies especially to the engagement pipeline: project selection, the first Work Product, and later milestones along the track.
 
-## Related Items
+## Related items
 
-- Sources: participant checklist fact semantics, the S1/S2 Workshop plan, and the guide pipeline.
-- Related Distinctions (verified, not duplicates): `DP.D.004` (Indicator ≠ Fact) and `DP.D.005` (Input Indicator ≠ Derived Indicator) in PACK-digital-platform. Both apply at the Platform level. This Distinction covers the specific case of participant facts in the ecosystem domain.
-- At the time of Verification, PACK-digital-platform does not define the event schemas `project_selected.v1` / `weekly_work_product_set.v1` as separate Pack entities.
+- `DP.D.004` (Indicator ≠ Fact) and `DP.D.005` (Input indicator ≠ Derived indicator) in PACK-digital-platform describe general Platform-level Distinctions. This Distinction covers the specific case of participant facts in the ecosystem Domain.
+- At the time of review, PACK-digital-platform did not define the event schemas `project_selected.v1` and `weekly_work_product_set.v1` as separate Pack entities.
 

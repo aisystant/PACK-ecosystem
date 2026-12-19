@@ -21,47 +21,47 @@ type: method
 A method for turning an author's way of working into a Method Library entry that others can find and use while preserving authorship, version, and license.
 
 ### Purpose
-Enable someone else to verify and apply a Method that works for its author without losing track of the source.
+Let others check and apply a method that works for its author while keeping the source traceable.
 
 ### Forces
 | Force | Tension |
 |---|---|
-| Open submissions ↔ trust in the entry | Accept submissions from anyone, but show readers who checks the Method and how. |
-| Single source of truth ↔ reader convenience | The author retains the Method. The Method Library stores its metadata and a link to the source. |
+| Open submissions ↔ trust in the entry | Accept submissions from anyone, but show readers who checked the method and how |
+| Single source of truth ↔ reader convenience | The author keeps the method, and the Method Library keeps its metadata and a link to the source |
 
 ### Inputs
-A Method in any form (text, procedure, or Practice), its owner and version, and its license.
+A method in any form (text, procedure, or practice); its owner and version; its license.
 
 ### Steps
-1. Check that the submission describes a Method: it is repeatable, can be described, has inputs and outputs, and does not depend on a specific tool. A scenario with numbered steps is not a Method.
-2. Use the SPF method card Template to describe the Method: definition, purpose, inputs, outputs, Roles, Distinctions, common mistakes, and status.
-3. Specify the search facets: Domain, what the Method acts on, who performs it, when it applies, and what result it produces. Record the source level separately.
-4. Identify the owner, version, and license. Pin the version.
-5. Submit the entry to the Method Library in a pull request. The maintainer checks the format, owner, version, and license and confirms that the entry contains no prohibited content.
-6. Assign a trust level: unchecked, method card checked, field evidence available, or external source with a link.
-7. Collect evidence of use: who applies the Method, under what conditions, and with what result. Update the trust level.
+1. Confirm that it is a method: it is repeatable and can be described, has inputs and outputs, and does not depend on a specific tool. A scenario with numbered steps is not a method.
+2. Use the SPF method card template to describe the method: definition, purpose, inputs, outputs, roles, distinctions, common mistakes, and status.
+3. Add search facets: domain, what the method acts on, who performs it, conditions for use, and result. Record the source level separately.
+4. Identify the author, version, and license. Pin the version.
+5. Submit the entry to the Method Library as a pull request. The maintainer checks the format, owner, version, and license, and verifies that the entry contains no prohibited content.
+6. Assign a trust level: unchecked, card checked, field evidence available, or external source linked.
+7. Collect evidence of use: who applied the method, under what conditions, and with what result. Update the trust level as evidence comes in.
 
 ### Check
-An independent reader uses the entry to find the author, version, license, scope of applicability, and trust level without contacting the author. The reader then applies the Method and reports the result. Report any discrepancy between the result and the description to the author.
+Without contacting the author, an independent reader uses the entry to find the author, version, license, scope of applicability, and trust level. The reader then applies the method and reports the result. Send any discrepancies between the result and the description to the author.
 
 ### Outputs
-A Method Library entry that links to the author's source, a method card in the author's Pack, and a record of the trust level.
+A Method Library entry that links to the author's source; a method card in the author's pack; a record of the trust level.
 
 ### Related Methods
-ECO.M.034 (creating the Pack that holds the Method), ECO.M.032, ECO.M.017 (sharing Methods through the ecosystem), SPF (method card Template).
+ECO.M.034 (Creating a Pack with SPF, where the method lives), ECO.M.032 (Intelligence Development Ecosystem Design), ECO.M.017 (Ecosystem-Led Growth (ELG), for sharing methods through the ecosystem), SPF (method card template).
 
 ### Key Distinctions
-Method ≠ method description ≠ Role Performer ≠ work. A method description does not prove that anyone applies the Method. A Method Library entry is not a copy of the Method.
+Method ≠ method description ≠ Role Performer ≠ work. A method description does not prove that anyone has applied the method. A Method Library entry is not a copy of the method.
 
 ### Bias-Annotation
 | Bias | Direction of distortion |
 |---|---|
-| Readers mistake a description for evidence | A polished card makes the Method look verified. The trust level shows what evidence exists. |
+| Readers mistake a description for proof | Readers treat a polished card as evidence that someone has checked the method. The trust level makes the distinction explicit. |
 | Authors document what is easy to describe | Methods that are hard to formalize stay out of the Method Library. |
 
 ### Failure Modes
-Copying someone else's compilation instead of linking to the source; omitting the version; accepting “the Method helped” as evidence without checking it.
+Copying someone else's collection of methods instead of linking to it; submitting an entry without a version; accepting "the method helped" as evidence without checking it.
 
 ### SoTA Status
-**Status**: `hypothesis`. **Basis**: The Method Library project proposes version 2. The October 23 decisions stand, and the schema design remains incomplete. **Revision criterion**: The first external author completes the full process.
+**Status**: `hypothesis`. **Basis**: Version 2 of the Method Library design. The schema is not yet complete. **Revision criterion**: The first external author completes the entire process.
 

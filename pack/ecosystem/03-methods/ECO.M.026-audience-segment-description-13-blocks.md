@@ -12,8 +12,8 @@ s2r_families:
 - F1
 schema_version: 1
 status: draft
-summary: A structured description of a target audience segment in 13 blocks, from
-  pain points and JTBD to selection criteria and links to other segments
+summary: A structured, 13-block description of a target audience segment, from pain
+  points and JTBD to selection criteria and links to other segments
 type: method
 valid_from: 2026-07-12
 ---
@@ -22,62 +22,58 @@ valid_from: 2026-07-12
 
 ## 1. Definition
 
-A structured Template for describing one target audience segment for ecosystem products. Using the same set of blocks makes profiles reproducible and segments comparable.
+Use this structured template to describe one target audience segment for the ecosystem's products. A common set of blocks makes profiles reproducible and segments easier to compare.
 
 ## Forces
 
-_(Optional) The competing pressures the Method balances._
+_(Optional) Competing pressures that the method balances._
 
 | Force | Tension |
 |-------|---------|
-| Completeness (13 blocks) ↔ time to complete a profile | §2, "Structure": The 13 required blocks, from demographics and JTBD to selection criteria and interview examples, make profiles reproducible and segments comparable. Each block adds work when creating a new profile. |
-| One Template for all segments ↔ segment-specific needs | §3, "When to Use": The Template works the same way for new segments and existing profiles under Review. A common format makes comparisons easier (block 10, "Priority Tier Assessment") but may require blocks that do not apply to a given segment. |
-| Measurable criteria (K1–K5) ↔ qualitative blocks | Block 9 in §2 requires measurable criteria for segment membership, while blocks 3, 4, and 7 (pain points, JTBD, and primary fear) are qualitative. The Method keeps both types of data in one structure. |
+| Completeness (13 blocks) ↔ speed of profile creation | §2, “Structure”: The 13 required blocks (demographics → JTBD → criteria → interview examples) make profiles reproducible and segments comparable. Each block adds work when you create a profile. |
+| One template for all segments ↔ segment-specific needs | §3, “When to Use”: Use the same template to create and review profiles. This makes segments easier to compare (see block 10, “Priority Tier Assessment”), but some blocks may not fit a particular segment. |
+| Measurable criteria (K1–K5) ↔ qualitative blocks | Block 9 in §2 requires measurable criteria for segment membership. Blocks 3, 4, and 7 (pain points, JTBD, and main fear) are qualitative. The method keeps both types of data in one structure. |
 
 ## 2. Structure (13 Blocks)
 
 | # | Block | What it describes |
 |---|------|--------------|
-| 1 | Segment name + core desire | Who belongs to the segment and what they want most, in one phrase |
-| 2 | Demographics and situation | Age, status, and personal or work context |
+| 1 | Segment name and main goal | Who is in the segment and what they most want, in one phrase |
+| 2 | Demographics and situation | Age, status, and life or work context |
 | 3 | Pain points | What causes problems right now |
-| 4 | JTBD (Job-to-Be-Done) | The unmet Need and what people hire the product to do |
-| 5 | Barriers to entry | What keeps people from getting started or buying |
+| 4 | JTBD (Job-to-Be-Done) | The unmet Need and what people hire a solution to do |
+| 5 | Barriers to entry | What stops people from getting started or buying |
 | 6 | Value proposition | Why our product meets the Need |
-| 7 | Primary fear | What people fear about the process or the outcome |
+| 7 | Main fear | What people fear about the process or the outcome |
 | 8 | Link to the state model | Where people are in the journey (ECO.SYS.001) |
 | 9 | Selection criteria K1–K5 | Measurable criteria for segment membership |
-| 10 | Priority Tier Assessment | The segment's Priority (A/B/C) and the rationale for it |
-| 11 | Outreach channels | Where and how to reach people in the segment |
+| 10 | Priority Tier Assessment | The segment's priority (A/B/C) and the reason for it |
+| 11 | Outreach channels | Where and how to reach people |
 | 12 | Interview examples | Quotes or facts from actual conversations |
-| 13 | Links to other segments | Overlaps, transitions, and competition |
+| 13 | Links to other segments | Overlap, movement between segments, and competition |
 
 ## 3. When to Use
 
-Use the Template when adding a new segment to the index (`segment index`) or reviewing existing profiles. Use criteria K1–K5 (block 9) to rank and filter segments when planning campaigns.
+Use the template when you add a segment to the `segment index` or review an existing profile. Use criteria K1–K5 (block 9) to rank and filter segments when planning campaigns.
 
-## 4. Relationship to Related Methods
+## 4. Related Methods
 
-- Use ECO.M.024 (Persona Verification) **after** describing the segment. It checks whether the profile contains enough detail for adversarial testing.
-- ECO.M.022 (lead→buyer) and ECO.M.023 (buyer→member) use the segment from this Template as an Input to the transition.
+- Use ECO.M.024 (Persona Verification) **after** writing the description. It checks whether the profile is detailed enough for adversarial testing.
+- ECO.M.022 (lead→buyer) and ECO.M.023 (buyer→member) use the segment defined with this template as an input to the transition.
 
-## 5. What It Does Not Cover
+## 5. Out of Scope
 
-- Creating and populating the Skeptical Persona Bank (ECO.M.024 §2)
-- Deciding the segment's Priority (block 10 records the Priority but does not explain how to set it)
+- Creating and populating the Skeptic Persona Bank (ECO.M.024 §2)
+- Deciding the segment's priority (block 10 records the decision but does not explain how to make it)
 
 ## Bias-Annotation (tentative)
 
 _(Optional) Where the Practitioner's attention tends to drift._
 
-Tentative — the card has draft/forming status and still needs calibration in practice:
+Tentative — this card is in draft/forming status. Practice has not yet calibrated it:
 
 | Bias | Direction of distortion |
 |------|--------------------------|
-| Easy-to-complete blocks vs. labor-intensive blocks | When filling out the profile, Practitioners focus on blocks that use readily available data, such as demographics and the value proposition. They give less attention to "Selection criteria K1–K5" (9) and "Interview examples" (12), which require actual conversations rather than assumptions. |
-| Completed Template vs. verified profile | Practitioners focus on completing all 13 blocks and give too little weight to ECO.M.024 (§4). Verifying the profile against the Skeptical Persona Bank comes after the description and is a separate Step that Practitioners often skip. |
-
----
-
-> 2026-07-23 — Migration to the expanded card format (Forces + Bias-Annotation). Reference Template: `SPF/pack-template/03-methods/_method-card-template.md`.
+| Easy-to-complete blocks vs labor-intensive blocks | People focus on blocks they already have data for, such as demographics and the value proposition. They pay less attention to “Selection criteria K1–K5” (9) and “Interview examples” (12), which require actual conversations rather than assumptions. |
+| Completed template vs verified profile | People focus on filling all 13 blocks and overlook ECO.M.024 (§4). Using the Skeptic Persona Bank to verify the profile is a separate step after writing the description, and people often skip it. |
 

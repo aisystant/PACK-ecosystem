@@ -17,34 +17,34 @@ type: distinction
 | | Vision | Strategy | Roadmap |
 |---|---|---|---|
 | **What** | Where we are going (destination) | How we get there (approach) | What we do and when (execution plan) |
-| **Question** | Why? Why do we exist? | How? What problems do we solve, for whom, and what sets us apart? | What & When? Which Features, and in what order? |
-| **Horizon** | 3–10 years | 1–3 years | Months to quarters |
-| **Stability** | Rarely changes | Changes once or twice a year | Changes often based on market intelligence |
-| **Format** | 1–2 aspirational sentences | Document: ICP + positioning + priorities + moat | Visual map: goals → initiatives → Milestones |
-| **Audience** | Everyone (team, investors, users) | Leaders (founders, product leads) | The team that does the work |
+| **Question** | Why? Why do we exist? | How? What problems do we solve, for whom, and what sets us apart? | What and when? Which features do we build, and in what order? |
+| **Time horizon** | 3–10 years | 1–3 years | Months to quarters |
+| **Stability** | Rarely changes | Changes once or twice a year | Changes often in response to market intelligence |
+| **Format** | One or two sentences that describe an aspiration | Document: ICP + positioning + priorities + moat | Visual map: goals → initiatives → milestones |
+| **Audience** | Everyone (team, investors, users) | Leaders (founders, product leads) | The team that carries out the plan |
 
 ## Why the distinction matters
 
-**Mistaking Vision for Strategy:** “We want to change education” is a vision, not a strategy. Without a strategy that defines the ICP, the moat, and the priorities, the team does not know what to do today.
+**Mistaking vision for strategy:** “We want to change education” is a vision, not a strategy. Without a strategy that defines the ICP, the moat, and the priorities, the team does not know what to do today.
 
-**Mistaking Strategy for Roadmap:** A list of Features is not a strategy. The strategy defines *which problems we solve*. The roadmap defines *which Features we build*.
+**Mistaking a roadmap for strategy:** A list of features is not a strategy. Strategy defines *which problems we solve*. A roadmap defines *which features we build*.
 
-**Mistaking Roadmap changes for Strategy changes:** Frequent roadmap changes do not mean the strategy changes. Tactics adapt, but the direction stays the same.
+**Mistaking roadmap changes for strategy changes:** A roadmap can change often without a change in strategy. The team adapts its tactics without changing direction.
 
 ## Example (IWE)
 
 | Level | Content |
 |---------|-----------|
 | **Vision** | A seamless path to intellectual development for every Creator |
-| **Strategy** | An ecosystem for Practitioners (methodology + AI agents + community), community-led growth, and the Red Hat model |
+| **Strategy** | An ecosystem for Practitioners that combines methodology, AI agents, and a community. It uses community-led growth and follows the Red Hat model. |
 | **Roadmap** | Q1: Digital Twin MVP, Q2: Agent SDK, Q3: Marketplace |
 
 ## Failure modes
 
-| ID | Error | Consequence |
+| ID | Mistake | Consequence |
 |----|--------|-------------|
-| FM.VSR.001 | Vision without strategy | The words inspire, but no one knows what to do |
-| FM.VSR.002 | Strategy without vision | Optimization without direction: the team can move efficiently in the wrong direction |
-| FM.VSR.003 | Roadmap as strategy | Feature factory: the team builds Features but does not solve problems |
-| FM.VSR.004 | Fixed roadmap | The team cannot adapt to the market |
+| FM.VSR.001 | Vision without strategy | The words inspire, but no one knows what to do. |
+| FM.VSR.002 | Strategy without vision | Without direction, the team can move efficiently toward the wrong destination. |
+| FM.VSR.003 | Roadmap as strategy | The team becomes a feature factory: it builds features without solving problems. |
+| FM.VSR.004 | Fixed roadmap | The team cannot adapt to the market. |
 
