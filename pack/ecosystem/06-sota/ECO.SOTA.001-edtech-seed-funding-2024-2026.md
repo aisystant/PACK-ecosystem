@@ -15,13 +15,13 @@ type: sota
 
 ## Context
 
-The EdTech market underwent a sharp correction in 2022–2024. Funding fell 89%, from a peak of $21.5B in 2021 to $2.4B in 2024. A cautious recovery begins in 2025–2026, after US funding reached $2.9B in 2024, up 20% from 2023.
+EdTech funding fell sharply during the 2022–2024 market correction ($21.5B at its 2021 peak → $2.4B in 2024, down 89%). The market begins a cautious recovery in 2025–2026 (US funding reached $2.9B in 2024, up 20% from 2023).
 
 ## Seed Deal Structure in 2026
 
 - Average investment: $4M for non-AI companies and $7.8M for AI-powered companies
 - Valuation: $20–25M post-money at $150–500K in ARR
-- Investors expect stronger traction. They invest more in proven companies rather than spreading bets widely.
+- Investors expect stronger traction. They make larger bets on companies that show results rather than spreading their investments widely.
 
 ## Investor Priorities
 
@@ -31,34 +31,34 @@ The EdTech market underwent a sharp correction in 2022–2024. Funding fell 89%,
 
 ## Key Takeaway
 
-Raising a seed round without traction is no longer viable. Founders need to:
-- (a) demonstrate product-market fit with at least $150K in ARR
-- (b) explain why AI matters to the product
-- (c) show measurable learning outcomes
+Raising a seed round without traction is no longer viable. Founders need:
+- (a) evidence of product-market fit ($150K+ in ARR)
+- (b) a clear explanation of what AI adds to the product
+- (c) measurable learning outcomes
 
-## Funding Round Examples, 2024–2026
+## Funding Examples, 2024–2026
 
 | Company | Round | Amount | Key Factor |
 |---------|-------|--------|------------|
-| **Speak** (AI language learning) | Series C → $1B valuation (December 2024) | — | 10M users, 1B sentences, OpenAI backing |
+| **Speak** (AI language learning) | Series C → $1B valuation (December 2024) | — | 10M users, 1B sentences, backed by OpenAI |
 | **MagicSchool AI** (K–12) | Growth (2025) | $45M | Fastest-growing K–12 EdTech company; started as a Replit prototype |
-| **Jotit** (handwriting and digital tools) | Seed (2025) | $10M | Owl Ventures led the round; narrow market focus |
-| **Outsmart** (founded by former Duolingo team members) | Seed | $14M | Domain expertise and a strong team track record |
+| **Jotit** (handwriting and digital tools) | Seed (2025) | $10M | Owl Ventures led the round; the company focuses on a niche |
+| **Outsmart** (former Duolingo founders) | Seed | $14M | Domain expertise and a strong team track record |
 | **Buddy.ai** (AI English learning) | Seed | $9M | AI-native, voice-based learning |
 
-**Success patterns:**
-1. **AI-native > AI-enhanced** — products built around AI rather than adding it as a Feature command twice the valuation
-2. **Measurable outcomes** — retention, learning gains, and time to competency
-3. **Adoption first** — gain traction through word of mouth, not paid marketing
-4. **Niche → expand** — start with a narrow focus, achieve product-market fit, then expand
+**Success Patterns:**
+1. **AI-native > AI-enhanced** — Products built around AI, rather than adding it as a Feature, command twice the valuation.
+2. **Measurable outcomes** — Track retention, learning gains, and time to competency.
+3. **Adoption first** — Build traction through word of mouth, not paid marketing.
+4. **Niche → expansion** — Start with a narrow market, establish product-market fit, then expand.
 
 ## AI in EdTech Market (2025–2026)
 
-- The global AI in EdTech market grew from $5.88B in 2024 to $8.30B in 2025, with a CAGR above 31%.
+- Global market for AI in EdTech: $5.88B (2024) → $8.30B (2025), with a CAGR above 31%
 - Largest rounds in 2025: AMBOSS ($260M), Lingokids ($120M), and EdSights ($80M)
-- Duolingo: over $1B in ARR in 2025, 50M daily active users, 11.5M paying users, and 148 new AI courses
+- Duolingo: $1B+ in ARR (2025), 50M daily active users, 11.5M paying subscribers, and 148 new AI courses
 
-## Benchmarks for 2026
+## 2026 Benchmarks
 
 | Metric | Value |
 |--------|-------|
@@ -68,40 +68,40 @@ Raising a seed round without traction is no longer viable. Founders need to:
 | B2B ACV | $10K–$50K (team tier) |
 | NDR (B2B) | 90–110% (expansion through upselling) |
 
-## The Efficacy Reckoning (Q4 2025 — Q1 2026)
+## The Efficacy Reckoning (Q4 2025–Q1 2026)
 
-Investors and buyers now demand **Pedagogical Efficacy and Verifiable Skill Acquisition** rather than Platform reach or engagement metrics.
+Investors and buyers now ask for evidence of **pedagogical efficacy and verifiable skill acquisition**, not just platform reach or engagement metrics.
 
-**Key shifts:**
+**Key Shifts:**
 
-1. **Engagement → Outcomes:** monthly active users and completion rates → measurable learning outcomes, skill assessments, and job placement rates
-2. **Passive Content → Agentic Systems:** video lectures and quizzes → autonomous AI Systems with feedback loops, personalization, and workflow automation
-3. **Reach → Impact:** "10M users" → "X% with verified skill acquisition, Y% placed in jobs"
-4. **Interoperability:** best practice → **buying requirement** (buyers reject platforms that do not integrate with their LMS, HRIS, or skills ecosystems)
-5. **Workforce Upskilling:** corporate buyers prioritize micro-credentials and simulation-based training; 44.8% CAGR for 2026–2034
+1. **Engagement → Outcomes:** Monthly active users and completion rates give way to measurable learning outcomes, skill assessments, and job placement rates.
+2. **Passive Content → Agentic Systems:** Video lectures and quizzes give way to autonomous AI Systems that provide feedback, personalize learning, and automate workflows.
+3. **Reach → Impact:** "10M users" gives way to "X% achieved verified skill gains, and Y% found jobs."
+4. **Interoperability:** A best practice becomes a **buying requirement**. Buyers reject platforms that do not integrate with learning management systems, HR information systems, and skills ecosystems.
+5. **Workforce Upskilling:** Corporate buyers prioritize micro-credentials and simulation-based training. The projected CAGR is 44.8% for 2026–2034.
 
-**Q1 2026 data:**
+**Q1 2026 Data:**
 
-- 36% of K–12 EdTech organizations report declining revenue, compared with 28% in 2024 and 18% in 2023.
-- Global funding from seed to growth rounds stabilizes at $2.8B.
-- 360 M&A transactions span systems, infrastructure, and workforce alignment.
-- The average EdTech revenue multiple was 8.1× in 2025.
-- Seed and Series A funding remains resilient for companies with high net revenue retention.
+- 36% of K–12 EdTech organizations report declining revenue, up from 28% in 2024 and 18% in 2023.
+- Global funding from seed through growth stages stabilizes at $2.8B.
+- 360 M&A transactions focus on systems, Infrastructure, and alignment with workforce needs.
+- EdTech revenue multiples averaged 8.1x in 2025.
+- Seed and Series A funding remain resilient for companies with high net revenue retention.
 
 **Investor Criteria (2026):**
 
 - Capital efficiency: a clear path to profitability
-- Proof of pedagogical efficacy: evidence of learning impact
+- Pedagogical efficacy: evidence that the product improves learning
 - Verifiable skill acquisition: assessments, certifications, and employer validation
-- Interoperability: API-first design and Integration with existing ecosystems
+- Interoperability: API-first design that integrates with existing ecosystems
 
 **Logic Model Requirement (Q1 2026):**
 
-Founders must provide a **Logic Model** or third-party research that demonstrates at least a **10%** improvement in student Mastery or teacher productivity. Products without evidence of impact do not survive budget review.
+Founders must provide a **Logic Model** or third-party research that demonstrates an improvement of **at least 10%** in student Mastery or teacher productivity. Products without evidence of impact do not pass budget review.
 
-- **Skills transparency** is a new buying requirement, not an optional Feature.
-- **Capital efficiency > growth at all costs** — growth at all costs no longer works for seed-stage EdTech companies.
-- Content → Measurable Gains: the question is not "How many completed it?" but "How much did they improve?"
+- **Skills transparency** is a buying requirement, not an option.
+- **Capital efficiency > growth at all costs** — Growth at all costs no longer works for EdTech companies seeking seed funding.
+- Content → Measurable Gains: Measure how much learners improve, not how many finish.
 
 ## Sources
 

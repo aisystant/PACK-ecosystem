@@ -2,28 +2,32 @@
 created: '2026-10-13'
 epistemic_stage: observed
 id: ECO.D.027
-name: Two taxonomies on different axes ≠ a contradiction
+name: Two Taxonomies on Different Axes ≠ Contradiction
 related:
 - ECO.D.026
 trust: draft
 type: distinction
 ---
 
-# ECO.D.027: Two taxonomies on different axes ≠ a contradiction
+# ECO.D.027: Two Taxonomies on Different Axes ≠ Contradiction
 
 ## Distinction
 
-Our product line taxonomy groups products into three generations based on what changes for the person. Our partner’s taxonomy groups offerings into three forms based on the delivery channel. The two taxonomies describe the same domain along different axes, and each party develops its taxonomy independently. The lack of a crosswalk between them does not mean the decisions conflict. It means neither party has mapped the categories across the two axes yet.
+Our product line taxonomy defines three product generations by what changes for the person. Our partner's taxonomy defines three Offer Forms by delivery channel. The two taxonomies describe the same domain along different axes, and each party developed its taxonomy independently. The absence of a mapping does not mean the decisions conflict. It means neither party has built the crosswalk yet.
 
 ## Antipattern
 
-Do not try to reconcile two independently developed taxonomies within your own session by recalculating or mapping categories without the author of the second taxonomy. Do not treat the lack of a crosswalk as a substantive conflict either. Both approaches miss the fact that support for a single entity can span several categories on the other axis. For example, enterprise support spans all product generations.
+Do not try to reconcile two independently developed taxonomies by calculating or mapping categories on your own, without the author of the second taxonomy. Do not treat the absence of a mapping as a substantive conflict either. Both approaches overlook the fact that support for a single entity can span several categories on the other axis. For example, enterprise support spans all product generations.
 
-## Distinction test
+## Distinction Test
 
-“Are these two decisions about the same entity, or two independent ways of dividing the same domain by different criteria?” If it is the latter, build a crosswalk. Discuss the mapping directly with the author of the second taxonomy instead of trying to merge the categories by calculation within your own session.
+"Are these two decisions about the same entity, or two independent ways to classify the same domain using different criteria?" If it is the latter, you need a crosswalk, not a resolution to a contradiction. Discuss the mapping directly with the author of the second taxonomy rather than trying to calculate it on your own.
 
-## Related distinctions
+## Precedent
 
-`ECO.D.026` (different categories of outcomes from the same interaction) also separates two axes of one phenomenon. It concerns product outcomes versus Mastery outcomes, not a crosswalk between taxonomies.
+One party's product line does not map directly to the other party's delivery channels. The crosswalk remains open pending the partner's response. There is no final mapping.
+
+## Related Items
+
+The Community of Engineer-Managers pack (not published in English) defines the related term "Offer Form." `ECO.D.026` (different categories of outcomes from one interaction) also separates two axes of the same phenomenon, but it distinguishes product from Mastery rather than mapping between taxonomies.
 

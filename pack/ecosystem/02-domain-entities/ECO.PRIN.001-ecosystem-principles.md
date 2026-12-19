@@ -11,126 +11,126 @@ s2r_families:
 - F0
 - F4
 status: active
-summary: Rules for how ecosystem participants, organizations, and agents act. Each
-  rule has a status (accepted, in practice, or hypothesis). Nine core principles provide
+summary: Rules for ecosystem participants, organizations, and agents. Each rule has
+  a status (adopted, in practice, or hypothesis), and nine core principles serve as
   a starting point.
 type: principles
 ---
 
 # Intelligence Development Ecosystem Principles
 
-> **How to read this document.** A principle is a rule for action. It tells a participant, organization, or agent what to do or what not to do. The Domain Contract and the Distinctions define terms. The Intelligence Development Ecosystem Architecture describes classifications and structure. The Intelligence Development Ecosystem Concept explains why. Each section heading names a topic. Each principle heading states a rule.
+> **How to read this document.** A principle is a rule of action: what a participant, organization, or agent should or should not do. The domain contract and the distinctions define the terms. The Intelligence Development Ecosystem Architecture describes the classifications and structure. The Intelligence Development Ecosystem Concept explains why. Each section heading names a topic. Each principle heading states a rule.
 >
-> **Principle status.** *Accepted*: a dated pilot decision or current document states the rule, and no one disputes it. *In practice*: the rule is already in use, but no formal decision establishes it. *Hypothesis*: a proposal still to be tested. A hypothesis does not prohibit anything; it invites a test. “Accepted” does not mean “proven.” It guides action but does not report a test result.
+> **Principle status.** *Adopted*: A dated pilot decision or a current document states the principle, and it is not in dispute. *In practice*: The principle already guides work, but no formal decision establishes it. *Hypothesis*: The principle proposes something to test. It does not prohibit anything. *Adopted* does not mean *proven*: it marks a rule to follow, not a test result.
 >
-> **Terms.** The Domain Contract (ECO.BC.001) and the Distinctions (ECO.D.028-034) define Club, active core, Role, Mastery stage, section keeper, domain owner, and IWE (a Template-based personal AI environment). This document does not redefine them. Each principle includes only the context needed to understand it.
+> **Terms.** The domain contract (ECO.BC.001) and the distinctions (ECO.D.028-034) define the Club, active core, Role, Mastery stage, section steward, domain owner, and IWE (a Template-based IWE for personal use). This document does not redefine them. Each principle includes only the context needed to understand it.
 >
-> **Where to start.** Nine principles carry a ★ across several topics. The rest form the full set for further reading. Where available, a document, publication, or dated decision follows the principle.
+> **Core principles to start with.** Nine principles marked ★ give readers a starting point across several topics. Read the remaining principles for the full set.
 
 ## 1. Starting position
 
-**1.1. Do not base your position on what vendors will be unable to do.** Use their capabilities as part of a larger effort rather than competing with them on models. *Accepted.* Source: post 246.
+**1.1. Do not base your position on what vendors cannot do.** Use their capabilities as part of a broader effort instead of competing on models. *Adopted.*
 
-**1.2. ★ Help people in ways that let them continue developing on their own.** Measure your help by what the person can do without you on their next task. *Accepted.* Sources: posts 246 and 247, decision of 10 October.
+**1.2. ★ Help people in a way that lets them keep developing on their own.** Measure the help by what the person can do without us on the next task. *Adopted.*
 
-**1.3. ★ Distinguish using a method you have mastered from developing your ability to work.** Using the method produces results today. Developing your ability changes what results you can achieve tomorrow. Plan and assess them separately. See §1 of the Intelligence Development Ecosystem Concept for this Distinction. *Accepted.*
+**1.3. ★ Distinguish applying a method you have mastered from developing your ability to work.** Applying the method produces a result today. Developing your ability changes what results you can achieve tomorrow. Plan and assess them separately. See §1 of the Intelligence Development Ecosystem Concept for the distinction. *Adopted.*
 
-**1.4. Do not declare a definitive set of best methods.** Development has no final version. Methods improve, including the methods of development itself. *Accepted.* Source: post 246.
+**1.4. Do not declare any set of methods to be definitively best.** Development has no final version. Methods keep improving, including the methods we use to develop. *Adopted.*
 
 ## 2. Core culture
 
-**2.1. ★ Do not hand over your thinking to AI.** Use AI to extend what you can already do. Test yourself: can you explain the decision in your own terms without referring to AI? *In practice.* Source: Creators Manifesto v0.4.
+**2.1. ★ Do not hand your thinking over to AI.** Use AI to build on what you can already do. To check, ask yourself: Can I explain the solution in my own words and justify it without appealing to AI? *In practice.* Source: Creators Manifesto v0.4.
 
-**2.2. Distinguish observation from assumption, and do not wait for complete certainty.** Act, and state what you have confirmed. *In practice.* Source: post of 5 October.
+**2.2. Distinguish observation from assumption. Do not wait for complete certainty.** Act, and note what you have confirmed. *In practice.*
 
-**2.3. Treat errors as reasons to change the method, not to blame the participant.** A failure in practice signals that the method needs improvement. *In practice.* Source: post of 5 October.
+**2.3. Treat errors as reasons to improve the method, not to blame the participant.** A failure in practice signals that the method needs improvement. *In practice.*
 
-**2.4. Be honest about how confident you are, and update your beliefs.** A good participant is not always right. They say how sure they are. *In practice.*
+**2.4. State your confidence honestly and update your beliefs.** A good participant is not always right, but is honest about how sure they are. *In practice.*
 
 ## 3. Roles and entry
 
-**3.1. Describe work in terms of roles, not people.** One person can play several roles. A person can perform a role themselves or have an AI agent or another person perform it. The Intelligence Development Ecosystem Architecture lists the roles and the ways to perform them. *Accepted.* Sources: decision of 25 October on roles, 22 October material on pipeline roles, Iron Human concept.
+**3.1. Describe work in terms of Roles, not people.** One person can perform several Roles. A person can perform a Role themselves, delegate it to an AI agent, or have someone else perform it. The Intelligence Development Ecosystem Architecture lists the Roles and ways to perform them. *Adopted.* Source: Iron Human concept.
 
-**3.2. Keep Role, Mastery stage, and membership status separate.** These are three independent axes: what a person does, what they have achieved, and how they relate to the Community. *Accepted.* Sources: decisions of 25 October on roles and the role matrix.
+**3.2. Keep Role, Mastery stage, and membership status separate.** These are three distinct axes: what people do, what they have achieved, and how they relate to the Community. *Adopted.*
 
-**3.3. ★ Make it possible to join without buying anything.** Anyone with an account can join the Club, the wider Community. Regular contributors join the active core through selection. Selection serves an operational purpose; it does not rank people by worth. *Accepted.* Source: decision of 25 October on the Community.
+**3.3. ★ Let people join without buying anything.** Anyone with an account can join the Club, the wider Community. Entry to the active core, whose members contribute regularly, requires selection. Selection serves an operational purpose. It does not rank people by worth. *Adopted.*
 
-**3.4. Do not let participants drop out unnoticed.** Track each participant's status so you can see when they get stuck. *In practice.* Source: ECO.SC (promotion service).
+**3.4. Do not lose track of a participant without noticing.** Each participant has a traceable state, so you can see when someone gets stuck. *In practice.* Source: ECO.SC (promotion service).
 
-**3.5. Do not make leaving the original environment a goal.** Environment options are not Mastery stages and do not depend on a subscription. Choose an environment based on how well it supports the person's activities. *Accepted* in this narrower form, replacing “success means outgrowing your environment.” Source: post 246.
+**3.5. Do not make leaving the original Environment a goal.** Environment options are not Mastery stages and do not depend on a subscription. Choose the Environment that best supports the person's activities. *Adopted* in a less restrictive form than “success means outgrowing the Environment.”
 
 ## 4. How to create value
 
-**4.1. ★ Find the smallest change that removes the main Constraint.** The smallest sufficient change may still take substantial effort. Do not set a universal threshold in advance. *Accepted.* Sources: post 246, Iron Human concept, Theory of Systemic Evolution of Methods.
+**4.1. ★ Find the smallest sufficient Change that removes the main Constraint.** The smallest sufficient Change may still take considerable effort. There is no universal threshold. *Adopted.* Sources: Iron Human concept; theory of systemic evolution of methods.
 
-**4.2. Keep the things you change separate.** Track project results, the person's development, the environment's development, and what the person and environment can do together. You can leave a category blank. This rule covers what to change and record. See 8.6 for how to measure development. *Accepted.* Source: Iron Human concept.
+**4.2. Keep the targets of Change separate.** Track the project result, the person's development, the Environment's development, and what the person and Environment can do together separately. It is fine to leave a slot empty. This principle covers what to change and record. Section 8.6 covers how to measure development. *Adopted.* Source: Iron Human concept.
 
-**4.3. Do not take one good answer as proof of development.** *Accepted.* Source: Intelligence Development Ecosystem Concept, §1.
+**4.3. Do not treat a single good answer as evidence of development.** *Adopted.* Source: Intelligence Development Ecosystem Concept, §1.
 
-**4.4. Build Knowledge about how people use a method: who uses it, under what conditions, and with what results.** A description alone is not enough. *In practice.* Source: post 246.
+**4.4. Build Knowledge about who applies the Method, under what conditions, and with what results.** A description alone is not enough. *In practice.*
 
-**4.5. Choose who or what performs the method and how to implement it. Use verifiable code for what you can formalize.** The model decides; the code calculates. *In practice.* Sources: post 246, DP.ARCH.012.
+**4.5. Choose the performer and implementation to suit the Method. Give work you can formalize to verifiable code.** The model makes decisions. The code performs calculations. *In practice.* Source: DP.ARCH.012.
 
 ## 5. Environment and data
 
-**5.1. Do not tie the work to one model or provider.** Models are replaceable. The environment you build up over time lasts. Principle 1.1 addresses the organization's position; this rule addresses how to set up the work itself. *Accepted.* Sources: Creators Manifesto v0.4, post 246.
+**5.1. Do not tie work to a single model or vendor.** Models are replaceable. The Environment you build up lasts. Principle 1.1 concerns the organization's position. This principle concerns how you organize the work itself. *Adopted.* Source: Creators Manifesto v0.4.
 
-**5.2. Verify portability by resuming the work.** Copying files does not prove that you can continue working. *In practice.* Source: post 246.
+**5.2. Test portability by continuing the work.** Copying files does not prove that you can continue. *In practice.*
 
-**5.3. ★ Keep people in control of their data.** They can always export or delete it, with or without a subscription. *Accepted.* Sources: post 246, decision of 25 October on the economy.
+**5.3. ★ Keep people in control of their data.** People can export or delete their data at any time, regardless of subscription. *Adopted.*
 
-**5.4. Distinguish storage, working state, and the context of a model call.** The environment's Memory is not the model's Memory or the chat history. *In practice.* Source: post 246.
+**5.4. Distinguish storage, working state, and the context of a model call.** The Environment's Memory is distinct from both model Memory and chat history. *In practice.*
 
-**5.5. Start with the functions the environment needs, and make implementations replaceable.** *In practice.* Source: post 246.
+**5.5. Design around functions and make implementations replaceable.** *In practice.*
 
-**5.6. Share only what is necessary and authorized.** Personal environments remain independent. File content according to who owns the space where the recipient accepts the result: a shared proposal, a document for a specific organization, or a personal space. *Accepted.* Source: post 246.
+**5.6. Share only what is necessary and permitted.** Personal Environments remain independent. Route content according to who receives and owns the result: a shared proposal, a document for a specific organization, or personal material. *Adopted.*
 
 ## 6. Streams and shared rules
 
-**6.1. Keep each shared rule and list in one place.** Link to it from other documents. *In practice.* Source: post 246.
+**6.1. Keep each shared rule and list in one place.** Other documents refer to that source. *In practice.*
 
-**6.2. Agree on terms before building products.** Before building a product around a new concept, record its name and how it differs from related concepts. *In practice.* Source: post of 5 October.
+**6.2. Agree on terms before building products.** Before building a product around a new concept, record its name and how it differs from related concepts. *In practice.*
 
-**6.3. Choose how to reuse external work based on what you need.** Integrate it, use its description, or adopt the method. Do not import the entire Architecture. *In practice.* Source: post 246.
+**6.3. Adopt external work in a way that fits the situation.** Integrate an external tool, use an existing description, or adopt a Method. Do not bring over the entire Architecture. *In practice.*
 
-## 7. Economy
+## 7. Economics
 
-**7.1. ★ Charge only for what participants cannot take with them to their own agent.** This includes officially credited results, recognition, comparison with a group, and organized collaboration. Do not charge for what a provider or the participant's own agent can do just as well. *Accepted.* Source: decision of 25 October on the economy.
+**7.1. ★ Charge only for what people cannot take with them to their own agent.** Examples include credit for results, recognition, comparison with a group, and organized collaboration. Do not charge for anything a vendor or a person's own agent can do just as well. *Adopted.*
 
-**7.2. Do not put shared methods and services behind a subscription if users can run them with a vendor.** Principle 7.1 says what you can charge for. This rule says what must stay open. *Accepted.* Sources: post 246, Creators Manifesto v0.4.
+**7.2. Do not put shared Methods or Services that can run with a vendor behind a subscription.** Principle 7.1 says what you can charge for. This principle says what must stay open. *Adopted.* Source: Creators Manifesto v0.4.
 
-**7.3. Keep points and bonuses separate.** Points recognize contributions and count only if the person has an account. Bonuses are separate and can be used for payment. *Accepted.* Source: decision of 25 October on the economy.
+**7.3. Keep points and bonuses separate.** Points recognize contributions, and only people with an account accrue them. Bonuses are separate and can be used for payment. *Adopted.*
 
-**7.4. Treat maintenance of the environment (the Template-based IWE that we maintain) as a contribution users cannot take with them.** It is a basis for charging as long as we provide the maintenance. *Accepted.* The decision of 25 October on what to charge for reaffirmed this rule.
+**7.4. Treat maintenance of the Environment as a contribution users cannot take with them when we maintain their Template-based IWE.** Charge for this maintenance only while we provide it. *Adopted.* The pilot reaffirmed what the paid offering includes on 25 October.
 
 ## 8. Recognition, quality, and Knowledge
 
-**8.1. ★ Do not treat a claim as confirmation.** A report from a person or an agent is not proof. Look for an observable result. *Accepted.* Source: post 246.
+**8.1. ★ Do not treat a claim as confirmation.** A report from a person or an agent is not proof. Confirm the claim with an observable result. *Adopted.*
 
-**8.2. Give credit only when an independent reviewer verifies the result against public criteria and provides a record the participant can keep.** This applies 8.1 to results that count toward credit. Keep the record private, not the method. *Accepted.* Sources: 22 October material on pipeline roles, Iron Human concept.
+**8.2. Award credit only when an independent Verifier checks the result against public criteria and creates a record the participant can take with them.** This applies principle 8.1 to results that count for credit. Keep the record private, not the Method. *Adopted.* Source: Iron Human concept.
 
-**8.3. Recognize actual contributions, not formal status.** A Profile shows what the person created and what others used, not their diploma. *Accepted.*
+**8.3. Recognize real contributions, not formal status.** The Profile shows what the person creates and what others use, not what diploma the person holds. *Adopted.*
 
-**8.4. Test this in practice: publish the rules for awarding points and prevent abuse.** This is a proposal to test, not a requirement. *Hypothesis.*
+**8.4. Test this in practice: publish the rules for awarding points and guard against inflated scores.** This is a proposal to test, not a requirement. *Hypothesis.*
 
-**8.5. State readiness honestly.** Say whether each function works, has approval to be built, or remains an idea or hypothesis. *Accepted.* Source: post 246.
+**8.5. State readiness honestly.** For each function, say whether it works, whether there is a decision to build it, or whether it remains an idea or hypothesis. *Adopted.*
 
-**8.6. Do not reduce development to one number.** Measure five dimensions separately. See §9, “How development is verified,” in the Intelligence Development Ecosystem Concept. Subscriber counts and conversion rates do not measure independence. *Accepted.* Source: decision of 10 October.
+**8.6. Do not reduce development to a single number.** Measure five dimensions separately. See §9, “How we assess development,” in the Intelligence Development Ecosystem Concept for the list. Subscriber counts and conversion rates do not measure independence. *Adopted.*
 
 ## 9. Developing the ecosystem itself
 
-**9.1. ★ Change shared rules through the section keeper.** The section keeper accepts or rejects proposals for the shared section. Domain owners propose changes through pull requests. Record the decision. *Accepted.* The pilot confirmed the section keeper model on 25 October.
+**9.1. ★ Change shared rules through the section steward.** Domain owners propose Changes through pull requests. The section steward accepts or rejects each proposal. Record the decision. *Adopted.*
 
-**9.2. State what each level gains and loses when levels conflict.** “Develop everything” is not enough. For example, automation can reduce opportunities for people to practice, and a single AI can reduce the variety of methods. Before choosing one solution for everyone, record what others give up. *Accepted.* Source: decision of 25 October on the framework.
+**9.2. State what each level gains or loses when levels conflict.** “Develop everything” is not enough. Automation can reduce opportunities for human practice, and a single AI can reduce the variety of Methods. Before choosing one solution for everyone, record what others lose. *Adopted.*
 
-**9.3. Let the environment propose improvements to itself within its authority. A person decides.** A new version is not proof of improvement. Verify it in proportion to the risk. *In practice.* Sources: post 246, post of 5 October.
+**9.3. Let the Environment propose Improvements to itself within its authority. Let the person decide.** A new version is not proof of Improvement. Make the depth of the check match the risk. *In practice.*
 
 ## What this document does not cover
 
-- Definitions, classifications, or lists. See the Domain Contract, the Distinctions, and the Intelligence Development Ecosystem Architecture.
-- Figures, prices, deadlines, or priorities for a specific organization. See its strategy documents. The Creators Manifesto (ECO.CONCEPT.002) describes the access standard, including the amount and hours.
-- Tokens, token issuance, or reward hierarchies. The ecosystem decided not to use tokenomics.
-- The claim that success means outgrowing the original environment or the promise that agents in a configured environment “must” create programs on their own. See 3.5 and 9.3 for the narrower versions.
-- Illustrative references such as the scale of civilizations by energy use and the Primer from *The Diamond Age*. These belong in the Creators Manifesto.
-- Rules for app catalogs, reminders, or MCP tracking queues. These are part of the Platform implementation (PACK-digital-platform).
+- Definitions, classifications, and lists. See the domain contract, the distinctions, and the Intelligence Development Ecosystem Architecture.
+- Figures, prices, deadlines, and priorities for a specific organization. See that organization's strategy documents. The Creators Manifesto (ECO.CONCEPT.002) describes the access standard, including the amount and hours.
+- Tokens, token issuance, and reward hierarchies. The ecosystem no longer uses tokenomics.
+- The claim that success means outgrowing the original Environment, or the promise that agents in a configured Environment must create programs on their own. Principles 3.5 and 9.3 retain narrower versions of these ideas.
+- Illustrative references such as the Kardashev scale and the Primer from *The Diamond Age*. See the Creators Manifesto.
+- Rules for app catalogs, reminders, and MCP tracking queues. These are Platform implementation details (PACK-digital-platform).
 

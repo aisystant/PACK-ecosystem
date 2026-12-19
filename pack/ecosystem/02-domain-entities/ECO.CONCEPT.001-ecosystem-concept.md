@@ -19,12 +19,12 @@ s2r_families:
 - F0
 - F4
 status: active
-summary: Why the ecosystem exists and what develops in it. The main idea is that people
-  create systems using Systems Thinking and their own AI environments. The concept
-  covers three systems, community culture and the Method Library, three Need owners,
-  what work creates, three AI environment states, six levels, self-sustaining development
-  and transitions between work and development, development culture, five dimensions
-  of results, Methods as shared content, and who builds the ecosystem.
+summary: Why the ecosystem exists and what develops within it. The core idea is that
+  people create systems using Systems Thinking and their own AI Environments. The
+  concept covers three systems, community culture and the Method Library, three Need
+  owners, what work produces, three states of the AI Environment, six levels, self-sustaining
+  development and transitions between work and development, the Culture of Development,
+  five dimensions of results, Methods as shared content, and who builds the ecosystem.
 type: concept
 updated: 2026-11-20
 version: 3
@@ -40,11 +40,11 @@ version: 3
 
 </summary>
 
-This document explains why the ecosystem exists and what develops in it. The Domain context file (ECO.BC.001) defines what the Domain includes and where its boundaries lie. Intelligence Development Ecosystem Architecture (ECO.ARCH.001) describes how the ecosystem works, including its Roles, Streams, and economy. You can give this document to your AI agent. It names the objects, how they relate, and the rules the agent can use to organize work.
+This document explains why the ecosystem exists and what develops within it. The Domain context file (ECO.BC.001) defines what the Domain includes and where its boundaries lie. Intelligence Development Ecosystem Architecture (ECO.ARCH.001) describes how the ecosystem works: its Roles, Streams, and economy. You can give this document to your AI agent. It names the objects, their relationships, and the rules the agent can use to organize work.
 
-Five documents describe the ecosystem, its digital Platform, and a person's AI environment. [Five Ecosystem Documents (ECO.MAP.003)](https://github.com/aisystant/PACK-ecosystem/blob/main/pack/ecosystem/07-map/ECO.MAP.003-five-documents.md) explains what each document covers and how they relate. This is the first document. It defines the three Need owners and what work creates. [Needs (DP.MAP.005)](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/07-map/DP.MAP.005-mcp-scenarios.md) uses these categories to label Needs. [Platform and IWE Architecture (DP.ARCH.001)](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/02-domain-entities/DP.ARCH.001-platform-architecture.md) describes how the Platform and IWE work. [State by Need](https://github.com/aisystant/DS-ecosystem-development/blob/main/C.IT-Platform/C2.IT-Platform/C2.3.Operations/Goals-State/state-by-goals.md) describes what already works.
+Five documents describe the ecosystem, its digital Platform, and a person's AI Environment. [Five Ecosystem Documents (ECO.MAP.003)](https://github.com/aisystant/PACK-ecosystem/blob/main/pack/ecosystem/07-map/ECO.MAP.003-five-documents.md) explains what each document covers and how they relate. This document comes first. It defines the three Need owners and what work produces. [Needs (DP.MAP.005)](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/07-map/DP.MAP.005-mcp-scenarios.md) uses these categories to classify Needs. [Platform and IWE Architecture (DP.ARCH.001)](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/02-domain-entities/DP.ARCH.001-platform-architecture.md) describes the design. [Status by Need](https://github.com/aisystant/DS-ecosystem-development/blob/main/C.IT-Platform/C2.IT-Platform/C2.3.Operations/Goals-State/state-by-goals.md) shows what already works.
 
-The founder's documents about their life's work, including the mission and charter, remain the founder's own. The concept refers to them without restating them.
+The founder's mission and charter for their life's work remain the founder's own documents. This concept refers to them without restating them.
 
 </details><!-- /fold -->
 
@@ -56,17 +56,17 @@ The founder's documents about their life's work, including the mission and chart
 
 </summary>
 
-The main idea is to create systems. A person creates systems at work and in life using Systems Thinking and their own AI environment. The Creators Manifesto (ECO.CONCEPT.002 §3 “Who is a Creator?” and §7 “Three inner foundations”) describes what makes someone a Creator and what inner foundations they draw on. This document does not repeat that material.
+The core idea of the ecosystem is that people create systems in their work and lives using Systems Thinking and their own AI Environments. The Creators Manifesto defines a Creator and describes what they draw on internally (ECO.CONCEPT.002, §3 “What is a Creator?” and §7 “Three inner foundations”). This document does not repeat those descriptions.
 
-As AI capabilities grow, models take on more tasks that once required people. That does not make human development pointless. New capabilities make previously inaccessible projects possible, and new projects call for new Methods, Mastery, and ways to work together. Improvement has no endpoint. Each use of a Method under new conditions refines it, and each result becomes the starting point for the next Step (continuous development as a cycle, MIMDEV1:1).
+As AI capabilities grow, models will take on much of the work that once required a person. That does not make human development pointless. New capabilities make previously out-of-reach projects possible. Those projects call for new Methods, new Mastery, and new ways of working together. Improvement has no fixed endpoint: each use of a Method in new conditions refines it, and each result becomes the starting point for the next Step (endless development as a cycle, MIMDEV1:1).
 
-A powerful model does not improve a person's life or work on its own. The result depends on how the person organizes work with their AI environment and whether they can improve how they work together. The intelligence development ecosystem helps people and their AI environments develop together and pass proven ways of working from one participant to another.
+A capable model does not improve a person's life and work on its own. The result depends on how the person organizes work with their AI Environment and whether they can improve how they work together. The Intelligence Development Ecosystem helps people and their AI Environments develop together and share ways of working that participants discover and test.
 
-Technological singularity is the name for a hypothetical situation in which technology, especially AI, changes faster than any one person can keep up with and master its capabilities. In that situation, a person has two key Needs: to turn changes in the world and their own growth into new Opportunities in life and work every day (Need 124, IWE Promise DP.SC.231 in the digital Platform Pack), and to develop with the benefit of proven Experience, support, and recognition from other people (Need 123, Promise ECO.SC.009). **Status: hypothesis.**
+The technological singularity is a hypothetical situation in which technology, especially AI, changes faster than an individual can track and learn to use its capabilities. In that situation, a person has two key Needs: to turn changes in the world and their own growth into new Opportunities in their life and work every day (Need 124, IWE Promise DP.SC.231, digital Platform Pack), and to develop with the benefit of other people's tested Experience, support, and recognition (Need 123, Promise ECO.SC.009). **Status: hypothesis.**
 
-When Methods and tools change faster than textbooks can describe them, what matters most is not a fixed body of Knowledge but a continually updated record of tested practice: evidence of how people applied a Method, what worked, and where it failed. A person who takes on increasingly complex work needs more than Knowledge and AI. They also need other people's Experience, support, recognition, and substantive criticism. Each participant develops while expanding others' Opportunities to develop by sharing their Experience (Promise ECO.SC.009). **Status: hypothesis.**
+When Methods and tools change faster than textbooks can describe them, the most valuable thing to pass on is not a fixed body of Knowledge but a growing record of tested Experience: evidence of how people apply a Method, what results they get, and where it fails. A person who takes on increasingly complex work needs more than Knowledge and AI. They also need other people's Experience, support, recognition, and substantive criticism. Each participant develops their own abilities and helps others develop by making their Experience available (Promise ECO.SC.009). **Status: hypothesis.**
 
-Working with a Method you already master differs from developing your ability to work (MIMDEV1:2.1-2.2). The first produces results today. The second changes what results are possible tomorrow. The ecosystem supports both, but its distinctive goal is the second.
+Using a Method you already master differs from developing your ability to work (MIMDEV1:2.1–2.2). The first produces a result today. The second changes which results are possible tomorrow. The ecosystem supports both, but its distinctive goal is the second.
 
 </details><!-- /fold -->
 
@@ -78,23 +78,23 @@ Working with a Method you already master differs from developing your ability to
 
 </summary>
 
-Three systems develop: the person, their AI environment, and the Iron Human, the hybrid system they form when they work together (Distinction ECO.D.029). The person remains the one who acts: they set the goals and decide which Changes to accept. Calling the person a System means only that they, too, have characteristics that change.
+Three systems develop: the person, their AI Environment, and the Iron Human, the hybrid system they form when they work together (Distinction ECO.D.029). The person still directs the work: they set goals and decide which Changes to accept. Calling the person a system simply means that they, too, have characteristics that change.
 
-The person participates in the ecosystem as one of its people. Their AI environment participates as one of its technical systems. Together they form an Iron Human. The ecosystem brings together many people and their environments, as well as organizations and communities. It gives them shared Methods, recognition, and ways to work together.
+The person participates in the ecosystem as one of its people. Their AI Environment participates as one of its technical systems. Together, they form an Iron Human. The ecosystem brings together many people and their Environments, as well as organizations and Communities. It gives them shared Methods, recognition, and Opportunities to work together.
 
-A person's abilities and established ways of living and acting change. A personal or team AI environment includes the person's assistants and tools. They follow rules for interaction, retain Memory, and have access to Knowledge. A team AI environment works like a personal one: team members each work in their own AI environment and give one another access to shared materials. Whether the environment needs dedicated team scenarios beyond this remains a hypothesis. Switching models or AI providers must not cause losses. People always keep their materials, and environments should work as consistently as possible across providers. The AI environment develops when it gets durably better at applying Methods to tasks, retaining relevant context, checking results, and using Experience from previous work. The intended result is that the AI environment notices the limits of its own answers and Methods and proposes ways to update how it works. The person sets the goals and decides which Changes to accept. The Iron Human is the System formed by a person and their personal AI environment working together. Its characteristics also develop. Each of the three systems has its own characteristics, indicators for those characteristics, and indicator values. A shared characteristic name does not make the indicators the same: human productivity and Iron Human productivity require different measures. One good answer does not demonstrate sustained development. A shared direction does not mean that these systems, teams, and society develop through the same Methods.
+A person's abilities and established ways of living and acting change. A personal or team AI Environment includes the person's assistants and tools. They follow interaction rules, retain Memory, and access Knowledge. A team AI Environment works like a personal one: team members each work in their own AI Environment and give one another access to shared materials. Whether teams need additional scenarios remains a hypothesis. People must be able to switch models or AI providers without losing anything. Their materials always stay with them, and Environments from different providers should behave as similarly as possible. An AI Environment develops when it gets consistently better at applying Methods to tasks, retaining relevant context, checking results, and using Experience from previous work. The intended result is that the AI Environment notices the limits of its answers and Methods and proposes ways to update how it works. The person sets goals and decides which Changes to accept. The Iron Human is the system formed by a person and their personal AI Environment when they work together. Its characteristics develop as well. Each of the three systems has its own characteristics, indicators, and indicator values. A shared name does not mean a shared measure: human productivity and Iron Human productivity require different measures. One good answer does not prove sustained development. A common direction does not mean that these systems, teams, and society use the same Methods to develop.
 
 <details><!-- fold -->
 <summary>
-<a id="21-what-sustains-development-of-the-three-systems"></a>
+<a id="21-what-sustains-the-development-of-the-three-systems"></a>
 
-### 2.1. What sustains development of the three systems
+### 2.1. What sustains the development of the three systems
 
 </summary>
 
-The ecosystem depends on its Community, and the Community draws its strength from its culture (section 8, “Development culture”; for rules of action, see Intelligence Development Ecosystem Principles, ECO.PRIN.001 §2 “Culture core”). The Community develops Methods for work and life in the AI era. These cover how to create systems using Systems Thinking, engineering, and management, and how to develop yourself and your AI environment systematically. The Methods a person masters shape their way of life: how they set goals, work with their AI environment, and see work through to a result.
+The ecosystem relies on its Community, and the Community draws its strength from its culture (see section 8, “Culture of Development,” and the rules for action in ECO.PRIN.001 §2, “Core of the culture”). The Community deliberately develops Methods for working and living in the AI era: how to create systems using Systems Thinking, engineering, and management, and how to develop yourself and your AI Environment systematically. The Methods people master shape how they live: how they set goals, work with their AI Environments, and see work through to a result.
 
-The ecosystem Community develops the Method Library, which stores descriptions of the Community's Methods. Participants use the descriptions to test Methods under different conditions and pass them on to others. See Intelligence Development Ecosystem Architecture (ECO.ARCH.001 §3.1 “Method Library”) for the definition and section 10, “Methods as shared content,” for the role of Methods.
+The Method Library holds descriptions of the Community's Methods, and the ecosystem Community develops it. Participants use these descriptions to test Methods in different conditions and pass them on to others. See ECO.ARCH.001 §3.1, “Method Library,” for the definition and section 10, “Methods as shared content,” for how Methods serve as shared content.
 
 </details><!-- /fold -->
 
@@ -108,47 +108,47 @@ The ecosystem Community develops the Method Library, which stores descriptions o
 
 </summary>
 
-Distinguish two things. First, the person decides whether to take on a Need, including on behalf of the Iron Human. Second, the Need has an owner. That owner determines how to label the Need, and the deciding factor is who produces the result (see below). There are three kinds of Need owner. Five Ecosystem Documents (ECO.MAP.003) describes how a Need leads to Platform work: “Need → Platform and IWE Promise → Change to a Platform or IWE System → Release.”
+Two relationships matter here. The first concerns who decides to address a Need. The person makes that decision, including on behalf of the Iron Human. The second concerns who owns the Need. The owner determines how to classify the Need, and the test is who produces the result, as explained below. There are three Need owners. ECO.MAP.003 explains how a Need reaches Platform work: Need → Platform and IWE Promise → Change to a Platform or IWE system → Release.
 
-- **Iron Human** — The person and their AI environment take on a Need together and meet it. This includes external results, such as an order, a product, or the person's life's work, as well as the collaboration itself and any Work Products they produce together. Examples include a post, notes, a summary, or a contribution to a Pack. The person still decides whether to take on the Need.
-- **Person** — The person owns Needs that concern Changes to themselves or their property. These include their Mastery and development, their AI environment as something they own and can update, fix, or replace, and their access, account, and money.
-- **Ecosystem builders** — These are the people and organizations that build the shared Platform, write environment Templates and Method Libraries, and prepare people for Roles. They form a separate System with its own Needs (section 12, “Who builds the ecosystem”).
+- **Iron Human** — A person and their AI Environment address and meet the Need together. This covers external results such as a client deliverable, a product, or an undertaking in the person's life; the joint work itself; and any Work Products they create together, including their own posts, notes, summaries, and contributions to a Pack. The person still decides whether to address the Need.
+- **Person** — The person owns Needs that concern Changes to themselves or their property. This includes their own Mastery and development, their AI Environment as something they own and can update, repair, or replace, and their access, account, and money.
+- **Ecosystem Builders** — The people who build the shared Platform, write Environment Templates and Method Libraries, and prepare people for Roles. They form a separate system with different Needs (see section 12, “Who builds the ecosystem”).
 
-The AI environment has no Needs of its own. It has functions: it executes, remembers, searches, teaches, and proposes Changes to itself. The Need owner and what the work creates determine the environment's Role (section 4, “What work creates”).
+An AI Environment does not have Needs. It has functions: it executes, remembers, searches, teaches, and proposes Changes to itself. Its Role in the work depends on who owns the Need and what the work produces (see section 4, “What work produces”).
 
-To identify the owner, ask who produces the result. If the person and their AI environment produce it together, the Need belongs to the Iron Human, even if the result belongs to the person or goes into shared resources. For example, a person writes a post with their AI environment. The Need belongs to the person when the result is a Change to the person or their property.
+The test for ownership is who produces the result. If a person and their AI Environment produce it together, it is an Iron Human Need, even if the result belongs to the person or becomes a shared resource. For example, a person and their AI Environment write a post together. A person owns the Need when the result is a Change to that person or their property.
 
 </details><!-- /fold -->
 
 <details><!-- fold -->
 <summary>
-<a id="4-what-work-creates"></a>
+<a id="4-what-work-produces"></a>
 
-## 4. What work creates
+## 4. What work produces
 
 </summary>
 
-| What the work creates | Person's Role | AI environment's Role | Measure (section 9, “How to verify development”) |
+| What the work produces | The person's Role | The AI Environment's Role | Measure (section 9, “How to assess development”) |
 |---|---|---|---|
-| External result: product, order, project, or life's work | Practitioner in their specialty | Executes, remembers, searches, and coordinates agents | Does the result meet the recipient's Needs? |
-| Person in a new state: Mastery | Learner and Creator of their own development | Mentor: acts as a tutor, subject specialist, and assessor alongside a human Mentor | What can the person now do and notice? Do they start the next cycle on their own? |
-| New version of the AI environment: updated descriptions of rules, Roles, Memory, and Skills | Owns and configures the environment and decides which Changes to accept | Notices the limits of its answers, then proposes and applies a Change | What does the environment now do better on subsequent tasks? |
-| Iron Human in a new state: collaboration | Leads the partnership and decides what to delegate, how to frame the task, and how to accept the result | Acts as an execution team and reports back | Productivity of the partnership, measured differently from human productivity |
-| Shared resources: people ready to take on Roles, and documents in libraries and Packs | Author, Mentor to others, and leader | Connects the person to shared resources: prepares contributions and brings in others' Methods | Do others use the approach? |
+| External result: a product, client deliverable, project, or undertaking in the person's life | Practitioner in their field | Executes tasks, retains Memory, searches, and coordinates agents | Does the result meet the recipient's Needs? |
+| Person in a new state: Mastery | Learner who takes charge of their own development | Mentor: tutors, provides subject expertise, and assesses progress alongside a human Mentor | What can the person now do and notice? Do they start the next cycle on their own? |
+| New version of the AI Environment: updated descriptions of its rules, Roles, Memory, and Skills | Owns and configures the Environment; decides which Changes to accept | Notices the limits of its answers and proposes and applies a Change | What does the Environment now do better on subsequent tasks? |
+| Iron Human in a new state: joint work | Leads the pairing: decides what to delegate, how to specify tasks, and how to accept results | Acts as a team that does the work and reports back | Productivity of the pair, measured differently from the person's productivity |
+| Shared resources: people prepared for Roles and documents in Libraries and Packs | Author, Mentor to others, leader | Prepares contributions and brings in Methods from others | Do others use the way of working that was discovered? |
 
-What the work creates is not the way of working or the Method itself. It creates documents that describe them, and develops the people and environments that use them. If the environment simply does a job with the person, they produce an external result without changing either the person or the environment. One Session often covers two rows at once, as when someone digs a hole and learns to dig. In that case, the Session has two distinct success criteria. That is why the agreement for each work item has two fields: what the work concerns and how it should change, and how the AI environment participates: “do it for me” or “train me.” If the person also develops in the same Session, record that as a second work item with its own success criterion. The environment teaches when the work concerns the person's Mastery.
+A piece of work does not produce a way of working or a Method as its result. It produces documents that describe them and people and Environments that work from those descriptions. If the Environment simply helps the person do a task, they produce an external result without changing themselves. One Session often covers two rows at once: a person can dig a hole and learn how to dig. In that case, the Session has two separate success criteria. The agreement for each piece of work therefore has two fields: what the work addresses and what Change it should produce, and how the Environment participates: “do it for me” or “train me.” If the person also develops in the same Session, record that as a second piece of work with its own success criterion. The Environment teaches when the work focuses on the person's Mastery.
 
 </details><!-- /fold -->
 
 <details><!-- fold -->
 <summary>
-<a id="5-three-ai-environment-states"></a>
+<a id="5-three-states-of-the-ai-environment"></a>
 
-## 5. Three AI environment states
+## 5. Three states of the AI Environment
 
 </summary>
 
-A person's AI environment is in one of three states: hosted by a provider, based on a Template on their own computer, or built and managed by the person. Provider-hosted options include the model provider's chat or a test environment from the Community of Engineer-Managers connected to the Platform's MCP server. Neither requires a Template because the MCP server provides the instructions. No state outranks another. There is no ladder of environments (section 13, “What the concept does not claim”). A person who switches environments or changes its state remains part of an Iron Human. Their AI environment changes, but the way they work together must carry over without loss (section 2, “What develops: three systems”). When tracking Changes (ECO.MAP.003), the person sees Changes in three forms of IWE: Template-based IWE, Vendor-hosted IWE, and Developer IWE, where the author tests Changes. “Provider” in this concept means the same thing as “vendor” in the tracking documents.
+A person's AI Environment takes one of three forms: provider-hosted, template-based on their own computer, or self-built and self-managed. The provider-hosted form uses either the model provider's chat or a Community of Engineer-Managers setup connected to the Platform MCP server. It needs no Template because MCP supplies the instructions. No form ranks above another. There is no ladder of Environments (see section 13, “What the concept does not claim”). When a person switches Environments or changes how theirs runs, the person and their AI Environment still form an Iron Human. The Environment changes, but their joint work must carry over without loss (see section 2, “What develops: three systems”). Change tracking (ECO.MAP.003) shows Changes across three types of IWE: Template-based IWE, Vendor-hosted IWE, and Developer IWE, where the author tries out Changes. This concept uses “provider” to mean the same thing as “vendor” in the Change tracking documents.
 
 </details><!-- /fold -->
 
@@ -156,38 +156,38 @@ A person's AI environment is in one of three states: hosted by a provider, based
 <summary>
 <a id="6-where-change-is-observed-six-levels"></a>
 
-## 6. Where Change is observed: six levels
+## 6. Where change is observed: six levels
 
 </summary>
 
-The six levels are the individual, the team, the organization, the Community, society, and civilization.
+The concept looks at six levels: individual, team, organization, Community, society, and civilization.
 
-| Level | Desired Change | Connection to the next level |
+| Level | Desired change | Link to the next level |
 |---|---|---|
-| Individual | The person changes how they live, work, and develop. This includes finding the main Constraint and setting up self-sustaining development for themselves and their AI environment. | The team can share the individual's mastered Methods and AI environment by sharing context, Roles, and results (hypothesis). |
-| Team | A team that works systematically, a development office, and a team AI environment help improve the participants, their collaboration, and the systems they create. | Methods that work in a team can become organizational norms when the organization tests and selects ways of working (hypothesis). |
-| Organization | An organization, such as a business or school, creates conditions in which people's development expands its capabilities and those capabilities help people develop. The organization tests and selects ways of working. | The organization can share proven Methods and evidence of their use with the Community, which can test them further and bring in new people and Methods (hypothesis). |
-| Community | People collect, test, improve, and share Knowledge, Methods, and Experience. They support one another in developing themselves and their AI environments. | Methods and examples that pass Community testing can spread into society as shared Knowledge, norms, and ways of acting (hypothesis). |
-| Society | A culture of independent thinking, continuous development, creation, and human-AI collaboration spreads under conditions of uncertainty. | Social culture, embodied in institutions and examples, can pass accumulated Methods to later generations and other societies. In this way, the Methods become part of civilization's heritage (hypothesis). |
-| Civilization | Humanity preserves and develops its accumulated Knowledge and Methods across societies and generations as AI capabilities grow rapidly. | This closes the cycle: preserved Knowledge and Methods become a starting point for the next generation (continuous development, MIMDEV1:1) (hypothesis). |
+| Individual | Change how a person lives, works, and develops. This includes identifying the main Constraint and establishing Self-sustaining Development for themselves and their AI Environment. | A team can adopt the Methods a person masters and share access to their AI Environment by transferring context, Roles, and results (hypothesis). |
+| Team | A team that works systematically, a development office, and a team AI Environment help improve participants' abilities, their joint work, and the systems they create. | Methods that prove effective in a team can become organizational norms when the organization tests and selects ways of working (hypothesis). |
+| Organization | An organization, such as a business or school, creates conditions in which people expand its capabilities by developing their own, and the organization's capabilities in turn help people develop. The organization tests and selects Methods in its own Environment. | The organization can share tested Methods and evidence of their use with the Community. In return, it can get independent feedback, meet new people, and discover new Methods (hypothesis). |
+| Community | Members gather, test, improve, and share Knowledge, Methods, and Experience. They support the development of other people and their AI Environments. | Methods and examples that the Community tests can spread into society as shared Knowledge, norms, and ways of acting (hypothesis). |
+| Society | A culture of independent thinking, Continuous Learning and development, creation, and collaboration with AI spreads under conditions of uncertainty. | Institutions and examples can carry a society's Methods to future generations and other societies, making them part of civilization's shared heritage (hypothesis). |
+| Civilization | Humanity preserves and develops its accumulated Knowledge and Methods as AI capabilities grow rapidly, across societies and generations. | The cycle closes: preserved Knowledge and Methods give the next generation a starting point (endless development, MIMDEV1:1) (hypothesis). |
 
-**How the levels relate.** A chain runs from the individual to civilization. Proven Methods, examples, and evidence can pass from each level to the next. These connections show where Change can be observed. They are not stages or lines of authority. All six connections are hypotheses. They draw on the descriptions of the levels and the MIMDEV set (1:1, 1:2.3), but practice has not verified them. The next paragraph describes the reverse effect: what benefits one level can harm another.
+**How the levels connect.** Tested Methods, examples, and evidence can move from each level to the next, from the individual to civilization. These links describe where change can be observed. They do not define stages or a hierarchy. All six links remain hypotheses. They draw on the descriptions of the levels and the MIMDEV collection (1:1, 1:2.3), but practice has yet to confirm them. The next paragraph explains how a gain at one level can come at a cost to another.
 
-Goals can diverge across levels. A gain at one level can mean a loss at another, so “develop everything at once” is not a decision criterion (MIMDEV1:2.3). For each desired Change, specify the level where you expect it and what will bring it about. A Change to a Platform or IWE System in the tracking documents (ECO.MAP.003) is a separate concept.
+Goals can diverge across levels. A gain at one level sometimes causes a loss at another, so “develop everything at once” does not help decide what to do (MIMDEV1:2.3). For each desired change, specify the level where you expect it and what will bring it about. A tracked Change to a Platform or IWE system (ECO.MAP.003) is a different concept.
 
 </details><!-- /fold -->
 
 <details><!-- fold -->
 <summary>
-<a id="7-self-sustaining-development-and-independent-actors"></a>
+<a id="7-self-sustaining-development-and-independent-practitioners"></a>
 
-## 7. Self-sustaining development and independent actors
+## 7. Self-sustaining Development and independent practitioners
 
 </summary>
 
-**Self-sustaining development** means being able to notice when Change is needed, choose a direction, find Constraints, master the necessary Methods, and keep the process going. A person or team knows how to get help and improves the AI environment that helps them continue developing.
+**Self-sustaining Development** means being able to notice the need for change, choose a direction, identify Constraints, master the necessary Methods, and keep the process going. A person or team knows how to get help and improves the AI Environment that supports their development.
 
-The ecosystem does not aim to attract more followers to a school, Mentor, or AI. It aims to help more people choose their own goals and ways of working and developing. Mentors, the Community, and AI provide only as much help as needed for the person to start the next cycle on their own, without becoming dependent on outside guidance (Distinction ECO.D.025). Check whether the help is sufficient by looking for a real Change in behavior. The person acts differently in a changed situation rather than just completing an exercise (MIMDEV52:7.2). Look for evidence in the person's work: what they create and how they now work. Use whichever of the five dimensions in section 9, “How to verify development,” the work affects. Not every work item changes all five. The goal of support is to help the person reach the next Mastery stage. Mastery stages apply to the person, not to forms of participation or choices of environment (section 13, “What the concept does not claim”). When using a Method reveals a difficulty, send it back to the part of the work that can address it: the Method itself, its description, the performer's preparation, or the conditions (MIMDEV52:2.1). Whether this kind of intervention works, how much is needed, and whether the resulting development lasts remain hypotheses to test.
+The ecosystem exists to help more people choose their own goals and ways of working and developing, not to increase the number of followers of a school, Mentor, or AI. A Mentor, Community, or AI should give only as much help as the person needs to start the next cycle on their own. The help should not make the person permanently dependent on outside guidance (Distinction ECO.D.025). Check whether the help is sufficient by looking for a real Change in behavior: the person acts differently when the situation changes, rather than simply completing an exercise (MIMDEV52:7.2). Look for evidence in the person's work: what they create and how they now work. Use the dimensions from section 9, “How to assess development,” that apply to the work. Not every piece of work changes all five. The goal of guidance is to help the person reach the next Mastery stage. Mastery stages describe the person. They do not rank forms of participation or types of Environment (see section 13, “What the concept does not claim”). When a difficulty arises in using a Method, address it where it can be fixed: in the Method, its description, the preparation of the person using it, or the conditions of use (MIMDEV52:2.1). Whether such support can produce a Change, how much it takes, and whether development lasts remain hypotheses to test.
 
 <details><!-- fold -->
 <summary>
@@ -197,15 +197,15 @@ The ecosystem does not aim to attract more followers to a school, Mentor, or AI.
 
 </summary>
 
-Self-sustaining development depends on transitions between the rows in section 4, “What work creates.” Without them, work, human development, and AI environment development proceed in parallel without supporting one another. There are five transitions.
+Self-sustaining Development depends on transitions between the rows in section 4, “What work produces.” Without these transitions, work, human development, and Environment development run in parallel without supporting one another. There are five transitions.
 
-1. **External work with acceptance.** Work starts with a defined subject, a recipient, Requirements, and an acceptance criterion. It ends with a result and the receiver's decision.
-2. **From work to development.** Evidence from the work supports a Mastery Assessment. Record who did the work, what help they received, what was checked, and whose result it is: the person's, the environment's, or the partnership's. Neither a successful Iron Human result nor an improved environment automatically counts as human Mastery.
-3. **From development to work.** Use a mastered Method on a work task. State the conditions under which it applies and check whether the transfer succeeds.
-4. **From a new version of the environment to work.** Check the Change in the next work item, not just in a test.
-5. **Agreement at the start of work.** State what the work creates, whose Need it serves, the Roles of the person and the environment, and the success criterion.
+1. **External work with acceptance.** Before work starts, identify what it addresses, the recipient, the Requirements, and the acceptance criterion. The work ends with a result and the recipient's decision on whether to accept it.
+2. **From work to development.** Use the work record to assess Mastery. Record who did the work, what help they received, what was checked, and whether the result belongs to the person, the Environment, or the pair. Do not automatically count an Iron Human's success or an Environment Improvement as evidence of the person's Mastery.
+3. **From development to work.** Apply a Method the person has mastered to a work task. State the conditions in which it applies and check that the transfer succeeds.
+4. **From a new Environment version to work.** Check an Environment Change in the next actual task, not just in a test.
+5. **Agreement when work starts.** State what the work produces, who owns the Need, the Roles of the person and the Environment, and the success criterion.
 
-**Status: hypothesis.** Practice has not yet verified that these transitions support development.
+**Status: hypothesis.** Practice has yet to show whether these transitions sustain development.
 
 </details><!-- /fold -->
 
@@ -213,46 +213,46 @@ Self-sustaining development depends on transitions between the rows in section 4
 
 <details><!-- fold -->
 <summary>
-<a id="8-development-culture"></a>
+<a id="8-culture-of-development"></a>
 
-## 8. Development culture
+## 8. Culture of Development
 
 </summary>
 
-**Development culture** consists of shared Knowledge, Methods, norms, and patterns of thought and action that people pass on. It shows up in everyday behavior, in how people organize joint work, and in how AI assistants behave. Culture gives participants both material to work with and norms to guide their actions. Libraries and other resources hold descriptions of it.
+The **Culture of Development** consists of shared Knowledge, Methods, norms, and patterns of thought and action that people pass on. It shows up in what people do every day, how they organize joint work, and how AI assistants behave. It shapes both what participants do and the norms they follow. Libraries and other media hold descriptions of that culture.
 
-It takes six forms:
+The culture has six components:
 
-- independence and creation: choosing a direction, developing your own ideas, making useful Changes, and taking responsibility for the consequences;
-- continuous development: improving yourself, your Methods, your AI environment, and the systems you take part in;
-- action under uncertainty: distinguishing facts from Assumptions, making decisions with incomplete information, and checking and revising those decisions;
-- Systems Thinking: considering relationships, Constraints, participants' interests, and the consequences of actions. Systems Thinking underpins the engineering and management Methods people use to create systems;
-- human-AI collaboration: dividing up work, retaining context, checking results, and improving how people and AI work together;
+- independence and creation: choosing a direction, forming your own plans, making useful Changes, and taking responsibility for the consequences;
+- continuous development: improving yourself, your Methods, your AI Environment, and the systems you take part in;
+- action under uncertainty: distinguishing facts from assumptions, making decisions with incomplete information, and checking and revising those decisions;
+- Systems Thinking: accounting for relationships, Constraints, participants' interests, and the consequences of actions. Systems Thinking underpins the engineering and management Methods people use to create systems;
+- collaboration between people and AI: dividing the work, retaining context, checking results, and improving how they work together;
 - working with Knowledge: creating, critically discussing, testing, preserving, and sharing Methods and Experience.
 
-The Community passes on this culture. New participants encounter ways to reason, discuss mistakes, use sources, and ask for help. They try these practices in their own work and improve them. Participants' AI environments gain access to accumulated Methods and support their use.
+The Community passes on the culture. New participants encounter ways of reasoning, discussing errors, using sources, and asking for help. They try these practices in their own work and improve them. Participants' AI Environments gain access to the accumulated Methods and support their use.
 
 </details><!-- /fold -->
 
 <details><!-- fold -->
 <summary>
-<a id="9-how-to-verify-development"></a>
+<a id="9-how-to-assess-development"></a>
 
-## 9. How to verify development
+## 9. How to assess development
 
 </summary>
 
-Assess results separately (Distinction ECO.D.033):
+Assess results separately along these dimensions (Distinction ECO.D.033):
 
 | Dimension | Question |
 |---|---|
-| Project result | What does the work create, and does it meet the recipient's Needs? |
+| Project result | What does the project produce, and does it meet the recipient's Needs? |
 | Human Mastery | What can the person now do and notice? |
-| AI environment | What does the environment now do better on subsequent tasks? |
-| Ability to start the next cycle | Does the person start the next Step without an outside prompt? |
-| Spread of Methods | Do others use the approach? |
+| AI Environment | What does the Environment now do better on subsequent tasks? |
+| Ability to start the next cycle | Does the person take the next Step without an outside prompt? |
+| Spread of Methods | Do other people use the way of working that was discovered? |
 
-Use these dimensions to measure what work creates (section 4, “What work creates,” column “Measure”). Not every work item changes all five dimensions. A Session can have a single result. The payer is not necessarily the one who develops. A company pays for a team's development, and a parent pays for a child's development. Record the result for the System that develops, not the payer (MIMDEV52:3-4). Subscriber counts and funnel conversion do not measure any of these dimensions. One good answer does not demonstrate sustained development.
+Use these dimensions to assess what the work produces (see the “Measure” column in section 4, “What work produces”). Not every piece of work affects all five dimensions. A Session can have just one result. The person or organization that pays is not necessarily the one that develops. A company may pay for a team's development, just as a parent may pay for a child's development. Record results for the system that develops, not for the payer (MIMDEV52:3–4). Subscriber counts and funnel conversion measure none of these dimensions. One good answer does not prove sustained development.
 
 </details><!-- /fold -->
 
@@ -264,7 +264,7 @@ Use these dimensions to measure what work creates (section 4, “What work creat
 
 </summary>
 
-Every result comes from some way of working, or Method. Methods exist at every level: in the work of an individual, a team, a company, or society. The FPF Library describes many Methods for teams and companies. People test Methods under their own conditions, and the best spread. The ecosystem organizes this testing through the Method Library, which the Community develops (Intelligence Development Ecosystem Architecture, ECO.ARCH.001 §3.1 “Method Library”). The library collects Method descriptions along with conditions of use and evidence, shows who tested each Method and how, and helps others find and apply it. People have different goals and conditions, so the best Method depends on context. There is no universal ranking. Distinguish the Method, its description, the performer, and the specific work (FPF A.15). A poor result can call for a Fix to the Method, its description, the performer's preparation, or the conditions. A Method may already be in use, may have been developed on a known basis, or may still be under development (MIMDEV52:8). Keep content with the owner of the decision it supports, and refer to it from elsewhere (content ownership rule, ECO.BC.001 §4).
+Every result comes from a way of working, that is, a Method. Methods exist at every level: in the work of an individual, a team, a company, and society. The FPF Library describes many Methods for teams and companies. People test Methods in their own conditions and share the ones that work best. The ecosystem organizes this testing through the Method Library, which the Community develops (ECO.ARCH.001 §3.1, “Method Library”). The Library collects Method descriptions, conditions of use, and evidence. It shows who tested each Method and how, and helps others find and apply it. People have different goals and work in different conditions, so the best Method depends on context. There is no universal ranking of Methods. The Method, its description, the person applying it, and the specific work are distinct (FPF A.15). A poor result may call for a Change to the Method, its description, the person's preparation, or the conditions. A Method may already be in use, may be developed from an established basis, or may still be taking shape (MIMDEV52:8). Keep content with the party whose decision it supports and refer to it from other places (content ownership rule, ECO.BC.001 §4).
 
 </details><!-- /fold -->
 
@@ -276,9 +276,9 @@ Every result comes from some way of working, or Method. Methods exist at every l
 
 </summary>
 
-**The ecosystem's competitive advantage hypothesis:** The ecosystem can use a shared methodology to connect the development of people, their AI environments, and the Iron Humans they form. It can turn that methodology into lasting ways of living and working at the individual, team, and Community levels and thereby contribute to the culture of society. Finding the main Constraint is one Method for doing this. The hypothesis states the agreed intent. Whether the ecosystem achieves this advantage and what effects it has require separate evidence.
+**The ecosystem's competitive advantage hypothesis:** The ecosystem can use a common methodology to connect the development of people, their AI Environments, and the Iron Human systems they form. It can turn that methodology into lasting ways of living and working for individuals, teams, and Communities, and in doing so contribute to the culture of society. Identifying the main Constraint is one Method for this work. This statement records the agreed intent. Evidence of a real advantage and its effects remains separate.
 
-**Where to look for an advantage.** On 23 November 2026, the owner decided to stay a step ahead of vendors not in technology but in how people use it at work, in personal development, and in everyday life. The main value for organizations is an environment in which they learn a new culture of working and developing with AI. The Promise “We will teach the culture of working with AI, alone and in a team” is ECO.SC.010. Section 4 describes three results of one work item: an external result, a person in a new state, and a new version of the AI environment. For IWE Architecture, this means “manage the work, not the agents.” The environment retains the state of the work and determines how to assemble results. The vendor starts and isolates Sessions.
+**Where to look for an advantage.** On 23 November 2026, the owner decided to stay a step ahead of vendors not in technology itself but in how people apply it at work, in their development, and in everyday life. The main value for organizations is an Environment where they can learn a new culture of working and developing with AI. The Promise is “We will teach the culture of working with AI, alone and in a team” (ECO.SC.010). Section 4 describes three results that work can produce: an external result, a person in a new state, and a new version of the AI Environment. The design principle for the Environment is to manage the work, not the agents. The Environment retains the state of the work and determines how to assemble results. The vendor starts and isolates Sessions.
 
 **Status: hypothesis.**
 
@@ -292,9 +292,9 @@ Every result comes from some way of working, or Method. Methods exist at every l
 
 </summary>
 
-No one builds the entire ecosystem. It includes many people and their environments, organizations, and communities. The **ecosystem builder team** creates the shared resources. The team is a System that includes organizations, external volunteers, and AI agents that work for the builders. Users who build their own environments do not belong to the builder team. They contribute to shared resources through Methods, Templates, and Packs (section 4, “What work creates,” row “Shared resources”). Providers of models, computing capacity, and code storage supply Components but do not set the ecosystem's goals.
+No one builds the entire ecosystem. It includes many people and their Environments, as well as organizations and Communities. The **Ecosystem Builder Team** creates the shared resources. It is a system of organizations, external volunteers, and AI agents that work for the builders. Users who build their own Environments do not belong to that team, but they contribute shared Methods, Templates, and Packs (see the “Shared resources” row in section 4, “What work produces”). Model, compute, and code hosting providers supply Components but do not set the ecosystem's goals.
 
-The builders develop **systems**: the Platform (servers and services) and people prepared for ecosystem Roles, including Mentors and Community members. They also write **documents**: AI environment Templates, Method Libraries, and Packs.
+The builders develop **systems**: the Platform, including its servers and Services, and the people they prepare for ecosystem Roles, including Mentors and Community participants. They also write **documents**: AI Environment Templates, Method Libraries, and Packs.
 
 </details><!-- /fold -->
 
@@ -306,30 +306,30 @@ The builders develop **systems**: the Platform (servers and services) and people
 
 </summary>
 
-- It does not claim that some things are beyond AI's reach. It takes the position that growing AI capabilities expand the room for people and their AI environments to develop.
-- It does not define a ladder. There is no required path from one environment or form of participation to another.
-- It does not claim that support without a human Mentor already changes people's behavior at scale. That remains a hypothesis to test.
-- It does not measure success by participant or subscriber counts.
+- It does not claim that there are things AI will never be able to do. The premise is that growing AI capabilities give people and their AI Environments more room to develop.
+- It does not define a ladder. There is no mandatory path from one Environment or form of participation to another.
+- It does not claim that guidance without a human Mentor already changes people's behavior at scale. That is a hypothesis to test.
+- It does not measure success by the number of participants or subscribers.
 
 </details><!-- /fold -->
 
 <details><!-- fold -->
 <summary>
-<a id="related-documents-and-concepts"></a>
+<a id="related-documents"></a>
 
-## Related documents and concepts
+## Related documents
 
 </summary>
 
 - Domain context and scope: ECO.BC.001.
 - Intelligence Development Ecosystem Architecture: ECO.ARCH.001.
-- Promise “You will not be alone on the path of development” (proven Experience and support from other people, §1): ECO.SC.009.
-- Promise “We will teach the culture of working with AI, alone and in a team” (§8): ECO.SC.010.
+- “You will not be alone on the path of development” (tested Experience and support from others, §1): ECO.SC.009.
+- “We will teach the culture of working with AI, alone and in a team” (§8): ECO.SC.010.
 - Five Ecosystem Documents and how they relate: ECO.MAP.003.
-- What makes someone a Creator: ECO.CONCEPT.002.
-- Rules for the culture: ECO.PRIN.001.
-- Distinctions: ECO.D.025 (minimum sufficient intervention), ECO.D.026 (a task the AI completes ≠ a Method the person masters), ECO.D.029 (three systems), and ECO.D.033 (five dimensions).
-- External reference: MIMDEV set (MIMDEV1, edition dated 13 October 2026).
+- Definition of a Creator: ECO.CONCEPT.002.
+- Rules of the culture: ECO.PRIN.001.
+- Distinctions: ECO.D.025 (Minimally Sufficient Intervention), ECO.D.026 (a task completed by AI ≠ a Method mastered by a person), ECO.D.029 (three systems), and ECO.D.033 (five dimensions).
+- External reference: the MIMDEV collection (MIMDEV1, 13 October 2026 edition).
 
 </details><!-- /fold -->
 

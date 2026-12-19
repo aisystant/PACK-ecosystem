@@ -22,14 +22,9 @@ valid_from: '2026-11-04'
 
 ## Rule
 
-Distinguish the product name from the subtitle when naming a product in a product line. Check how other products in the line are named and make sure the new name does not conflict with one already in use. Keep the recognizable phrase from the previous name in the subtitle. Use a one-word name only if that is the convention in the product line. Record specific names and naming decisions in the product description.
+When naming a product in a product line, distinguish the name from the subtitle. Check that the name follows the naming pattern of other products in the line and does not conflict with names already in use. Keep the recognizable phrase from the previous name in the subtitle. Use a single-word name only if that is the convention for the product line. Record specific names and naming decisions in the product description.
 
 ## Distinction test
 
-The new name follows the naming convention of the product line and does not conflict with an existing name. The recognizable phrase appears separately in the subtitle. The one-word convention applies only where the product line uses it.
-
-## Related references
-
-- ECO.M.021, sections 1 and 3
-- PACK-ecosystem 01A, sections 4–5
+Check that the new name follows the naming pattern of other products in the line and does not conflict with existing names. The recognizable phrase has its own place in the subtitle. Apply the single-word convention only to product lines that use it.
 

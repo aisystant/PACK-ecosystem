@@ -1,7 +1,7 @@
 ---
 epistemic_stage: initial
 id: ECO.D.012
-name: Monetary Transaction ≠ Balance Tracking
+name: Transaction for consideration ≠ Balance tracking
 related:
   see_also:
   - DP.SC.105
@@ -16,57 +16,57 @@ type: distinction
 valid_from: 2026-05-31
 ---
 
-# ECO.D.012: Monetary Transaction ≠ Balance Tracking
+# ECO.D.012: Transaction for consideration ≠ Balance tracking
 
 ## Distinction
 
-These are two ways to track transfers between parties. Mixing them up leads to errors in accounting, tax reporting, and billing flow design.
+These are two different ways to account for units moving between parties. Mixing them up leads to errors in accounting, tax reporting, and billing flow design.
 
-| Class | What moves | Accounting record | Taxable event | Cash-out to fiat |
-|-------|------------|-------------------|---------------|------------------|
-| **Monetary Transaction** | Money (fiat or crypto used as a means of payment) | Yes — a ledger entry for revenue or expense | Yes (VAT or income tax, depending on the jurisdiction) | Not needed for payments already in fiat |
-| **Balance Tracking** | Internal units (points, bonuses, referral rewards, loyalty credits) | No — internal units move without a cash flow | No, until the units convert to fiat or are exchanged for goods at a non-market price | Rules prohibit or restrict cash-out |
+| Class | What moves | Accounting trail | Taxable event | Cash-out to fiat |
+|-------|------------|------------------|---------------|------------------|
+| **Transaction for consideration** | Money (fiat or crypto used as a means of payment) | Yes — a journal entry records revenue or an expense | Yes (VAT or income tax, depending on the jurisdiction) | Not needed — already in fiat |
+| **Balance tracking** | Internal units (points, bonuses, referral credits, loyalty credits) | No — internal units move without a cash flow | No (until conversion to fiat or exchange for goods at an off-market price) | Prohibited or restricted by the rules |
 
-**Monetary Transaction** — money changes hands. Examples include a subscription payment, a one-time course purchase, a payout to an author, a refund to a buyer, and the purchase of a gift card with fiat.
+**Transaction for consideration** — money changes hands. Examples: a subscription payment, a one-time course purchase, a payout to an author, a refund to a buyer, or a gift card purchase in fiat.
 
-**Balance Tracking** — internal units move without a cash flow. Examples include awarding points for activity, granting a referral bonus, crediting someone for referring a friend, and deducting bonuses to cover part of a course payment.
+**Balance tracking** — internal units move without a cash flow. Examples: awarding points for activity, awarding a referral bonus, crediting someone for referring a friend, or redeeming bonuses to cover part of a course price.
 
-## Distinction Tests
+## Distinction tests
 
-Apply these tests to each transfer of units:
+Apply these tests to every operation that moves units:
 
-1. **Does the operation create a ledger entry for revenue or expense?** Yes → Monetary Transaction. No → Balance Tracking.
-2. **Can you cash out the unit to fiat, for example by withdrawing it to a bank account or converting it to another currency?** Yes → Monetary Transaction or a similar operation (requires ArchGate). No → Balance Tracking.
-3. **Does the operation trigger a taxable event for either party?** Yes → Monetary Transaction. No → Balance Tracking until conversion.
+1. **“Does the operation appear in the accounts (as a journal entry for revenue or an expense)?”** Yes → transaction for consideration. No → balance tracking.
+2. **“Can the unit be cashed out to fiat (for example, to a bank account or into another currency)?”** Yes → transaction for consideration or similar (requires ArchGate). No → balance tracking.
+3. **“Does the operation trigger a taxable event for either party?”** Yes → transaction for consideration. No → balance tracking (until conversion).
 
-## Boundary: Bonuses Are Not Money
+## Boundary: Bonuses are not money
 
-**Bonuses are not money, even when you can use them to pay.** Using bonuses is a Balance Tracking operation, not a Monetary Transaction:
+**Bonuses are not money, even if users can “pay” with them** — redemption is still a balance operation, not a transaction for consideration:
 
-- The Platform records the bonus deduction and the resulting Factory effect, such as access to a course or a discount on the next payment.
-- The accounting ledger records a Monetary Transaction only if the recipient receives fiat for the bonuses, such as when the Platform pays an author in money for a purchase made with bonuses.
+- The platform records the bonus debit and the resulting Factory effect (course access or a discount on the next payment).
+- The platform records a transaction for consideration in the accounts only if the recipient receives fiat from the conversion (for example, the author receives a cash payout for a purchase made with bonuses).
 - The bonus-to-fiat conversion rate (1 point ≈ $0.01 in [DP.SC.112](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/08-service-clauses/DP.SC.112-subscription-billing.md)) is an internal billing rule, not a market price.
 
-**Implication:** Track points and bonuses in a separate schema (`finance.points` / `point_balances`). Keep them out of the Monetary Transaction ledger (`finance.payments`). When a customer cancels or receives a refund, restore bonuses under the balance rules, not the refund rules (ECO.SC.002).
+**Implication:** Track points and bonuses in a separate schema (`finance.points` / `point_balances`). Keep them out of the transaction journal (`finance.payments`). For cancellations and refunds, restore bonuses under the balance rules, not the refund rules (ECO.SC.002).
 
-## Related Cases (Do Not Confuse)
+## Related concepts (do NOT confuse)
 
-- **Crypto as a means of payment** — treat it as a Monetary Transaction if you treat the crypto as a fiat equivalent (for example, USDC or USDT). Tax treatment depends on the jurisdiction.
-- **Crypto as an asset** — account for it as an asset you hold, not as a transaction.
-- **Gift card** — buying a gift card is a Monetary Transaction. Redeeming it is Balance Tracking.
+- **Crypto as a means of payment** — a transaction for consideration if treated as a fiat equivalent (USDC, USDT). Tax treatment depends on the jurisdiction.
+- **Crypto as an asset** — accounting for a held asset, not a transaction.
+- **Gift card** — buying a gift card is a transaction for consideration; redeeming it is a balance operation.
 
 ## Applicability
 
-Apply this Distinction when designing:
-- billing flows: separate `payments` from `points` at the database schema level,
-- accounting integrations: export only Monetary Transactions to the accounting system,
-- MRR and ARR metrics: count only Monetary Transactions and track bonuses separately under the “balance-led-engagement” metric,
-- refund scenarios: distinguish cash refunds from bonus restoration.
+Use this Distinction when designing:
+- billing flows (separate `payments` from `points` at the database schema level),
+- accounting integrations (export only transactions for consideration to the accounting system),
+- MRR and ARR metrics (count only transactions for consideration and track bonuses separately under “balance-led-engagement”),
+- refund scenarios (distinguish a cash refund from restoring bonuses).
 
-## Related Items
+## Related entries
 
-- [ECO.D.010](ECO.D.010-payment-models.md) — subscription ≠ purchase ≠ donation (classes of Monetary Transactions).
+- [ECO.D.010](ECO.D.010-payment-models.md) — subscription ≠ purchase ≠ donation (classes of transactions for consideration).
 - [ECO.D.011](ECO.D.011-retention-vs-cancel.md) — retention signal ≠ cancellation.
-- [ECO.SC.002](ECO.SC.002-refund-policy.md) — Refund within X (full or partial) (a refund is a cash flow, not a balance adjustment).
-- [DP.SC.112](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/08-service-clauses/DP.SC.112-subscription-billing.md) — implementation (`finance.payments` and points as an alternative way to pay).
+- [ECO.SC.002](ECO.SC.002-refund-policy.md) — Refund within X (full or partial). A refund is a cash flow, not a balance operation.
+- [DP.SC.112](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/08-service-clauses/DP.SC.112-subscription-billing.md) — implementation (`finance.payments`, points as an alternative means of payment).
 

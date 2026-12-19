@@ -7,6 +7,8 @@ related:
 - ECO.SOTA.007
 s2r_families:
 - F9
+source: Andrew Chen Seed Team, Dover First 5 Hires 2026, Dover Seed Hiring 2025, DBB
+  MVP Team Guide, Octopus Ventures Pre-Seed Teams, Dover Hiring Trends 2026
 status: active
 title: Team Composition for Seed-Stage Startup
 type: method
@@ -14,133 +16,133 @@ type: method
 
 # ECO.M.015: Team Composition for Seed-Stage Startup
 
-> **Purpose:** A method for deciding whom to hire at the seed stage, in what order, and what to look for in each hire.
+> **Purpose:** A method for deciding whom to hire at the seed stage, in what order, and what to look for in each candidate.
 
 ---
 
 ## 1. Principle
 
-At the seed stage, each new hire accounts for about 20% of the company. Hiring determines the team's speed, culture, and direction. A bad hire at this stage can threaten the company's survival.
+At the seed stage, each new team member accounts for roughly 20% of the company. Hiring shapes the team's speed, culture, and direction. A bad hire at this stage can put the company at risk.
 
-**2025–2026 principle:** Runway is limited, so every hire matters. Think 12–18 months ahead and hire people who can grow into future roles.
+**2025–2026 principle:** Runway is limited, so every hire counts. Think 12–18 months ahead and hire people who can grow into future roles.
 
 ---
 
 ## Forces
 
-_(Optional)_ What competing pressures does the method balance?
+_(Optional) The competing pressures this method balances._
 
 | Force | Tension |
 |-------|---------|
-| Headcount growth ↔ culture and coordination costs | §2, “Build the core team,” calls for filling five roles quickly. But hiring too fast leads to FM.TC.001. |
-| Using AI to stay lean ↔ hiring to fill gaps | §4, “SOTA 2026,” estimates that one engineer using AI can match the output of two or three. This lets the team stay small longer, but the pressure to hire someone for every gap remains strong (see FM.TC.006). |
-| Enough seniority to take ownership ↔ too much seniority for seed-stage work | §3 looks for “Growth potential”: enough experience to own the work and a willingness to do it directly. The line between that profile and the corporate VP or C-level anti-pattern in §3, “What to avoid,” is thin. |
+| Rapid headcount growth ↔ culture and coordination costs | §2, "Build the core team," calls for filling five roles quickly. But hiring too fast leads to FM.TC.001. |
+| AI leverage for a lean team ↔ pressure to hire for every gap | §4 notes that in 2026, one engineer using AI can produce the output of two or three. This lets the team stay small longer, but the pressure to hire someone for every gap remains strong (see FM.TC.006). |
+| Senior enough to take ownership ↔ too senior for seed-stage work | §3 calls for candidates with growth potential who can take ownership and still do hands-on work. The line between that profile and the corporate VP or C-level anti-pattern is thin (see §3, "What NOT to look for"). |
 
-## 2. The First Five Hires
+## 2. The first five hires
 
-> The order depends on the skills and roles the founders already cover.
+> The order depends on the skills the founders already bring.
 
-### Priority 1: Fill the most critical gap
+### Priority 1: Fill the biggest gap
 
 | If the founder is... | First hire |
 |------|-------------|
-| Technical (can code full-time) | First nontechnical hire (marketing or sales) |
-| Nontechnical | **Engineer #1** (the most critical hire) |
+| Technical (can code full-time) | First non-technical hire (marketing or sales) |
+| Non-technical | **Engineer #1** (the most critical hire) |
 | Solo | **Co-founder** or senior generalist |
 
 ### Priorities 2–5: Build the core team
 
 | # | Role | Profile | Why |
 |---|------|---------|-------|
-| 2 | **Engineer #2** | Full-stack, focused on shipping | Parallel development and code review |
-| 3 | **Growth / Marketing** | T-shaped, with content and analytics skills | Inbound pipeline, SEO, and community |
-| 4 | **Product / Design** | UX researcher and designer | User interviews, prototypes, and design system |
-| 5 | **Ops / CS** | Generalist with a focus on processes | Customer success, operations, and coordination across roles |
+| 2 | **Engineer #2** | Full-stack, focused on shipping | Parallel development, code review |
+| 3 | **Growth / Marketing** | T-shaped, with content and analytics skills | Inbound pipeline, SEO, community |
+| 4 | **Product / Design** | UX researcher and designer | User interviews, prototyping, design system |
+| 5 | **Ops / CS** | Process-oriented generalist | Customer success, operations, cross-team coordination |
 
-### Sales vs. Marketing: Decision Rule
+### Sales vs Marketing: decision rule
 
-- **ACV >$50K** (enterprise sales cycle with multiple demos) → Hire a **Salesperson** first
-- **ACV <$10K** (self-service signup with a credit card) → Hire for **Marketing** first
+- **ACV >$50K** (enterprise, sales cycle with multiple demos) → **Salesperson** first
+- **ACV <$10K** (self-serve, credit card signup) → **Marketing** first
 
 ---
 
-## 3. Seed-Stage Hiring Profile
+## 3. Seed-stage hiring profile
 
 ### What to look for
 
 | Quality | Why it matters |
 |----------|----------------|
-| **Execution-oriented** | Hire people who can deliver results right away, not people who only discuss ideas. |
-| **Comfortable with ambiguity** | The team has no established processes or Roadmap. New hires need to figure out what to do as they go. |
+| **Execution-oriented** | The team needs people who deliver results right away, not people who only discuss ideas. |
+| **Comfortable with ambiguity** | There are no established processes or Roadmap. The hire needs to figure out what to do. |
 | **T-shaped** | Deep expertise in one area and enough breadth to cover others. |
-| **Mission-aligned** | Startup work is hard and takes time. Motivation helps people stay. |
-| **Growth potential** | Look for team lead or director-level experience: enough to take ownership, with a willingness to do hands-on work. |
+| **Mission-aligned** | Startup work is hard and takes time. Commitment to the mission helps people stay. |
+| **Growth potential** | Look for team lead or director potential: enough experience to take ownership and a willingness to do hands-on work. |
 
-### What to avoid
+### What NOT to look for
 
 | Anti-pattern | Why it is risky |
 |-------------|---------------|
-| Corporate VP or C-level executive | They expect resources and processes the startup does not have. |
-| “Idea person” who does not execute | Ideas are plentiful. People who can act on them are scarce. |
-| Narrow specialist | Seed-stage teams need generalists. |
-| Culture fit without the necessary skills | A good culture fit does not make up for skill gaps. The team moves more slowly. |
+| Corporate VP or C-level executive | Expects resources and processes the startup does not have. |
+| "Idea person" who does not execute | Ideas are plentiful. People who can execute are scarce. |
+| Specialist only | Seed-stage teams need generalists. |
+| Culture fit alone (without the required Skills) | Good people still work slowly if they lack the Skills for the role. |
 
 ---
 
-## 4. Hiring Models
+## 4. Hiring models
 
 | Model | When to use it | Cost | Risk |
 |--------|-------|-----------|------|
-| **Full-time** | Core roles (engineering, product) | High (salary and equity) | Low (strong commitment) |
-| **Fractional** | Specialist roles (recruiting, CFO, legal) | Medium (hourly) | Medium |
-| **Contract** | Short bursts of work (design Sprint, content) | Medium | Medium (no ongoing ownership) |
+| **Full-time** | Core roles (engineering, product) | High (salary + equity) | Low (strong commitment) |
+| **Fractional** | Specialized work (recruiting, CFO, legal) | Medium (hourly) | Medium |
+| **Contract** | Short bursts of work (design sprint, content) | Medium | Medium (no ongoing ownership) |
 | **AI-augmented** | Repetitive tasks (code generation, content, analytics) | Low | Low (AI supports people rather than replacing them) |
 
-### SOTA 2026: AI as a “team member”
+### SOTA 2026: AI as a "team member"
 
-With tools like Claude Code, Cursor, and Copilot, one engineer can match the output of two or three. This means:
-- The team can stay lean longer (2–3 engineers instead of 5–7).
-- The team can make its first nonengineering hires sooner.
-- Fractional support plus AI can be a better choice than a mediocre full-time hire.
+With AI tools such as Claude Code, Cursor, and Copilot, one engineer can produce the output of two or three. This means:
+- The team can stay lean longer (two or three engineers instead of five to seven).
+- The team can make its first non-engineering hires sooner.
+- A fractional hire supported by AI can outperform a mediocre full-time hire.
 
 ---
 
-## 5. Seed-Stage Organizational Structure
+## 5. Seed-stage team structure
 
 ```
 Founder(s)
 ├── Engineering (2-3)
 ├── Growth/Marketing (1)
-├── Product/Design (1, often a founder)
-└── Ops/CS (1, often a founder)
+├── Product/Design (1, often the founder)
+└── Ops/CS (1, often the founder)
 ```
 
 **No dedicated roles:** No managers, HR, QA, or DevOps. Engineers cover QA and DevOps with CI/CD and AI.
-**Decisions:** The founder handles anything they do not delegate and leads decision-making.
+**Decisions:** The founder handles everything they do not delegate and leads decision-making.
 
 ---
 
 ## 6. Application to IWE
 
-| Role | Current coverage | Need |
+| Role | Current setup | Need |
 |------|---------|------------|
 | Founder/Strategist | Founder | ✅ |
 | Engineering | AI-augmented (Claude Code) | ⚠️ Engineer #1 when scaling |
 | Community/Ops | Club and bot | ⚠️ Community manager as the community grows |
-| Content/Growth | Founder-led | ⚠️ Content/growth hire at go-to-market |
+| Content/Growth | Founder-led | ⚠️ Content/growth hire when GTM starts |
 | Product/UX | Founder-led | Later (Series A) |
 
 ---
 
 ## Bias-Annotation
 
-_(Optional)_ Where does the Practitioner's attention tend to drift? `## 7. Failure modes` covers what can go wrong. This section covers what the Practitioner tends to overlook.
+_(Optional) Where the Practitioner's attention tends to drift. This section does not duplicate `## 7. Failure modes`: that section covers what goes wrong, while this one covers where attention drifts._
 
 | Bias | Direction of distortion |
 |------|--------------------------|
-| Treating hiring as progress in itself | Attention shifts to “Who should we hire next?” (§2) and away from “Do we need another person if AI can help?” (§4). The team fills the role before testing the alternative. |
-| Overvaluing pedigree and undervaluing comfort with ambiguity | A resume or a big-name employer is easier to assess at a glance than “Comfortable with ambiguity” (§3). Attention shifts to the visible status marker. |
-| Overvaluing hiring speed and undervaluing the equity structure | Attention shifts from “What does the new hire get?” (§7, FM.TC.004) to “How do we fill the role faster?” |
+| Treating hiring itself as progress | Attention shifts to "Who should we hire next?" (§2) and away from "Do we need another person if we can use AI?" (§4). The team fills the role before testing the alternative. |
+| Overvaluing pedigree and undervaluing comfort with ambiguity | A candidate's résumé or a recognizable employer (BigCo) is easier to assess at a glance than their ability to work with ambiguity (§3). Attention shifts to the visible status marker. |
+| Overvaluing speed and undervaluing the equity structure | Attention shifts from "What does the new hire get?" (§7, FM.TC.004) to "How can we fill the role faster?" |
 
 ---
 
@@ -148,14 +150,10 @@ _(Optional)_ Where does the Practitioner's attention tend to drift? `## 7. Failu
 
 | ID | Mistake | Consequence |
 |----|--------|-------------|
-| FM.TC.001 | Hire too many people too fast | Higher burn rate, higher coordination costs, and a weaker culture |
-| FM.TC.002 | Hire someone too senior (such as a VP from a large company) | Expectations do not match reality, so the hire leaves quickly |
-| FM.TC.003 | Hire only friends | Skill gaps, groupthink, and avoidance of difficult conversations |
-| FM.TC.004 | Offer no equity to early hires | Early hires have no stake in the outcome, which fosters a mercenary culture |
-| FM.TC.005 | Hire before product-market fit | The team scales what does not work |
-| FM.TC.006 | Ignore what AI can help with | The team hires twice as many people as it needs with AI support |
-
----
-
-> Method card format: `SPF/pack-template/03-methods/_method-card-template.md`.
+| FM.TC.001 | Hire too many too fast | Higher burn rate and coordination costs, weaker culture |
+| FM.TC.002 | Hire too senior (VP from BigCo) | Expectations do not match reality, and the hire leaves quickly |
+| FM.TC.003 | Hire only friends | Skill gaps, groupthink, and avoidance of hard conversations |
+| FM.TC.004 | No equity for early hires | Hires have no stake in the outcome, which fosters a mercenary culture |
+| FM.TC.005 | Hire before PMF | The team scales what does not work |
+| FM.TC.006 | Ignore AI leverage | The team doubles its headcount when the current team plus AI is enough |
 

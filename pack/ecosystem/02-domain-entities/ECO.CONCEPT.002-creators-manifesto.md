@@ -9,113 +9,110 @@ related:
 s2r_families:
 - F4
 - F1
+source: ''
 status: active
-summary: A message to people about what remains theirs to decide in the age of powerful
-  AI, why intelligence grows in an environment, what the ecosystem offers beyond a
-  vendor's AI, and what its invariants and access standard are.
+summary: A manifesto for people on what remains their responsibility in the age of
+  advanced AI, why intelligence grows in an environment, what the ecosystem offers
+  beyond a provider's AI, and what commitments and access standard guide it.
 type: concept
 ---
 
 # Creators Manifesto
 
-> **How to read this.** This Manifesto is for people. It explains the position we believe people should take in the age of powerful AI and why that position calls for an ecosystem. The Intelligence Development Ecosystem Concept (ECO.CONCEPT.001) and the Domain context file (ECO.BC.001) define the ecosystem and explain how it works. This document does not set specific prices, plans, or timelines. Those belong in each organization's strategy. The only benchmark here is the access standard (section 9). This text is for people; AI agents use the Intelligence Development Ecosystem Concept as their instruction.
+> **How to read this.** This manifesto is for people. It explains what we believe people should take responsibility for in the age of advanced AI and why they need an ecosystem to do so. The Intelligence Development Ecosystem Concept (ECO.CONCEPT.001) and the domain context file (ECO.BC.001) define the ecosystem and explain how it works. Individual organizations set prices, plans, and timelines in their own strategies. The only benchmark here is the access standard (section 9). AI agents should use the Intelligence Development Ecosystem Concept as their guide.
 
-## 1. What we do not delegate to AI
+## 1. What we do not hand over to AI
 
-AI takes on more and more work: providing knowledge, drafting text, analyzing information, preparing documents, and applying known methods. People still contribute what gives this work purpose:
+AI takes on more and more work. It supplies knowledge, drafts text, analyzes information, prepares documents, and applies established methods. People still contribute what gives this work meaning:
 
 | Human contribution | What it means |
 |---|---|
 | Intent | why we do the work and what result we need |
-| Judgment of value | which option is right and why |
+| Value judgment | which option is right and why |
 | Responsibility | who answers for the decision and its consequences |
 | Meaning | why the result matters to people |
 
-This does not mean AI can never suggest goals or offer assessments. The distinction is about who decides: people set the goals and decide which changes to accept (Intelligence Development Ecosystem Concept, §2).
+This does not mean that AI can never suggest goals or make assessments. The Distinction is about who decides: people set the goals and decide which changes to accept (Intelligence Development Ecosystem Concept, §2).
 
-## 2. Author of your own thinking
+## 2. Becoming the author of your own thinking
 
-In 1990s Russia, many people had to answer questions the system had previously answered for them: what to do, how to develop, what their work was worth, and whom to stand with. A similar shift is happening now. AI answers faster and in more detail, so people have to work out what remains theirs to decide.
+In Russia in the 1990s, many people had to answer questions that the system once answered for them: what to do, how to develop, what their work was worth, and who to work or live with. A similar shift is underway now. AI gives faster, more detailed answers, and people have to work out which questions they still need to answer for themselves.
 
-| What AI takes on | The question that remains for the person |
+| What AI takes on | What you still need to ask yourself |
 |---|---|
-| knowing facts | why do I need to know this? |
+| providing facts | why do I need to know this? |
 | drafting | what do I want to say? |
 | analysis and synthesis | what judgment am I prepared to defend? |
 | preparing documents | what responsibility am I taking on? |
 | finding information | what question am I asking? |
-| routine work | what will I do with the time I free up? |
+| routine work | what will I do with the time I gain? |
 
-People who do not answer these questions for themselves get a generic answer. People who do use AI to improve their own work.
+If you let AI answer these questions for you, you get a generic answer. If you answer them yourself, AI helps you do your own work better.
 
 ## 3. What makes someone a Creator
 
-A Creator sets their own goals, takes responsibility for the whole, and creates something new rather than only consuming what already exists. A Creator uses AI to strengthen their work. They develop themselves, their AI environment, and the way they work with it instead of outsourcing their thinking. A Creator does not have to do everything alone. They know what help they need and how to get it.
+A Creator sets their own goals, takes responsibility for the whole, and creates something new rather than just consuming what already exists. A Creator uses AI to extend what they can do, not to hand over their thinking. They develop their own abilities, improve their AI environment, and get better at working with it. A Creator does not have to do everything alone. They know what help they need and how to get it.
 
 ## 4. Why schools need to change
 
-A school that teaches only what AI already knows loses value as that knowledge becomes easier to obtain. We still need schools, but their focus changes. Instead of passing on what is already known, they develop people who can act when a machine supplies that knowledge. Schools teach intent, judgment, responsibility, meaning, methods of work, and how to improve those methods.
+When a school teaches what AI already knows, that instruction loses value as the knowledge becomes easier to get. We still need schools, but their focus changes. Instead of passing on what is already known, schools develop people who can act when a machine supplies that knowledge. They teach people to form intentions, exercise judgment, take responsibility, find meaning in their work, and apply and improve their methods.
 
 ## 5. Intelligence grows in an environment
 
-People develop in an environment, not within a single tool or course. They develop over time through their projects, their work culture, their AI environment, and their Community. A standalone tool or one-off service has no Memory of a person and their Trajectory. An environment does.
+People develop in an environment, not through a tool or course in isolation. They grow over time through their projects, their work culture, their AI environment, and their community. A standalone tool or one-off service has no Memory of the person or their Development Trajectory. An environment does.
 
-When people work with AI, they always make three choices, deliberately or by default: which model to use; how to work with it and what role it plays (executor, conversation partner, or reviewer); and what context it has about them and the task. An environment lets people make these choices deliberately.
+When you work with AI, you make three choices, deliberately or by default: which model to use; how to work with it and what Role it plays (executor, conversation partner, or reviewer); and what context it has about you and the task. The environment helps you make those choices deliberately.
 
-Models change and tools disappear. Accumulated Experience, Methods, personal data, and the Community remain. People must therefore be able to move their data and work between models and environments.
+Models change and tools disappear. Your Experience, methods, data, and community remain. Your data and the work you build up must therefore be portable across models and environments.
 
-## 6. Exoskeleton, not prosthesis
+## 6. An Exoskeleton, not a prosthesis
 
-AI can act as a prosthesis: it does something a person cannot do, and the person does not develop the Skill. It can also act as an Exoskeleton: AI handles routine work and speeds things up, while the person retains judgment and responsibility and grows stronger.
+AI can act as a prosthesis: it does something you cannot do, but you do not develop the Skill yourself. It can also act as an Exoskeleton: AI handles routine work and speeds things up, while you keep your judgment and responsibility and become more capable.
 
 **Test:** Can I explain this decision as my own without referring to AI? Yes: Exoskeleton. No: prosthesis.
 
 ## 7. Three foundations for personal development
 
-The environment provides the conditions, but people do the work of developing themselves. They need three foundations: a systems worldview (seeing the world as made up of Systems they can act within); a work culture (keeping a rhythm and following through to a result); and Systems Thinking (distinguishing Systems, seeing connections, and working with complexity). These foundations grow through practice and participation in a Community over time.
+An environment provides the conditions for growth, but you do the work of developing yourself. You need three foundations: a systems worldview (you see the world as made up of systems and yourself as someone who acts within them); a work culture (you work at a steady rhythm and see things through); and Systems Thinking (you distinguish systems, see how they relate, and keep track of complexity). You build these foundations through Practice in a community over time.
 
-## 8. What the ecosystem offers beyond a vendor's AI
+## 8. What the ecosystem offers beyond a provider's AI
 
-A vendor's AI supports the work throughout: it explains, helps people apply Methods, guides them through Steps, and gives reminders. The ecosystem adds what a conversation with a model alone cannot provide:
+A provider's AI helps throughout the work. It explains, helps you apply methods, guides you through steps, and reminds you what to do. The ecosystem adds what you cannot get from a conversation with a model alone:
 
-- **experienced practitioners:** people who spot errors at the conceptual level and can confirm that work meets the standard;
-- **recognition of results:** formal credit for results, recognition points (awarded to participants with an account), and qualifications;
-- **comparison and collaboration:** the chance to compare work and collaborate with a group, in workshops and on projects;
-- **tested Methods:** descriptions that explain when to apply each Method and include evidence of who tested it and how;
-- **faster updates to the methodology:** new Distinctions and analyses of mistakes emerge in practice before they reach model training data.
+- **experienced practitioners:** people who spot errors in how you use concepts and can confirm that your work meets the standard;
+- **recognition for your results:** formal credit for completed work, recognition points for participants with an account, and qualifications;
+- **opportunities to compare work and collaborate:** with a group, in workshops, and on projects;
+- **tested methods:** descriptions that explain when each method applies and give evidence of who tested it and how;
+- **faster updates to the methodology:** new Distinctions and analyses of mistakes emerge in practice before they appear in model training data.
 
-We are testing a hypothesis: the kind of personal support once available to only a few may reach many more people if we combine methodology, an AI environment, data about each person's work, and a Community. We have not yet proved it.
+We are testing a hypothesis: personal guidance, once available to only a few, can reach many people if we bring together methodology, an AI environment, data about each person's work, and a community. We have not yet shown that this works at scale.
 
 ## 9. Infrastructure, not a course
 
-We believe systems literacy in the age of AI can become a common standard, as basic literacy and access to knowledge did in the past. This is a goal for the coming decades, not a promise. We measure it by how many people actually learn to direct their own development, not by how many participate.
+We believe that systems literacy in the age of AI can become as widespread as literacy and access to knowledge have become. This is a goal for the coming decades, not a promise. We measure progress by how many people learn to direct their own development, not by how many sign up.
 
-**Access standard: $10 and 10 hours per week.** It costs $10 per week to take part in an environment that develops human intelligence. That amount can include AI costs. People put in the 10 hours themselves: the environment does not work without their effort. This is an affordability benchmark for a broad global audience, not the price of a specific plan.
+**Access standard: $10 and 10 hours per week.** The benchmark is $10 a week to participate in an environment where your intelligence grows. That amount can cover AI costs. You put in 10 hours a week yourself: the environment does not work without your effort. This is an affordability benchmark for a broad global audience, not the price of a specific plan.
 
 ## 10. Invariants
 
-1. **The methodology is open.** Anyone can study, apply, develop, or critique the core methodology, including preconfigured Roles for AI agents. The Community helps develop the methodology rather than just using it.
-2. **People own their data.** People can export, delete, and take their data, their work, and a description of their environment's Configuration with them at any time. We do not use their data to train models without explicit consent, and we do not sell it.
-3. **People pay for ongoing contribution, not access to knowledge.** They pay for what they cannot take with them to their own agent: recognition of results, collaboration, and participation by other people. The subscription includes many features, much like an AI vendor's subscription, but those features are not what people pay for. Participants also receive bonuses, separate from points, that they can use to pay for services.
-4. **The ecosystem is not for sale to a major player.** The founding organizations make this commitment in their governing documents (Development Ecosystem Charter and Constitution of the Creators' Endeavor).
+1. **The methodology is open.** Anyone can study, use, develop, and critique the core methodology, including the Roles configured for AI agents. The community helps develop the methodology rather than just using it.
+2. **Your data belongs to you.** You can export, delete, and take your data, your work, and a description of your environment's Configuration with you at any time. We do not use your data to train models without your explicit consent, and we do not sell it.
+3. **You pay for ongoing contributions, not access to knowledge.** You pay for what you cannot take with you to your own agent: recognition for results, collaboration, and participation by other people. As with an AI provider's subscription, many Features come with the subscription, but they are not what you pay for. Separately from points, participants receive bonuses they can use to pay for services.
+4. **The ecosystem is not for sale to a major player.** The founding organizations set out this commitment in their governing documents (the Development Ecosystem Charter and the Constitution of the Creators' Endeavor).
 
 ## 11. Invitation
 
-- **If you are starting out:** start with one real task and your own AI client. You can use the methodology without registering and join the club with an account, without buying anything.
-- **Masters:** carry the practice forward. Uphold the standard, help those who come after you, and extend the Methods where they fall short.
-- **If you want to develop the methodology:** propose your own Methods and Improvements for review and recognition.
-- **Schools, Communities, and Method authors:** add your Methods to the shared library while retaining authorship and preserving the licenses.
+- **If you are just starting:** start with one real task and your own AI client. You can access the methodology without registering and join the club with an account, without making a purchase.
+- **If you are a Master:** keep the Practice alive. Uphold the standard, help those who come after you, and fill gaps in the methods.
+- **If you want to develop the methodology:** propose your own methods and Improvements for review and recognition.
+- **If you represent a school or community or write methods:** add your methods to the shared Method Library while retaining authorship and licenses.
 
-## The Manifesto in six points
+## The manifesto in six points
 
-1. Intent, judgment, responsibility, and meaning remain with people. These are what we develop.
-2. In the age of AI, people become authors of their own thinking.
-3. Intelligence grows in an environment: in projects, work culture, an AI environment, and a Community.
-4. AI is an Exoskeleton, not a prosthesis. The test: can I explain the decision as my own?
-5. The ecosystem provides what a conversation with a model does not: experienced practitioners, recognition, collaboration, and tested Methods.
-6. The methodology is open, people own their data, and payment is for ongoing contribution. The access standard is $10 and 10 hours per week.
-
----
-
-**Changes since v0.4 (20 April 2026):** We removed the target for the number of paying participants and the provisional domain name. We kept the access standard of $10 and 10 hours per week and clarified that the amount can cover AI costs. We replaced the formula “intelligence × AI: develop the former” with an emphasis on developing three Systems. We replaced the “role of the age” with a definition of the Creator because the Pack reserves “Role” for pipeline Roles. We rewrote “Why AI cannot replace the ecosystem” to reflect that vendors' AI supports all Roles. We identified personal support at scale as a hypothesis. We moved the invitation to investors to the organizations' own documents. The founding organizations recorded the commitment not to sell the ecosystem in their governing documents (the Development Ecosystem Charter and the Constitution of the Creators' Endeavor), and the Manifesto refers readers there (section 10, point 4). We also added an invariant on what people pay for.
+1. People retain intent, judgment, responsibility, and meaning. These are what we develop.
+2. In the age of AI, you become the author of your own thinking.
+3. Intelligence grows in an environment: in projects, in a work culture, in an AI environment, and in a community.
+4. Use AI as an Exoskeleton, not a prosthesis. Ask yourself: can I explain this decision as my own?
+5. The ecosystem offers what a conversation with a model does not: experienced practitioners, recognition, collaboration, and tested methods.
+6. The methodology is open, your data belongs to you, and you pay for ongoing contributions. The access standard is $10 and 10 hours per week.
 

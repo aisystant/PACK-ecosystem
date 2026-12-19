@@ -38,46 +38,46 @@ summary: Auto-generated navigation map of all pack entities
 
 | ID | Name | Summary | Status |
 |----|------|---------|--------|
-| D.ECO.001 | Ecosystem ≠ Set of resources | Section in 01-domain-contract/01B-distinctions.md | — |
+| D.ECO.001 | Ecosystem ≠ Collection of Resources | Section in 01-domain-contract/01B-distinctions.md | — |
 | D.ECO.002 | Component ≠ Product | Section in 01-domain-contract/01B-distinctions.md | — |
 | D.ECO.003 | Seamlessness ≠ Uniformity | Section in 01-domain-contract/01B-distinctions.md | — |
-| D.ECO.004 | Path ≠ Learning route | Section in 01-domain-contract/01B-distinctions.md | — |
-| D.ECO.005 | Entry point ≠ Introductory course | Section in 01-domain-contract/01B-distinctions.md | — |
-| D.ECO.006 | Ecosystem quality ≠ Component quality (superseded) | Section in 01-domain-contract/01B-distinctions.md | — |
-| D.ECO.007 | Human learning ≠ AI training (but there are parallels) | Section in 01-domain-contract/01B-distinctions.md | — |
+| D.ECO.004 | Path ≠ Learning Route | Section in 01-domain-contract/01B-distinctions.md | — |
+| D.ECO.005 | Entry Point ≠ Introductory Course | Section in 01-domain-contract/01B-distinctions.md | — |
+| D.ECO.006 | Ecosystem Quality ≠ Component Quality (superseded) | Section in 01-domain-contract/01B-distinctions.md | — |
+| D.ECO.007 | Human Learning ≠ AI Training (but there are parallels) | Section in 01-domain-contract/01B-distinctions.md | — |
 | ECO.D.000 | 01B Distinctions | — | — |
 | ECO.D.001 | SAFE ≠ Convertible Note ≠ Priced Equity Round | — | active |
 | ECO.D.002 | Lean Canvas ≠ Business Model Canvas | — | active |
 | ECO.D.003 | Education ≠ Intelligence Development | — | active |
-| ECO.D.004 | Vision vs Strategy vs Roadmap | — | active |
-| ECO.D.005 | Platform vs Product vs Ecosystem | — | active |
-| ECO.D.006 | PR vs Marketing vs GR | — | active |
-| ECO.D.007 | Pedagogical Market Fit vs PMF | — | active |
-| ECO.D.008 | Freemium with a free core ≠ Freemium with a paid external core | — | — |
-| ECO.D.009 | Certification as a reason to subscribe ≠ Certification as a paid exam product | — | — |
+| ECO.D.004 | Vision vs. Strategy vs. Roadmap | — | active |
+| ECO.D.005 | Platform vs. Product vs. Ecosystem | — | active |
+| ECO.D.006 | PR vs. Marketing vs. GR | — | active |
+| ECO.D.007 | Pedagogical Market Fit vs. PMF | — | active |
+| ECO.D.008 | Freemium with a Free Core ≠ Freemium with a Paid External Core | — | — |
+| ECO.D.009 | Certification as a Reason to Subscribe ≠ Certification as a Paid Exam Product | — | — |
 | ECO.D.010 | Subscription ≠ Purchase ≠ Donation | — | draft |
-| ECO.D.011 | Retention signal ≠ Cancellation | — | draft |
-| ECO.D.012 | Transaction for consideration ≠ Balance tracking | — | draft |
-| ECO.D.013 | Referral acquisition budget (CAC) ≠ Loyalty budget for existing users | — | — |
-| ECO.D.019 | Platform activity tracker ≠ Proxy measure | Section in 01-domain-contract/01B-distinctions.md | — |
-| ECO.D.020 | Messaging gap: the outcome sold ≠ the condition the public offer can deliver | Section in 01-domain-contract/01B-distinctions.md | — |
-| ECO.D.021 | “The AI has no Memory” ≠ “The AI has Memory, but someone else controls it” | — | — |
-| ECO.D.022 | Status appeal (“great expert → great product”) ≠ Concrete description of value (how it works, what it costs, and how much it saves) | — | — |
-| ECO.D.023 | Paying for training ≠ Product demand; internal pilot ≠ External paying demand; returning on one's own ≠ Completing a Mentor's assignment | — | — |
-| ECO.D.024 | One-way “at least once” Milestone ≠ Periodic Aggregate | — | — |
-| ECO.D.025 | Minimum sufficient developmental intervention ≠ Ongoing external guidance | — | — |
-| ECO.D.026 | “The AI completed the task” ≠ “The person mastered the Method for making future Changes” | — | — |
-| ECO.D.027 | Two taxonomies on different axes ≠ Contradiction | — | — |
-| ECO.D.028 | Ecosystem (the whole) ≠ Its participants: organization, Community, and Platform | Section in 01-domain-contract/01B-distinctions.md | — |
-| ECO.D.029 | Person ≠ AI environment ≠ Iron Human (≠ “agent with AI”) | Section in 01-domain-contract/01B-distinctions.md | — |
-| ECO.D.030 | Role pipeline ≠ Promotion Funnel | Section in 01-domain-contract/01B-distinctions.md | — |
-| ECO.D.031 | Role ≠ Mastery stage ≠ Membership state | Section in 01-domain-contract/01B-distinctions.md | — |
-| ECO.D.032 | Club ≠ Active core | Section in 01-domain-contract/01B-distinctions.md | — |
-| ECO.D.033 | Ecosystem quality: five dimensions ≠ Conversion rates between stages | Section in 01-domain-contract/01B-distinctions.md | — |
+| ECO.D.011 | Retention Signal ≠ Cancellation | — | draft |
+| ECO.D.012 | Transaction for Payment ≠ Balance Tracking | — | draft |
+| ECO.D.013 | Referral CAC Budget ≠ Loyalty Budget for Existing Users | — | — |
+| ECO.D.019 | Platform Activity Tracker ≠ Proxy Measure | Section in 01-domain-contract/01B-distinctions.md | — |
+| ECO.D.020 | Messaging Gap: Outcome Sold ≠ What the Public Offer Delivers | Section in 01-domain-contract/01B-distinctions.md | — |
+| ECO.D.021 | “The AI has no memory” ≠ “The AI has memory, but someone else owns it” | — | — |
+| ECO.D.022 | Status-Based Message (“great expert → great product”) ≠ Concrete Benefit Description (how it works + price + quantified savings) | — | — |
+| ECO.D.023 | Paying for Training ≠ Demand for the Product; Internal Pilot ≠ External Paying Demand; Returning Unprompted ≠ Completing a Mentor Assignment | — | — |
+| ECO.D.024 | One-Way “At Least Once” Milestone ≠ Periodic Aggregate | — | — |
+| ECO.D.025 | Minimum Sufficient Development Intervention ≠ Ongoing External Guidance | — | — |
+| ECO.D.026 | “The AI completed the task” ≠ “The person mastered the method for making later changes” | — | — |
+| ECO.D.027 | Two Taxonomies on Different Axes ≠ Contradiction | — | — |
+| ECO.D.028 | Ecosystem (the Whole) ≠ Its Participants: Organization, Community, Platform | Section in 01-domain-contract/01B-distinctions.md | — |
+| ECO.D.029 | Person ≠ AI Environment ≠ Iron Human (≠ “agent with AI”) | Section in 01-domain-contract/01B-distinctions.md | — |
+| ECO.D.030 | Role Pipeline ≠ Promotion Funnel | Section in 01-domain-contract/01B-distinctions.md | — |
+| ECO.D.031 | Role ≠ Mastery Stage ≠ Membership State | Section in 01-domain-contract/01B-distinctions.md | — |
+| ECO.D.032 | Club ≠ Active Core | Section in 01-domain-contract/01B-distinctions.md | — |
+| ECO.D.033 | Ecosystem Quality: Five Dimensions ≠ Conversion Rates Between Stages | Section in 01-domain-contract/01B-distinctions.md | — |
 | ECO.D.034 | Points ≠ Bonuses ≠ Money | Section in 01-domain-contract/01B-distinctions.md | — |
-| ECO.D.035 | What the subscription includes ≠ What people pay for | Section in 01-domain-contract/01B-distinctions.md | — |
-| ECO.D.036 | Product name and subtitle | When naming a product in a product line, distinguish the name from the subtitle. | active |
-| ECO.D.037 | Method author versus author of the method description | A Method Library Card for someone else's Method has two authorship attributions and two legal bases. The license for the description does not cover the original source. Verify the right to distribute the source separately. | draft |
+| ECO.D.035 | What the Subscription Includes ≠ What People Pay For | Section in 01-domain-contract/01B-distinctions.md | — |
+| ECO.D.036 | Product name and subtitle | Distinguish the product name from the subtitle when naming a product in a product line. | active |
+| ECO.D.037 | Method author versus author of the method description | A card that describes someone else's method credits two authors and rests on two separate legal bases. The license for the description does not cover the original source. Verify distribution rights separately. | draft |
 
 ## Methods
 
@@ -103,20 +103,20 @@ summary: Auto-generated navigation map of all pack entities
 | ECO.M.018 | Platform Design Toolkit (Boundaryless) | — | active |
 | ECO.M.019 | Revenue-Based Financing (RBF) and Alternatives to VC | — | active |
 | ECO.M.020 | Dual-channel distribution | — | draft |
-| ECO.M.021 | Educational Funnel by Mastery Stages | A pattern for designing an educational product as a linear funnel of mastery stages, with gates between stages and messaging for two audiences. | draft |
-| ECO.M.022 | Lead to Buyer | A Method for moving a Lead from “first contact complete” to the boundary state “Buyer.” The transition marks a change in how the Lead sees the world or themselves. | draft |
-| ECO.M.023 | Buyer to Member | A Method for moving from the boundary state “Buyer” to basic membership in ECO.SYS.002/003. The club uses a quality gate to keep purchase separate from membership. | draft |
-| ECO.M.024 | Lead Persona Verification | Before publishing Promotion Funnel materials, challenge them against a set of skeptical Lead Personas. This checks communication quality; it is not a gate. | draft |
+| ECO.M.021 | Educational Funnel by Mastery Stages | A pattern for designing an educational product as a linear funnel of Mastery stages, with gates between stages and communication for two audiences. | draft |
+| ECO.M.022 | Lead to Buyer | A method for moving a Lead from “completed first contact” to the boundary state “buyer.” The transition occurs when the Lead changes how they see the world or themselves. | draft |
+| ECO.M.023 | Buyer to Member | A method for moving from the boundary state “buyer” to basic membership in ECO.SYS.002/003. The club uses it as a quality gate to distinguish a purchase from membership. | draft |
+| ECO.M.024 | Lead Persona Verification | Stress-test Promotion Funnel materials before publication against a collection of skeptical Lead personas. This is a communication quality check, not a gate. | draft |
 | ECO.M.025 | Outcome Tags for Support Log | — | active |
-| ECO.M.026 | Audience Segment Description in 13 Blocks | A structured description of a target audience segment in 13 blocks, from pain points and jobs to be done to selection criteria and links to other segments. | draft |
+| ECO.M.026 | Audience Segment Description in 13 Blocks | Describe a target audience segment in 13 blocks, from pain points and jobs to be done to selection criteria and links to other segments. | draft |
 | ECO.M.027 | Benchmark Showcase: benchmarking a public product showcase against one well-known alternative | — | active |
 | ECO.M.028 | Signal-Based Outbound: Managed Acquisition for the Ecosystem | — | draft |
 | ECO.M.029 | Five-Step Procedure for Working with an Enterprise Client | — | active |
-| ECO.M.030 | Triangulation: Sale vs Mechanism vs Reproducibility | — | active |
+| ECO.M.030 | Triangulation: Sale vs. Mechanism vs. Reproducibility | — | active |
 | ECO.M.031 | Launch Readiness Gate: Four Conditions | — | draft |
-| ECO.M.032 | Intelligence Development Ecosystem Design | Describe a new ecosystem or redesign an existing one in terms of participants, Roles, flows, what requires payment, recognition, and how rules change. An independent reader can reconstruct how the ecosystem works without access to someone else's drafts. | active |
-| ECO.M.033 | Author's Path to the Method Library | Turn a way of doing something into a Method Library entry that others can find and use. Preserve the authorship, version, and license. | active |
-| ECO.M.034 | Creating a Pack with SPF | An author or team structures Domain knowledge as a Pack that follows the SPF format and includes Distinctions, entities, Methods, and common mistakes. | active |
+| ECO.M.032 | Intelligence Development Ecosystem Design | Describe how a new or redesigned ecosystem works: its participants, Roles, streams, what it charges for, how it recognizes contributions, and how it changes rules. An independent reader can reconstruct how it works without access to private drafts. | active |
+| ECO.M.033 | Author's Path to the Method Library | Turn an author's way of working into a Method Library entry that others can find and use. Preserve authorship, the edition, and the license. | active |
+| ECO.M.034 | Creating a Pack with SPF | Use SPF to organize Domain Knowledge into a Pack. An author or team records Distinctions, entities, Methods, and common mistakes. | active |
 
 ## Work Products
 
@@ -150,9 +150,9 @@ summary: Auto-generated navigation map of all pack entities
 |----|------|---------|--------|
 | ECO.MAP.001 | Pack Navigation Map | Auto-generated navigation map of all pack entities | — |
 | ECO.MAP.002 | S2R Domain View | — | — |
-| ECO.MAP.003 | Five Ecosystem Documents | Five documents describe the ecosystem, its digital Platform, and a person's AI environment. The map shows what question each document answers, who uses it, what it contains, where it lives, how often it changes, and what it passes to the other documents. | draft |
-| ECO.MAP.004 | Attention Objects Index | A single page for anyone producing a Work Product. It lists the object types used to describe ecosystem Systems. For each type, it shows the authoritative Registry, the identifier format, who maintains the Registry, and how to add an entry. It also points to each System description. | draft |
-| ECO.MAP.BIND.001 | Pack↔Database Bridge: Promotion Systems → Neon | — | draft |
+| ECO.MAP.003 | Five Ecosystem Documents | Five documents describe the ecosystem, its digital Platform, and the person's AI environment. The map shows what question each document answers, who it serves, what it contains, where to find it, how often it changes, and what it passes to other documents. | draft |
+| ECO.MAP.004 | Attention Objects Index | A single page for anyone responsible for a Work Product. It lists the object kinds used to describe ecosystem Systems and shows where to find each authoritative Registry, what its identifiers look like, who maintains it, and how to add an entry. It also points to each System description. | draft |
+| ECO.MAP.BIND.001 | Pack-to-Database Bridge: Promotion Systems → Neon | — | draft |
 
 ## Domain-Specific Entities
 
@@ -160,9 +160,9 @@ summary: Auto-generated navigation map of all pack entities
 
 | ID | Name | Summary | Status |
 |----|------|---------|--------|
-| ECO.ARCH.001 | Intelligence Development Ecosystem Architecture | Describes how the ecosystem works: who participates, how their states are tracked, which Roles the pipeline uses and how people or agents perform them, how contributions flow from Method to recognition, what economic relationships exist, and how shared rules change. | active |
-| ECO.ARCH.002 | Digital Twin Binding Rule | Explains which records make up an ecosystem subject's digital twin and how they link. Covers what “twin” means here, the five subjects, record types, link types from Need to evidence, and the rules for recording and accepting entries. | active |
-| ECO.ARCH.003 | Work-to-System Description Rule | Each System has one shared description. When work changes a System, name that System and update its description with the new information and supporting links. Do not write a separate description from scratch. | draft |
+| ECO.ARCH.001 | Intelligence Development Ecosystem Architecture | Describes the participants and the axes used to track their states, the pipeline Roles and how people perform them, the streams from Method to recognition, the types of economic relationships, and how to change shared rules. | active |
+| ECO.ARCH.002 | Digital Twin Binding Rule | Explains which records make up an ecosystem object's digital twin and how they link together. It defines what “twin” means here, covers five kinds of objects and their record types, names the links from Need to evidence, and sets rules for writing and accepting records. | active |
+| ECO.ARCH.003 | Work-to-System Description Rule | Each System has one shared description. Any work that changes a System names it and adds the result, with links, to that description instead of writing a separate one from scratch. | draft |
 
 ### BC
 
@@ -174,21 +174,21 @@ summary: Auto-generated navigation map of all pack entities
 
 | ID | Name | Summary | Status |
 |----|------|---------|--------|
-| ECO.CONCEPT.001 | Intelligence Development Ecosystem Concept | Explains why the ecosystem exists and what develops within it. The central idea is that people create Systems through Systems Thinking and their own AI environment. It covers the three Systems, Community culture, the Method Library, the three Need owners, what people create through work, the three states of an AI environment, and the six levels. It also explains how development sustains itself, how people move between work and development, what a culture of development looks like, how to assess results across five dimensions, how Methods serve as shared content, and who builds the ecosystem. | active |
-| ECO.CONCEPT.002 | Creators Manifesto | Addresses what remains a human responsibility in an age of powerful AI, why intelligence grows in an environment, what the ecosystem offers beyond vendor AI, what stays invariant, and how access works. | active |
+| ECO.CONCEPT.001 | Intelligence Development Ecosystem Concept | Explains why the ecosystem exists and what develops within it. The central idea is that people create Systems using Systems Thinking and their own AI environments. The Concept covers three Systems, Community culture and the Method Library, three owners of Needs, what work creates, three AI environment states, six levels, self-sustaining development, transitions between work and development, the culture of development, five dimensions of results, Methods as shared content, and who creates the ecosystem. | active |
+| ECO.CONCEPT.002 | Creators Manifesto | Addresses what remains the person's responsibility in an age of powerful AI, why intelligence grows in an environment, and what the ecosystem offers beyond a vendor's AI. It sets out the invariants and the access standard. | active |
 
 ### PIPE
 
 | ID | Name | Summary | Status |
 |----|------|---------|--------|
-| ECO.PIPE.001 | Promotion Funnel | Guides a Lead toward becoming a Buyer or Community Member and covers the path from lead generation to retention. The Organizational Development Manager creates it, and the operations manager runs it. | draft |
-| ECO.PIPE.002 | Talent Development Funnel | Helps Community Members gain recognition through activities such as hot-seat Case Reviews in the IWE Workshop. | draft |
+| ECO.PIPE.001 | Promotion Funnel | Guides a Lead toward becoming a buyer or Community Member. It covers lead generation through retention at levels 0–2. The Organizational Development Manager creates the funnel, and the operations manager runs it. | draft |
+| ECO.PIPE.002 | Talent Development Funnel | Helps a Community Member become better known at levels 3–4, including through hot-seat case reviews in the IWE Workshop. | draft |
 
 ### PRIN
 
 | ID | Name | Summary | Status |
 |----|------|---------|--------|
-| ECO.PRIN.001 | Intelligence Development Ecosystem Principles | Sets out rules for ecosystem participants, organizations, and agents. It marks each rule as adopted, in practice, or a hypothesis, and gives newcomers a core set of nine principles. | active |
+| ECO.PRIN.001 | Intelligence Development Ecosystem Principles | Sets out how participants, organizations, and agents act in the ecosystem. Each principle has a status: accepted, in practice, or hypothesis. Nine core principles guide newcomers. | active |
 
 ### ROLE
 
@@ -200,24 +200,24 @@ summary: Auto-generated navigation map of all pack entities
 
 | ID | Name | Summary | Status |
 |----|------|---------|--------|
-| ECO.SC.001 | Funds reach the recipient's bank account within N banking days | A pilot participant's payment reaches the recipient's bank account within the number of banking days set in the SLA. A late payment counts as an Incident. | draft |
-| ECO.SC.002 | Refund within X (full or partial) | The payer receives a full or partial refund within X of payment. The flow and Failure Modes cover common scenarios. | draft |
-| ECO.SC.003 | Each Lead reaches a decision about buying or joining, with a traceable state | Each Lead who enters the Promotion Funnel either becomes a Buyer or remains a Lead with an explicit reason on record. The Lead's state stays traceable throughout the funnel. | draft |
-| ECO.SC.004 | A person gets value without registering or paying | People can do useful work with the vendor's tools without a subscription. They do not need to register to get a first result. | active |
-| ECO.SC.005 | A club member joins without paying and does not get lost | People can join without paying. The club makes each member's state visible, so it is clear when someone gets stuck. The club selects its core based on engagement, not purchase. | active |
-| ECO.SC.006 | Paying participants get what they cannot take with them to their own agent | If the ecosystem charges for access, it charges only for contributions that neither the AI vendor nor the participant's own agent provides (principle 7.1 of the Intelligence Development Ecosystem Principles). Participants can always take their data and materials with them. The organization's strategy determines what it charges for and how much. | active |
-| ECO.SC.007 | The author publishes a method and retains authorship | The Method stays with its author. Link to the specific version of someone else's collection instead of copying it. | active |
-| ECO.SC.008 | The organization gets a pipeline, not a set of tools | People keep their personal environments independent. They share only necessary information they have permission to share. The organization is responsible for the process under the contract. | active |
-| ECO.SC.009 | You will not be alone on the path of development | When a participant asks, the ecosystem connects them with people who can respond and points them to evidence of a Method in use on a relevant task. It records whether a person responded. The AI environment helps make the connection; it does not replace people. | draft |
-| ECO.SC.010 | We will teach the culture of working with AI, alone and in a team | The ecosystem teaches people the culture of working with AI. They learn it by working on their own and as part of a team. The maintainers of this pack own this clause. | draft |
+| ECO.SC.001 | Funds reach the recipient's bank account within N banking days | The pilot's payment reaches the recipient's bank account within the number of banking days set by the SLA. Missing the deadline counts as an Incident. | draft |
+| ECO.SC.002 | Refund within X (full or partial) | The payer receives a full or partial refund within X of making the payment. The flow and failure modes cover common scenarios. | draft |
+| ECO.SC.003 | Each Lead reaches a decision about buying or joining, with a traceable state | Each Lead who enters the Promotion Funnel either becomes a buyer or remains a Lead with a documented reason. The Lead's state remains traceable throughout the funnel. | draft |
+| ECO.SC.004 | A person gets value without registering or paying | People can use what the AI provider already supports without buying a subscription. They do not need to register to get a first result. | active |
+| ECO.SC.005 | A club member joins without paying and does not get lost | People can join without paying. The club can see each member's state and tell when someone gets stuck. It selects its core members based on engagement, not purchases. | active |
+| ECO.SC.006 | Paying participants get what they cannot take with them to their own agent | If the ecosystem charges for access, it charges only for contributions that neither the AI provider nor the participant's own agent offers (principle 7.1). Participants can always take their data and materials with them. The organization's strategy determines what it charges for and how much. | active |
+| ECO.SC.007 | The author publishes a method and retains authorship | The Method stays with its author. Link to the specific edition of another author's collection instead of copying it. | active |
+| ECO.SC.008 | The organization gets a pipeline, not a set of tools | People keep control of their personal environments. They share only information that is necessary and permitted. The contract makes the organization responsible for the process. | active |
+| ECO.SC.009 | You will not be alone on the path of development | On request, the ecosystem connects participants with people who can respond and points them to evidence of a Method in use for their task. It records whether a person responds. The AI environment helps make the connection; it does not replace people. | draft |
+| ECO.SC.010 | We will teach the culture of working with AI, alone and in a team | The ecosystem teaches people a culture of working with AI. They learn it through their own work and through teamwork. The maintainers of this pack are responsible for this clause. | draft |
 
 ### SYS
 
 | ID | Name | Summary | Status |
 |----|------|---------|--------|
-| ECO.SYS.001 | Lead | A potential ecosystem participant who has not yet bought or joined. The Promotion Funnel tracks the Lead's state throughout. | draft |
-| ECO.SYS.002 | Community | The ecosystem Community grows as new members join, including Buyers who complete ECO.M.023. It has a collective state, such as size and activity, that is more than the sum of its members' individual states. | draft |
-| ECO.SYS.003 | Community Member | An individual member who develops from Mentor to Master and gains visibility and recognition along the way. Each member has an individual lifecycle within ECO.SYS.002. | draft |
+| ECO.SYS.001 | Lead | A Lead is a potential ecosystem participant who has not yet bought or joined. The Lead is a System with a traceable state throughout the Promotion Funnel. | draft |
+| ECO.SYS.002 | Community | The ecosystem's Community gains new members when buyers go through ECO.M.023. It is a System with a collective state, such as size and activity, that cannot be reduced to the sum of its members. | draft |
+| ECO.SYS.003 | Community Member | An individual member follows a Trajectory from Mentor to Master and becomes better known over time. Each member is a System with an individual lifecycle within ECO.SYS.002. | draft |
 
 ## Warnings
 

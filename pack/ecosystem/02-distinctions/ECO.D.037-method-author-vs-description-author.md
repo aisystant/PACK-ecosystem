@@ -15,9 +15,9 @@ s2r_families:
 - F8
 schema_version: 1
 status: draft
-summary: A card for someone else's method records two kinds of authorship and two
-  legal bases. The license for the description does not cover the original source.
-  Verify distribution rights separately.
+summary: A Method Library Card for someone else's method records two kinds of authorship
+  and two legal bases. The license for the description does not cover the original
+  source. Check distribution rights separately.
 trust: medium
 type: distinction
 updated: '2026-11-17'
@@ -28,25 +28,25 @@ valid_from: '2026-11-09'
 
 ## Distinction
 
-- **Method author** — the person who devises the method (for example, the creator of the Evaporating Cloud). The original source, such as a book, article, or the author's license, determines the rights to the method.
-- **Author of the method description** — the person or team that writes the Method Library Card (for example, the team that maintains the Pack). The Pack's license (CC BY 4.0) covers only this description.
+- **Method author** — the person who devised the method (for example, Goldratt devised the Evaporating Cloud). Consult the original book or article, or the author's license, to determine what rights apply.
+- **Author of the method description** — the person or team that writes the Method Library Card (for example, the pack team). The pack license (CC BY 4.0) applies only to this description.
 
 ## Rule
 
-A card for someone else's method has two authorship fields: method author and author of the method description. The license for the description does not cover the original source. Do not infer the right to distribute the text from authorship or the Pack's license. Verify that right separately against the original source.
+A Method Library Card for someone else's method has two authorship fields: the method author and the author of the method description. The license for the description does not cover the original source. To determine whether you can distribute the original text, check the original source separately. Do not infer permission from authorship or the pack license.
 
-## Why It Matters
+## Why it matters
 
-Without this distinction, readers interpret a card with a single source field as saying “our method under our license.” The error becomes apparent as soon as you add a second method by an outside author. If you import a large collection of methods, you may have to correct many cards at once.
+Without this distinction, a card with just one source field reads as "our method under our license." The error becomes apparent as soon as you add a second method by someone else. If you import a large collection, such as Levenchuk's methods, you have to correct many records at once.
 
 ## Test
 
-Use the Method Library record to answer four questions separately: Who authored the method? Who wrote the description? What license covers the description? What do you know about rights to the original source? If you answer any question with “same as above” without checking, the record does not preserve the distinction.
+Use the Method Library record to answer four questions separately: Who devised the method? Who wrote the description? What license covers the description? What is known about the rights to the original source? If you answer any of these questions with "same as above" without checking, the record does not respect the distinction.
 
-## Connections
+## Related entries
 
-- ECO.M.033 Step 4 — Author's Path to the Method Library explains why “whose method, under which license” requires two authorship fields and two legal bases.
-- ECO.SC.007 — The author publishes a method and retains authorship: the record identifies the author, edition, and license. Identify the author and license separately for the method and its description.
-- ECO.ARCH.001 §3 — Intelligence Development Ecosystem Architecture: the Method Stream preserves authorship, editions, and license information separately for the method and its description.
-- DP.FM.784 — A Method Library schema with a fixed value in the author field rejected every author except the first.
+- ECO.M.033, step 4 — clarifies that "whose method, under which license" breaks down into two authorship fields and two legal bases.
+- ECO.SC.007 — "the record lets you find the author, version, and license." The author and license are specific to the method or its description.
+- ECO.ARCH.001 §3 — the "Method" stream preserves authorship, versions, and licensing separately for the method and its description.
+- DP.FM.784 — the library schema used a fixed value in the "author" field and rejected every author after the first.
 

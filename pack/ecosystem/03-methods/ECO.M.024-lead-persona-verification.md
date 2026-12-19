@@ -11,65 +11,65 @@ related:
 s2r_families:
 - F1
 status: draft
-summary: Adversarial review of Promotion Funnel materials using the Lead skeptic persona
+summary: Adversarial review of Promotion Funnel materials against a Lead skeptic persona
   bank before publication. This is a communication quality check, not a gate.
 type: method
 valid_from: 2026-07-10
 ---
 
-# Method: Communication Verification Using the Lead Skeptic Persona Bank
+# Method: Communication Verification with a Lead Skeptic Persona Bank
 
 ## 1. Definition
 
-This method uses adversarial review to check Promotion Funnel materials aimed at a Lead before publication. It covers posts, emails, slides, and 1:1 messages from Mentors. Review the text from the perspective of named personas that represent objections real Leads raise. Each persona has a profile, hidden assumptions, and a rejection trigger. Each persona either finds the text convincing or identifies exactly what would put them off.
+Use this method to review Promotion Funnel materials before publishing or sending them to a Lead. It applies to posts, emails, slides, and one-to-one messages from Mentors. Test the text against named personas that represent real Lead objections. Each persona has a profile, hidden assumptions, and a rejection trigger. It either finds the text convincing or identifies exactly what would put it off.
 
-**The method formalizes an established practice.** In one review, six agents acting as personas identified 40 wording defects.
+**The method formalizes an existing practice.** An initial run with six persona agents identified 40 wording defects.
 
 ## Forces
 
-_(Optional) The competing pressures the method balances._
+_(Optional) The competing pressures this method balances._
 
 | Force | Tension |
 |-------|---------|
-| Broad adoption (`may` mode) ↔ strict enforcement | §4, “When to use the method”: `may` means the review is recommended and does not block publication. This makes the review easier to adopt, but authors do not have to fix the defects it finds. |
-| Shared method ↔ needs of each communication type | §3: One method uses different templates for posts, emails, and 1:1 messages. A shared method reduces duplication, but a post and a Mentor’s 1:1 message reach the Lead at different stages of the funnel (§5). |
-| Persona bank as Input ↔ persona bank as Ontology | §2: The bank is an Input to the method, not a state of `ECO.SYS.001`. It is still tempting to model a persona as an attribute of the Lead. |
+| Breadth of use (`may` mode) ↔ gate strictness | Section 4 recommends the review without making it mandatory. This keeps publication moving, but authors do not have to fix the defects the review finds. |
+| Shared method ↔ communication-specific needs | Section 3 uses one method with different templates for posts, emails, and one-to-one messages. This avoids duplicating the method, but a post and a Mentor's one-to-one message reach the Lead at different Funnel states (Section 5). |
+| Persona bank as Input ↔ persona bank as Ontology | Section 2 defines the bank as a method Input, not as part of the state of `ECO.SYS.001`. It is easy to mistake a test persona for an attribute of the Lead. |
 
 ## 2. Method parameter: persona bank
 
-The skeptic persona bank (`DS-ecosystem-development/A.Systems-Builder/A1.Teams-and-Communities/A1.1.Meaning/1.1.4. User-Research/Bank person-skeptikov/personas.md`) is an **Input to this method**, not a state of `ECO.SYS.001-lead`. The profiles form a taxonomy of Inputs, not an Ontology of the Lead system.
+The Lead skeptic persona bank (`DS-ecosystem-development/A.Systems-Builder/A1.Teams-and-Communities/A1.1.Meaning/1.1.4. User-Research/Bank person-skeptikov/personas.md`) is **an Input parameter for this method**, not a state of `ECO.SYS.001-lead`. The profiles classify method Inputs. They do not define the Ontology of the Lead system.
 
-**The bank lives in** `DS-ecosystem-development/.../1.1.4. User-Research/Bank person-skeptikov/`. See the adjacent `README.md` for instructions on using it. The bank is operational data (token-level), not Pack content. `PACK-ecosystem` contains only the method.
+**Permanent home of the bank:** `DS-ecosystem-development/.../1.1.4. User-Research/Bank person-skeptikov/`. The adjacent `README.md` explains how to use it. The bank contains operational data (token-level), not Pack content. PACK-ecosystem contains only the method.
 
 ## 3. Second parameter: communication type
 
-Use one method with a separate review template for each communication type (post / email / 1:1 message). `ECO.SC.003` does not call for separate methods by channel.
+Use one method with a template for each communication type: post, email, or one-to-one message. `ECO.SC.003` does not require a separate method for each channel.
 
-## 4. When to use the method
+## 4. Usage mode
 
-`may` means the review is recommended, not a blocking gate (see `ECO.SC.003`, “Communication quality check”). Skipping the review does not block publication. The findings are recommendations for the author, not a contract.
+`may` means the review is recommended, not a blocking gate (see `ECO.SC.003`, Communication Quality Control). Skipping the review does not block publication. The findings are recommendations for the author, not a contract.
 
 ## 5. Where the method applies in ECO.SYS.001
 
-Communication with the Lead is critical at two transitions: `cold → first contact completed` (state 1→2) and `2 → buyer` (`ECO.M.022`). Apply the method to the material **before** sending it, not to the state transition itself.
+Communication with the Lead is critical at two transitions: `cold → first contact completed` (state 1 → 2) and `2 → buyer` (`ECO.M.022`). Apply the method to the material **before sending it**, not to the state transition itself.
 
 ## 6. Use cases
 
-See “Use cases” in `ECO.SC.003`: the head of promotion before publication, a content-authoring agent, and a Marathon Mentor writing a 1:1 message. The same use cases apply to this method.
+See `ECO.SC.003`, Use Cases. The same cases apply here: the head of promotion reviews material before publication, a content authoring agent reviews its draft, or a Marathon Mentor reviews a one-to-one message.
 
 ## 7. Out of scope
 
-- Adding to and updating the persona bank. See “How to add personas” in `personas.md`. This is an operational practice, not part of the Pack method.
-- Setting policy on where and when reviews are mandatory. The pilot decided separately to require a review “before publishing **any** Promotion Funnel material.” That requirement is not part of the method definition.
+- Populating and updating the persona bank. The How to Populate section of `personas.md` describes this operational practice. It is not part of the Pack method.
+- Setting policy on when the review is mandatory. The pilot separately decided to require a review before publishing **any** Promotion Funnel material. That policy is not part of the method definition.
 
 ## Bias-Annotation (tentative)
 
-_(Optional) Where the Practitioner’s attention tends to drift._
+_(Optional) Where the practitioner's attention tends to drift._
 
-Tentative: the card is in draft/forming status, and the biases are not yet calibrated in practice.
+This card is still a draft. Practice has not yet validated these observations.
 
 | Bias | Direction of distortion |
 |------|--------------------------|
-| Review completed vs. findings addressed | In `may` mode (§4), attention shifts to whether the text went through the persona bank and away from whether the author acted on the recommendations. The method does not guarantee that authors fix the defects it finds. |
-| Persona bank as data vs. persona bank as a System | The Practitioner may treat personas as attributes of the Lead. But the bank is an Input to the method (§2): it is operational data outside the Pack. |
+| Completing the review vs fixing the findings | In `may` mode (Section 4), practitioners can focus on whether they ran the text through the bank and overlook whether anyone acted on the findings. The method does not guarantee that authors fix the defects it identifies. |
+| Persona bank as data vs persona bank as a system | Practitioners can start treating personas as attributes of the Lead. Section 2 defines the bank as a method Input that contains operational data outside the Pack. |
 

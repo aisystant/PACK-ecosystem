@@ -13,24 +13,24 @@ type: distinction
 
 | Parameter | Referral budget | Loyalty budget |
 |----------|--------------------|----------------|
-| **Purpose** | Attract new users | Reward active users |
-| **Economic category** | CAC (Customer Acquisition Cost) | Retention cost / reward cost |
-| **Budget line** | Marketing | Operations / Product |
+| **Purpose** | Acquire new users | Reward active users |
+| **Economic category** | CAC (customer acquisition cost) | Retention cost / reward cost |
+| **Budget line** | Marketing | Operations / product |
 | **Source** | X% of revenue (marketing pool) | Y% of revenue (separate pool) |
-| **Effect on the reward point exchange rate** | None | Direct (a larger budget improves the rate) |
+| **Effect on the bonus rate** | None | Direct (a larger budget improves the rate) |
 
 ## Antipattern
 
-Including referral rewards in `loyalty_budget`:
+Charging referral rewards to `loyalty_budget`:
 
-- As the referral program grows, it leaves less money to reward loyal users.
-- When a referral campaign succeeds, existing users get a worse exchange rate or lower limits.
-- Systemic conflict: success in acquisition undermines retention.
+- As the referral program grows, less money remains to reward loyal users.
+- When a referral campaign succeeds, existing users get a worse bonus rate or lower limits.
+- This creates a systemic conflict: success in acquisition comes at the expense of retention.
 
 ## Rule
 
 ```
-loyalty_budget = X% of revenue  # rewards for activity by existing users
+loyalty_budget = X% of revenue  # rewards activity by existing users
 referral_budget = Y% of revenue  # CAC line item in the marketing budget
 # Calculate both budgets from revenue, but fund them from separate pools.
 ```

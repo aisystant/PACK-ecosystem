@@ -21,13 +21,13 @@ valid_from: 2026-05-31
 
 ## Distinction
 
-These are three standard models for transferring money from a payer to a recipient. They differ along three axes: whether the payment recurs, whether it is tied to a specific product or service, and how the amount is set.
+These are three canonical models for transactions between a payer and a recipient. All three involve money flows, but they differ in three ways: whether payment recurs, whether it is tied to a specific product or service, and how the amount is set.
 
 | Class | Does it recur? | Is it tied to a specific product or service? | How is the amount set? |
-|-------|----------------|----------------------------------------------|------------------------|
-| **Subscription** (recurring subscription) | Yes (on a billing cycle, such as monthly or yearly) | Access to a package (plan or tier) | A fixed amount per cycle or a usage-based charge per billing period |
-| **Purchase** (one-off purchase) | No (a one-time transaction) | A specific product or service (course, event, or file) | The recipient sets a price per unit |
-| **Donation** (voluntary donation) | No, or irregularly at the payer's discretion | No — the payment supports a cause or recipient rather than buying a product | The payer chooses the amount |
+|-------|---------------|-----------------------------------------------|------------------------|
+| **Subscription** (recurring subscription) | Yes (on a billing cycle, such as monthly or annually) | Access to a bundle under a plan or tier | A fixed amount per cycle or a usage-based charge per billing period |
+| **Purchase** (one-off purchase) | No (a one-off transaction) | A specific product or service, such as a course, event, or file | A set price per unit |
+| **Donation** (voluntary donation) | No, or only when the payer chooses to donate again | No. It supports a cause rather than paying for a product. | The payer chooses the amount |
 
 ## Distinction Tests
 
@@ -39,25 +39,25 @@ Apply these tests to each payment:
 
 ## Related Concepts (Do NOT Confuse)
 
-- **Trial** — a phase of a subscription, not a separate model. It is a free or conditional period before billing begins. Test: “Does it automatically switch to paid access?” Yes → trial → subscription. No → promotion or donation.
-- **Credit** (deferred payment) — a way to pay for a purchase or subscription, not a separate model. The payer transfers the money later, but the obligation begins now. Test: “Does the recipient take on an immediate obligation to provide the product?” Yes → purchase or subscription with deferred payment.
-- **Gift** — one person pays and another receives access. Test: “Are the payer and the person who receives access the same?” No → a gift purchase or gift subscription, not a separate model.
-- **Bonuses / points** — balance tracking, not a paid transaction. See ECO.D.012.
+- **Trial** — a stage of a subscription, not a separate model. It offers free or conditional access before billing begins. Test: “Does it automatically switch to paid access?” Yes → trial → subscription. No → promotion or donation.
+- **Credit** (deferred payment) — a way to pay for a purchase or subscription, not a separate model. The payment comes later, but the obligation starts now. Test: “Does the recipient take on an obligation to provide the product immediately?” Yes → purchase or subscription with deferred payment.
+- **Gift** — one person pays for a purchase and another receives it. Test: “Are the payer and the person who gets access the same?” No → a gift purchase or gift subscription, not a separate model.
+- **Bonuses / points** — balance tracking, not a money transaction. See ECO.D.012.
 
 ## Applicability
 
-This distinction applies to all money flows in the Intelligence Development Ecosystem:
-- BR subscription (recurring) → ECO.SC.001 receipt flow.
-- Seminars and events (one-off) → also ECO.SC.001.
-- Support for a project or author (donation) → track separately, with no obligations for the recipient.
+This distinction applies to all money flows in the intelligence development ecosystem:
+- IWE Workshop subscription (recurring) → payment receipt flow in ECO.SC.001.
+- Seminars and events (one-off) → also covered by ECO.SC.001.
+- Support for a project or author (donation) → tracked separately, with no obligation for the recipient.
 
-Use this distinction when designing billing flows. Treating a purchase as a subscription, or the reverse, distorts retention metrics and breaks refund handling (ECO.SC.002).
+Use this distinction when designing billing flows. Misclassifying a purchase as a subscription or vice versa distorts retention metrics and breaks refund handling (ECO.SC.002).
 
-## Related References
+## Related Entries
 
 - [ECO.D.011](ECO.D.011-retention-vs-cancel.md) — a retention signal is not a cancellation (applies to subscriptions).
-- [ECO.D.012](ECO.D.012-money-vs-balances.md) — a paid transaction is not balance tracking.
+- [ECO.D.012](ECO.D.012-money-vs-balances.md) — a money transaction is not balance tracking.
 - [ECO.SC.001](ECO.SC.001-payment-receipt.md) — Funds reach the recipient's bank account within N banking days.
 - [ECO.SC.002](ECO.SC.002-refund-policy.md) — Refund within X (full or partial).
-- [DP.SC.112](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/08-service-clauses/DP.SC.112-subscription-billing.md) — how the Platform implements subscription billing.
+- [DP.SC.112](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/08-service-clauses/DP.SC.112-subscription-billing.md) — implementation of the subscription channel on the platform.
 

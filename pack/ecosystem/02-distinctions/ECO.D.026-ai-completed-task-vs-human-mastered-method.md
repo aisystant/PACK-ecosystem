@@ -15,21 +15,21 @@ type: distinction
 
 ## Distinction
 
-A Work Product that AI delivers (an answer, code, or a document) and a person's mastery of the Method for making further changes independently are two different outcomes of the same interaction. The first is a fact about the product ("the task is complete"). The second is a fact about the person ("the person can now repeat or continue the work independently"). Neither proves the other.
+An AI-produced Work Product (an answer, code, or a document) and a person's mastery of the method for making further changes independently are two different outcomes of the same interaction. The first is a fact about the product: "The task is complete." The second is a fact about the person: "The person can now repeat or continue the work on their own." Neither proves the other.
 
 ## Antipattern
 
-Treating a Work Product that AI delivers as direct evidence that the person's Mastery has improved. The product can be high quality even if the person learns nothing about how to apply the Method.
+Do not treat an AI-produced Work Product as direct evidence that the person's Mastery has grown. The product can be of high quality even if the person does not learn to apply the method.
 
 ## Positioning
 
-The IWE page has one main message: show people how to take the next step independently instead of promising that "AI will do it for you." Use this tone: "You choose the direction; IWE gives you the tools to move forward." This applies to any product positioned as educational. A claim about outcomes must not confuse getting a product with gaining a capability.
+The IWE page shows people how to take the next step on their own. It does not promise that "AI will do it for you." The message is: "You choose the direction. IWE gives you tools to move forward." The same principle applies to any product positioned as educational: a claim about outcomes must distinguish between getting a product and gaining an ability.
 
 ## Distinction Test
 
-"Does the delivery of a Work Product alone tell you whether the person has become more skilled at creating similar products independently?" No → the two facts belong to different categories, so the product and Mastery need separate acceptance criteria.
+"Does submitting a Work Product show that the person has improved their Skill at creating similar products independently?" No. These are different kinds of evidence. Use separate acceptance criteria for the product and for Mastery.
 
 ## Related Material
 
-`docs/Development Concept.md`. Related: `ECO.D.025` (minimum sufficient intervention addresses how much to intervene; this Distinction separates two kinds of outcome from one interaction). This is not a duplicate of `ECO.D.003` (Education ≠ Intelligence Development, a business positioning distinction). That entry addresses the market and business model. This entry addresses how to identify the outcome of a specific interaction.
+docs/Development Concept.md. Related: `ECO.D.025` (minimum sufficient intervention) concerns how much to intervene. This Distinction concerns two kinds of outcomes from one interaction. `ECO.D.003` (Education ≠ Intelligence Development) is also related but distinct: it concerns market positioning and the business model, while this Distinction concerns how to tell what a specific interaction achieves.
 

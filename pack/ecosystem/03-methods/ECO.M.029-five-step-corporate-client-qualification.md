@@ -11,25 +11,25 @@ type: method
 
 ## Definition
 
-Five steps: qualify the client → document the current setup → map coverage → run a pilot with an explicit failure criterion → present a commercial proposal.
+Five steps: intake qualification → current-state assessment → coverage mapping → pilot with an explicit failure criterion → commercial proposal.
 
-## Existing Model
+## Basis in an Existing Model
 
-The procedure uses an existing three-level functional model of the enterprise AI environment (objects → functions → modules). The model keeps the conversation focused on which function the client needs to cover before either side debates a specific tool («Why do we need GitHub?»).
+The procedure uses a three-level functional model of the enterprise AI environment: objects → functions → modules. Prepare the model in advance so both sides can agree on which function they need to support before debating a specific tool (“Why do we need GitHub?”).
 
 ## Pilot Failure Criterion
 
-Use the existing maturity model threshold («14 of 17 indicators for circle 1») instead of inventing a metric for the sale. If the evidence does not show whether the pilot meets the threshold, mark it «unverified ≠ failed». Missing data is not a negative result.
+Use a threshold from the existing maturity model (“14 of 17 criteria for Circle 1”) rather than inventing a metric for the sale. If there is not enough evidence to assess the threshold, mark it explicitly as “not verified,” not “failed.” Missing data is not a negative result.
 
 ## Transferable Principle
 
-Use an existing maturity or stage model to qualify an enterprise client instead of creating a one-off readiness criterion for a particular deal. This keeps the pilot criterion comparable across clients rather than tying it to the circumstances of one sale.
+Use the existing maturity model to qualify enterprise clients instead of creating a one-off readiness criterion for each deal. This keeps pilot results comparable across clients rather than tying the criterion to the circumstances of one sale.
 
-## Review
+## Verification
 
-A fresh review before publication (version 0.5.1) identified and corrected two places where the example did not match the level of the model.
+An independent review before publication of version 0.5.1 identified two places where the example did not match the level of the model. Both were corrected.
 
-## Applies To
+## Applicability
 
-Enterprise sales and client engagements where an existing maturity or stage model can provide the pilot criterion.
+Use this procedure in enterprise sales or client engagements when an existing maturity model can provide the pilot criterion.
 

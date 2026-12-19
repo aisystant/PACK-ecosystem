@@ -1,5 +1,5 @@
 ---
-consumer: Head of promotion, Talent Development Funnel (ECO.PIPE.002)
+consumer: the head of promotion (DP.ROLE.082), Talent Development Funnel (ECO.PIPE.002)
 id: ECO.SYS.002
 layer: L1-Promotion
 name: Community
@@ -14,9 +14,9 @@ related:
 s2r_families:
 - F1
 status: draft
-summary: The ecosystem Community gains new Members when Buyers transition through
-  ECO.M.023. It is a system with a collective state (size and activity) that is more
-  than the sum of its Members.
+summary: The ecosystem Community grows as Buyers become Community Members through
+  ECO.M.023. The Community is a system with its own collective state, including size
+  and activity. It is more than the sum of its Community Members.
 type: sys
 valid_from: 2026-07-10
 ---
@@ -27,63 +27,63 @@ valid_from: 2026-07-10
 
 ## Owner
 
-The head of promotion (`DP.ROLE.082`) owns the Domain content (activity criteria and core composition). Route all structural changes through the R5 Architect.
+The head of promotion (`DP.ROLE.082`) owns the domain content, including activity criteria and active core membership. Only the R5 Architect can change the structure.
 
 ## Instance level
 
-`instance_level: yes` — The database represents the Community as a collective entity through a member Aggregate and its metrics.
+`instance_level: yes` — The database represents the Community as a collective entity by aggregating Community Member records and metrics.
 
-**Important (Object ≠ Description, FPF A.7):** `ECO.SYS.002-community.md` describes the Community as a System type, not as a list of current Members. The current membership consists of instances of the type described in `ECO.SYS.003-community-member.md`, grouped by membership in the Community.
+**Important (Object ≠ Description, FPF A.7):** `ECO.SYS.002-community.md` describes Community as a system type, not its current roster. The roster consists of instances of the type described in `ECO.SYS.003-community-member.md`, aggregated through membership.
 
 ## States
 
-The Community has a collective state that aggregates the states of its Members. Unlike a Lead or a Community Member, it does not have an individual lifecycle:
+The Community has a collective state. Unlike a Lead or a Community Member, it has no individual lifecycle:
 
 | # | State | Description |
 |---|-------|-------------|
 | 1 | **passive base** | The Community exists but has no active core. Members have basic membership but do not engage. |
-| 2 | **active core forming** | Some Members move to the “active subscriber” state (see `ECO.SYS.003`), and a stable cohort forms. |
-| 3 | **active core** | The Community has a stable cohort of Members who have a current subscription or are actively engaged. The Talent Development Funnel (`ECO.PIPE.002`) works with this cohort. |
+| 2 | **active core forming** | Some Community Members become active subscribers (see `ECO.SYS.003`), and a stable cohort forms. |
+| 3 | **active core** | A stable cohort of Community Members has current subscriptions or actively participates. The Talent Development Funnel (`ECO.PIPE.002`) works with this cohort. |
 
-Unlike Lead transitions, `1→2→3` tracks changes in an aggregate metric, not changes for an individual. The metric changes as individual transitions in `ECO.SYS.003` accumulate.
+The transitions `1→2→3` track changes in the Community as a whole. The collective state changes as more Community Members make the individual transitions described in `ECO.SYS.003`.
 
 ## Boundary
 
-**Inside the System:** Everyone who becomes a Buyer and transitions through `ECO.M.023-buyer-to-member`, from passive Members to the active core.
+**The system includes:** Everyone who becomes a Buyer and completes the transition through `ECO.M.023-buyer-to-member`, from passive members to the active core.
 
-**Outside the System:**
-- A Lead who has not made the transition (`ECO.SYS.001`).
-- A Member's individual Trajectory (Mentor → Master). `ECO.SYS.003` tracks that Trajectory. The Community only aggregates individual states.
-- Smaller Marathons and themed activities within the active core. These are secondary internal funnels and may warrant a separate Method or System.
+**The system does NOT include:**
+- A Lead who has not completed the transition (`ECO.SYS.001`).
+- An individual Community Member's Trajectory (Mentor → Master). `ECO.SYS.003` describes that Trajectory; the Community only aggregates member states.
+- Smaller Marathons or themed activities within the active core. These internal secondary funnels are candidates for a separate Method or system.
 
 ## Boundary states
 
-The Community has no separate boundary states that could become new Systems, unlike ECO.SYS.001. The Community does not transition into another System. Its membership grows or shrinks.
+Unlike ECO.SYS.001, the Community has no boundary states that could become separate systems. The Community does not transition into another system. Its membership grows or shrinks.
 
 ## Invariants
 
-1. New Members enter the Community only through the explicit transition Method (`ECO.M.023-buyer-to-member`). Every membership has a traceable source.
-2. The active core (state 3) is a subset of Community Members, not a separate population. Everyone in the core remains a Community Member (`ECO.SYS.003`).
-3. The Community is an aggregate System. It does not track any one person's state. See `ECO.SYS.003` for individual status.
+1. The Community gains members only through the explicit transition Method (`ECO.M.023-buyer-to-member`). Every membership has a traceable source.
+2. The active core (state 3) is a subset of the Community, not a separate population. Everyone in the core remains a Community Member (`ECO.SYS.003`).
+3. The Community has only an aggregate state. See `ECO.SYS.003` for each person's status.
 
 ## Methods
 
 | Method | Transition | File |
 |--------|------------|------|
-| `ECO.M.023-buyer-to-member` | Buyer (boundary state of ECO.SYS.001) → entry into ECO.SYS.002/003 | `03-methods/ECO.M.023-buyer-to-member.md` |
+| `ECO.M.023-buyer-to-member` | Buyer (a boundary state of ECO.SYS.001) → entry into ECO.SYS.002/003 | `03-methods/ECO.M.023-buyer-to-member.md` |
 
-The Methods for forming the active core (collective state `1→2→3`) are not yet formalized. They depend on the accumulation of individual transitions in `ECO.SYS.003`.
+The Community moves through states `1→2→3` as more Community Members make the individual transitions described in `ECO.SYS.003`. The Methods for forming the active core are not yet formalized.
 
 ## Related systems
 
-- `ECO.SYS.001-lead.md` — Lead: the source of new Community Members.
-- `ECO.SYS.003-community-member.md` — Community Member: tracks individual status within the Community.
-- `ECO.PIPE.001-promotion-pipeline.md` — Promotion Funnel: brings in new Members (Lead → Buyer → Community Member).
-- `ECO.PIPE.002-production-pipeline.md` — Talent Development Funnel: works with the active core (state 3).
+- `ECO.SYS.001-lead.md` — the source of new Community Members.
+- `ECO.SYS.003-community-member.md` — describes individual status within the Community.
+- `ECO.PIPE.001-promotion-pipeline.md` — brings in new Community Members (Lead → Buyer → Community Member).
+- `ECO.PIPE.002-production-pipeline.md` — works with the active core (state 3).
 
 ## Scenarios
 
-1. **A Personal AI Workshop graduate becomes a Community Member.** The graduate joins the Community through `ECO.M.023-buyer-to-member`.
-2. **The Composure Workshop's group format creates a small community within a cohort as a side effect.** This community forms before participants become full Members of the wider ecosystem Community. This boundary case needs clarification.
+1. **A graduate of the Personal AI Practicum becomes a Community Member.** The graduate joins the Community through `ECO.M.023-buyer-to-member`.
+2. **The Composure Practicum's cohort format gives rise to a small community as a side effect.** The small community forms within a cohort before its participants become full Community Members of the wider ecosystem. This is a boundary case that needs clarification.
 3. **The IWE Workshop sustains the active core.** The Community is in state 3 (active core).
 

@@ -9,17 +9,17 @@ related:
 s2r_families:
 - F0
 status: draft
-summary: Five documents describe the ecosystem, its digital Platform and a person's
-  AI Environment. This guide explains what question each document answers, who it
-  is for, what it contains, where it lives, how often it changes and what it passes
-  to other documents.
+summary: Five documents describe the ecosystem, its digital platform, and a person's
+  AI environment. This map shows what question each document answers, who it serves,
+  what it contains, where it lives, how often it changes, and what it passes to other
+  documents.
 type: map
 updated: 2026-11-20
 ---
 
 # [ECO.MAP.003] Five Ecosystem Documents
 
-**Who this is for:** Anyone who reads or edits descriptions of the ecosystem, the Platform or the AI Environment: team members, authors and their AI agents. **What question this answers:** What does each document cover, where does it live and how do the documents relate? **What you will not find here:** The content itself. Follow the links below to the five documents.
+**Who this is for:** Anyone who reads or edits descriptions of the ecosystem, the platform, and the AI environment: team members, authors, and their AI agents. **What question this answers:** What does each document cover, where is it, and how does it relate to the others? **What not to look for here:** The content itself. It is in the five documents linked below.
 
 <details><!-- fold -->
 <summary>
@@ -29,7 +29,7 @@ updated: 2026-11-20
 
 </summary>
 
-Do not describe the same thing in multiple places. When one description goes stale and another stays current, readers do not know which to trust. The five documents answer separate questions: “Why?”, “What do people want?”, “How is it built?”, “What already works?” and “Why did we decide this?” Each document answers one question for its own audience. Each claim appears in one document. The others link to it.
+Do not describe the same thing in several places. When one copy goes out of date and another does not, readers cannot tell which to trust. The five documents answer different questions: Why does this exist? What do people want? How does it work? What already works? Why did we decide this? Each document answers one question and serves its own audience. Record each claim in one document and link to it from the others.
 
 </details><!-- /fold -->
 
@@ -43,13 +43,13 @@ Do not describe the same thing in multiple places. When one description goes sta
 
 | No. | Document | What question it answers | Who it is for | What it contains | Where it lives | How often it changes |
 |---|---|---|---|---|---|---|
-| 1 | Intelligence Development Ecosystem Concept | Why the ecosystem exists and what develops | Everyone, including external readers and their AI agents | The central idea: a person creates Systems using Systems Thinking and their own AI Environment; three Systems that develop (the person, the AI Environment and the Iron Human); Community culture and the Method Library; three types of Need owners and how to identify the owner; what the work produces and how to measure it; three AI Environment states; six levels of Change; self-sustaining development and transitions between work and development; five dimensions of development; who creates the ecosystem; what the Concept does not claim | [Ecosystem Pack, ECO.CONCEPT.001](https://github.com/aisystant/PACK-ecosystem/blob/main/pack/ecosystem/02-domain-entities/ECO.CONCEPT.001-ecosystem-concept.md) | Rarely, when the overall intent changes |
-| 2 | Needs | Whose Needs these are and which Platform and IWE Promises address them | Product specialists, architects, testers and the Release Owner | 103 Needs in 12 groups, from exploring without registering to doing work for an external client with formal acceptance; for each Need: who has it, who owns it (the Iron Human, the person or the creators), what the person gets, which channels they use and where the tools will run; the procedure and Promise for external work with formal acceptance; missing Features mapped to Needs; for each Need, a success criterion (what to measure, the target, the data source and who is responsible) and the Promises that cover it (still being filled in) | [Platform Pack, DP.MAP.005](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/07-map/DP.MAP.005-mcp-scenarios.md) | When a Need or Promise is added |
-| 3 | Platform and IWE Architecture | How the Platform and IWE are built. This is the starting Architecture. The development team maintains it through pull requests. | Development team, architects | Boundaries between the person, the AI Environment, the Platform and the surrounding Environment; functional Subsystems of the Platform and IWE; Platform layers along the request path; Modules (specific programs and Services); Deployment; MCP; data; key mechanisms and end-to-end paths; mappings from functional Subsystem to Module and from Need to functional Subsystem to Module; Architecture characteristics and principles; AI behavior rules; open questions; terms; three types of IWE where a Change can be visible (Template-based IWE, Vendor-hosted IWE and Developer IWE); Systems, their Releases and Release Owners; the transition from mcp.aisystant.com to four target MCP servers | [Platform Pack, DP.ARCH.001](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/02-domain-entities/DP.ARCH.001-platform-architecture.md) | When the Architecture changes |
-| 4 | State by Need | What already works, what is in progress, what is planned and what to verify | Release Owner and testers; this document is the source for the Release Board | One row per Need (see below); tools for each Need; all visible Changes by Need, each with a permanent code | [Ecosystem development Repository, Goals-State](https://github.com/aisystant/DS-ecosystem-development/blob/main/C.IT-Platform/C2.IT-Platform/C2.3.Operations/Goals-State/state-by-goals.md) | Continuously, with each Release and whenever the work changes |
-| 5 | Working Records | Why the decisions were made | The author and agents; the team does not need to read it | Decisions and their rationale; discrepancies between earlier descriptions; state information moved out of the Architecture; labels and explanations for who owns each Need; Drafts used to assemble documents 2–4; sources for each claim in the Concept | [Ecosystem development Repository, Goals-State/working-records](https://github.com/aisystant/DS-ecosystem-development/tree/main/C.IT-Platform/C2.IT-Platform/C2.3.Operations/Goals-State/working-records) | As work progresses; the other documents do not copy these records |
+| 1 | Intelligence Development Ecosystem Concept | Why does the ecosystem exist, and what develops? | Everyone, including external readers and their AI agents | The core idea: people create systems through Systems Thinking and with the help of their own AI environment; three systems that develop (the person, the AI environment, and the Iron Human); community culture and the Method Library; three Need owners and how to identify the owner; what the work produces and how to measure it; three AI environment states; six levels of change; self-sustaining development and transitions between work and development; five dimensions of development; who creates the ecosystem; what the Concept does not claim | [Ecosystem Pack, ECO.CONCEPT.001](https://github.com/aisystant/PACK-ecosystem/blob/main/pack/ecosystem/02-domain-entities/ECO.CONCEPT.001-ecosystem-concept.md) | Rarely, when the core idea changes |
+| 2 | Needs | Whose Needs are these, and which Platform and IWE Promises address them? | Product specialist, architect, tester, Release Owner | 103 Needs in 12 groups, from exploring without registering to doing external work that goes through acceptance; for each Need: who has it, who owns it (the Iron Human, the person, or the Creators), what the person gets, which channels they use, and where the means to meet the Need will be deployed; the procedure and promise for external work that goes through acceptance; missing functions mapped to Needs; for each Need, a success criterion (what to measure, the target, the data source, and who is responsible) and the Promises that cover it (entries in progress) | [Platform Pack, DP.MAP.005](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/07-map/DP.MAP.005-mcp-scenarios.md) | When a Need or Promise is added |
+| 3 | Platform and IWE Architecture | How are the Platform and IWE organized? This is the initial Architecture. The development team maintains it through pull requests. | Development team, architect | Boundaries between the person, the AI environment, the Platform, and its surroundings; functional Subsystems of the Platform and IWE; Platform layers along the request path; Modules (specific programs and Services); Deployment; MCP; data; key mechanisms and end-to-end paths; mappings from functional Subsystem to Module and from Need to functional Subsystem to Module; architectural characteristics and principles; AI behavior rules; open questions; terms; three types of IWE in which a Change can be visible (Template-based IWE, Vendor-hosted IWE, and Developer IWE); Systems, their Releases, and their Release Owners; the transition from mcp.aisystant.com to four destination MCP servers | [Platform Pack, DP.ARCH.001](https://github.com/aisystant/PACK-digital-platform/blob/main/pack/digital-platform/02-domain-entities/DP.ARCH.001-platform-architecture.md) | When the Architecture changes |
+| 4 | Status by Need | What already works, what is in progress, what is planned, and what needs testing? | Release Owner and testers; this document feeds the Release Dashboard | One row per Need (see below); the means that address each Need; all visible Changes by Need, each with a permanent code | [Ecosystem development Repository, Goals-State](https://github.com/aisystant/DS-ecosystem-development/blob/main/C.IT-Platform/C2.IT-Platform/C2.3.Operations/Goals-State/state-by-goals.md) | Continuously, with every Release and whenever the work changes |
+| 5 | Working Records | Why did we decide this? | The author and agents; the team does not need to read it | Decisions and their rationale; discrepancies between earlier descriptions; status information moved out of the Architecture; labels that identify each Need's owner, with explanations; drafts used to assemble documents 2–4; the basis for each claim in the Concept | [Ecosystem development Repository, Goals-State/working-records](https://github.com/aisystant/DS-ecosystem-development/tree/main/C.IT-Platform/C2.IT-Platform/C2.3.Operations/Goals-State/working-records) | As work progresses; do not copy these records into other documents |
 
-Documents about the founder's life work, such as the mission and charter, are not part of the set. The author retains control of them, and the Concept links to them.
+The documents about the founder's life work (the mission and charter) are not part of this set. They remain the author's own documents, and the Concept links to them.
 
 </details><!-- /fold -->
 
@@ -61,55 +61,55 @@ Documents about the founder's life work, such as the mission and charter, are no
 
 </summary>
 
-**What each row contains.** One row represents one Need:
+**What a row contains.** One row covers one Need:
 
-- The Need number from document 2. Do not copy the Need text. Document 2 maintains it.
-- The status of tools for the Need: W = works, P = works partially, U = exists but is unverified, F = exists but does not work, A = absent. The number next to each letter shows how many tools have that status.
-- Work stages for the Need, in four columns: “Done,” “In progress,” “Planned” and “Deferred.” Each column counts the Changes for that Need at that stage. The letters apply only to tool status.
+- The Need number from document 2. Document 2 maintains the wording, so document 4 does not copy it.
+- The status of the means that address the Need: W = works, P = works partially, U = exists but is untested, F = exists but does not work, and M = missing. The number next to each letter shows how many are in that state.
+- Four columns count Changes for the Need at each stage: “Done,” “In Progress,” “Planned,” and “Deferred.” The letters indicate only the status of the means, not the stage of the work.
 - The MCP tools that currently address the Need.
-- The Release on which the tester verifies the Need.
+- The Release on which testers verified the Need.
 
-**Tracking chain.** Need → Platform and IWE Promise → Change → Release. A Need is what a Role wants in a usage situation. Document 2 records it. A Platform and IWE Promise specifies the promised outcome, who receives it, how to verify it and who is responsible for keeping it. The Platform Pack records it in the promises section. A Change describes a difference in System behavior or in the content of its documents that a person can notice between two versions. It is a Feature, Improvement or Fix. Link a Change to a Promise only when the link is confirmed. Document 4 records each Change in a row. Keep a single System list: the “Systems, Releases and Release Owners” table in document 3 (DP.ARCH.001, §2). It lists Template-based IWE; Open and Plus by region (Open Aisystant, Community of Engineer-Managers Open, Aisystant MCP and Community of Engineer-Managers MCP); the transitional mcp.aisystant.com Gateway; the regional IWE test environment; the Community of Engineer-Managers bot; Platform sites; and other Platform programs. Vendor-hosted IWE and Developer IWE are types of IWE where a Change can be visible (the “Where visible” column in document 4), not Systems. The IWE Template stores the documents for the Template-based IWE System. The Template is not itself a System. A Release is a verified version of a System's documents that people receive. Each System has its own Releases and Release Owner. One Change can address several Needs, and one Need can require several Changes. Builds (Release candidates) and pull requests are outside the chain. Document 4 tracks only Features, Improvements and Fixes. Handle other records, such as materials, metrics and verification checks, separately.
+**Tracking chain.** Need → Platform and IWE Promise → Change → Release. A Need describes what a Role wants in a usage situation. Document 2 maintains it. A Platform and IWE Promise specifies the promised outcome, who receives it, how to verify it, and who owns the Promise. The promises section of the Platform Pack maintains it. A Change describes a difference that a person notices between two versions of a System, either in its behavior or in its documentation. A Change is a Feature, Improvement, or Fix. Link a Change to a Promise only after confirming the link. Record the Change as a row in document 4. Use one list of Systems: the “Systems, Releases, and Release Owners” table in document 3 (DP.ARCH.001, §2). It lists Template-based IWE; Open and Plus by region (Open Aisystant, Open for the Community of Engineer-Managers, Aisystant MCP, and MCP for the Community of Engineer-Managers); the transitional gateway at mcp.aisystant.com; the regional IWE test environment; the Community of Engineer-Managers bot; Platform sites; and other Platform programs. Vendor-hosted IWE and Developer IWE are types of IWE in which a Change can be visible (the “Where Visible” column in document 4), not separate Systems. The IWE template stores the documents for Template-based IWE and does not count as a System itself. A Release is a verified version of a System's documents that the Release Owner makes available to people. Each System has its own Releases and its own Release Owner. One Change can address several Needs, and one Need can require several Changes. Builds (release candidates) and pull requests are not part of this chain. Document 4 tracks only the three kinds of Changes. Handle other entries, such as materials, metrics, and checks, separately.
 
-**Change codes.** Each Change has a permanent code such as “Ts1-07”: the Need number from document 2 followed by the sequence number of the Change for that Need. The code stays the same across snapshots, so readers can see which row changed. The [code table](https://github.com/aisystant/DS-ecosystem-development/blob/main/C.IT-Platform/C2.IT-Platform/C2.3.Operations/Goals-State/working-records/result-codes.md) in the Working Records maps each code to the work that implements the Change. Document 4 does not track the implementing work.
+**Change codes.** Each Change has a permanent code such as `Ts1-07`: the Need number from document 2 and the Change's sequence number for that Need. The code stays the same across snapshots, so readers can tell which row changed.
 
-**Change codes: labeling changelog entries (addition dated 20 November 2026) — one case, not a general rule.** The team used the following three rules to label entries for Release 0.42.0. The owner of document 4 did not approve them as a general rule.
+**Change codes: labeling changelog entries (20 November 2026) — one case, not a standard.** The team used the following three rules for Release 0.42.0. The owner of document 4 did not approve them as a general standard.
 
-- A changelog entry received a Change code from document 4 only if that row described the same visible result. If no row matched, the team added a row with a new code rather than forcing the entry to fit a similar row. Using a near match attributes the wrong result to the row and makes tracking unreliable.
-- The team labeled an entry “internal only” only if users could not see its result, and always gave a reason. Under the tracking chain, a Change is a difference a person notices. Labeling a visible result “internal only” hides it from tracking.
-- The team did not create a Need just to assign a code. One entry had a visible result but matched no Need in document 2. It kept the “internal only” label with a reason, despite the previous rule. How to handle such cases remains unresolved. Refer the question about the Need to the maintainers of document 2.
+- Assign a changelog entry the Change code from document 4 only if the row describes that entry's visible outcome. If no row describes the same outcome, add a Change row with a new code instead of forcing the entry into a related row. A mismatched code credits the wrong row and makes the record inaccurate.
+- The team used the “Internal” label only when the user could not see the outcome, and always gave a reason. The tracking chain defines a Change as a difference a person notices. Labeling a visible outcome “Internal” hides it from the record.
+- The team did not create a Need just to assign a code. One entry had a visible outcome but matched no Need in document 2. It kept the “Internal” label with a reason, despite the previous rule. The team deferred the decision on how to handle such cases. Direct questions about the Need to the maintainers of document 2.
 
-Case: IWE Template Release 0.42.0, 10 November 2026. The figures describe this case, not a general rule. The [0.42.0] section of the Template changelog had 68 entries without codes. Some similar rows described different visible results: locking Repository settings was not the same as delivering Knowledge through a publication gate. The reverse error also occurred. One entry labeled “internal only” hid a visible result and received a new row, while two entries with codes turned out to be internal only. One entry kept the “internal only” label with a reason: users gained the ability to invoke a Skill with a phrase, but no Need covered it. Adding a Need just for those phrases would have meant inventing one. In the end, 47 entries received codes, and 21 received the “internal only” label with a reason. The team added six rows to document 4: Ts3-13, Ts23-13, Ts70-05, Ts78-09, Ts78-10 and Ts93-06.
+Case: IWE template Release 0.42.0 (10 November 2026). These figures describe the case, not a standard. The template changelog had 68 entries without codes in the [0.42.0] section. Existing codes that looked related sometimes described a different visible outcome. For example, locking Repository settings is not the same as delivering Knowledge through a publishing gate. The reverse error also occurred: one “Internal” entry hid a visible outcome and received a new row, while two entries with codes turned out to be internal. One entry kept the “Internal” label with a reason: users could now invoke a Skill with words, but no Need covered it. Creating a Need just for the invocation phrases would invent one. In the end, 47 entries received codes and 21 were labeled “Internal” with a reason. Document 4 gained six rows: Ts3-13, Ts23-13, Ts70-05, Ts78-09, Ts78-10, and Ts93-06.
 
-**Who maintains it and how often.** The team maintains the document by hand. After verifying a Release, a tester fills in “Verified on Release.” The Release Owner sets the snapshot date for each Release. One snapshot date applies to the entire document. Automatic assembly from work cards arrives with the Release Board. Until then, the team does not rebuild the document automatically. This document is the source for the Release Board. Each Board row represents a Change with a Ts code. If the wording differs, this document takes precedence. Once the Board builder is in use, the Board supplies the “Verified on Release” column, and the team stops maintaining that column by hand.
+**Who maintains it and how often.** The team maintains the document by hand. The tester fills in “Verified on Release” after testing the Release. The Release Owner records the snapshot date for each Release. One date applies to the entire document. Automatic assembly from work cards comes with the Release Dashboard. Until then, the team does not rebuild the document automatically. The Release Dashboard uses document 4 as its source. Each dashboard row represents a Change with a `Ts` code. If the wording differs, document 4 takes precedence. Once the dashboard builder is operational, the dashboard feeds the “Verified on Release” column, and the team no longer updates that column manually.
 
-**Limits.** Work stages come from work descriptions, not from code. “The tool exists” means the code exists. Only a Release check shows whether it works.
+**Limits.** Work stages come from work descriptions, not from code. “The means exists” means the code exists. Only testing on a Release shows whether it works.
 
 </details><!-- /fold -->
 
 <details><!-- fold -->
 <summary>
-<a id="what-goes-where"></a>
+<a id="where-each-question-belongs"></a>
 
-## What goes where
+## Where each question belongs
 
 </summary>
 
 | If the question is | Document |
 |---|---|
 | “Why?” | 1. Intelligence Development Ecosystem Concept |
-| “What does each person get?” | 2. Needs |
+| “Who needs what?” | 2. Needs |
 | “What does it use, and how does it work?” | 3. Platform and IWE Architecture |
-| “Does it exist yet?” | 4. State by Need |
+| “Is it available yet?” | 4. Status by Need |
 | “Why did we decide this?” | 5. Working Records |
 
 </details><!-- /fold -->
 
 <details><!-- fold -->
 <summary>
-<a id="how-the-documents-relate"></a>
+<a id="how-the-documents-connect"></a>
 
-## How the documents relate
+## How the documents connect
 
 </summary>
 
@@ -118,39 +118,39 @@ flowchart LR
     D1["1. Intelligence Development Ecosystem Concept"]
     D2["2. Needs"]
     D3["3. Platform and IWE Architecture"]
-    D4["4. State by Need"]
+    D4["4. Status by Need"]
     D5["5. Working Records"]
-    D1 -- "three types of Need owners and how to identify the owner; what the work produces" --> D2
+    D1 -- "three Need owners, how to identify the owner, and what the work produces" --> D2
     D2 -- "Need number" --> D3
     D2 -- "Need number" --> D4
-    D3 -- "System, Subsystem and Module" --> D4
-    D5 -. "why the decisions were made" .-> D1
-    D5 -. "why the decisions were made" .-> D2
-    D5 -. "why the decisions were made" .-> D3
-    D5 -. "why the decisions were made" .-> D4
+    D3 -- "System, Subsystem, and Module" --> D4
+    D5 -. "why we decided this" .-> D1
+    D5 -. "why we decided this" .-> D2
+    D5 -. "why we decided this" .-> D3
+    D5 -. "why we decided this" .-> D4
 ```
 
-- **1 → 2.** The Concept defines three types of Need owners and what the work produces. The owner is whoever produces the result. Document 2 labels each Need accordingly.
-- **2 → 3.** Document 2 supplies the Need number. Document 3 links it to a Subsystem and Module through the chain “Need → functional Subsystem → Module.”
-- **2, 3 → 4.** Document 2 supplies the Need number. Document 3 supplies the System and the Subsystem or Module. Document 4 uses these references to record tool status, work stages and the Release on which the tester verifies the Need.
-- **5 → all.** The Working Records explain why the decisions were made and record discrepancies and history.
+- **1 → 2.** The Concept defines three Need owners and identifies the owner by who produces the outcome. It also defines what the work produces. Document 2 uses these definitions to label each Need.
+- **2 → 3.** Document 3 takes the Need number from document 2 and maps it to a functional Subsystem and a Module (Need → functional Subsystem → Module).
+- **2, 3 → 4.** Document 4 takes the Need number from document 2 and the System and Subsystem or Module from document 3. It records the corresponding status, work stages, and Release on which testers verified the Need.
+- **5 → all.** The Working Records explain the rationale behind the decisions and record discrepancies and history.
 
 </details><!-- /fold -->
 
 <details><!-- fold -->
 <summary>
-<a id="rules-for-the-set"></a>
+<a id="rules-for-the-document-set"></a>
 
-## Rules for the set
+## Rules for the document set
 
 </summary>
 
-- Only document 2 maintains Need numbers. Documents 3 and 4 use the numbers without copying the Need text.
-- Only document 4 tracks tool status by Need (what works, what works partially and what is missing) and work stages by Need (Done, In progress, Planned and Deferred). Document 3 links to document 4. Architecture notes in documents 2 and 3, such as “no Module assigned” or “missing Features,” do not describe tool status and stay where they are.
-- The Pack does not take content from document 4. Document 4 refers to Need numbers in document 2 and to Subsystems and Modules in document 3.
-- Each claim appears in one document. Other documents refer to it by section number and title.
-- Edit documents 1–3 only with the author's approval. The people doing the work maintain documents 4 and 5.
-- Documents 1–3 each start with a “Five documents and how they relate” section. It explains where the document fits in the chain, what it takes from the other documents and what it passes on.
+- Only document 2 maintains Need numbers. Documents 3 and 4 use those numbers without copying the Need text.
+- Only document 4 tracks the status of the means that address each Need (what works, what works partially, and what is missing) and the work stages for each Need (Done, In Progress, Planned, and Deferred). Document 3 links to it. Notes about the Architecture in documents 2 and 3, such as “no Module assigned” or “missing functions,” do not describe the status of the means and stay where they are.
+- The Pack does not take content from document 4. Document 4 references Need numbers in document 2 and Subsystems and Modules in document 3.
+- Record each claim in one document. Other documents reference it by section number and title.
+- Edit documents 1–3 only with the author's approval. The people who do the work maintain documents 4 and 5.
+- Each of documents 1–3 starts with a “Five documents and how they connect” block. It explains the document's place in the chain, what it receives, and what it passes on.
 
 </details><!-- /fold -->
 
