@@ -7,6 +7,8 @@ related:
 - ECO.SOTA.002
 s2r_families:
 - F2
+source: Amplitude Education Benchmarks 2026, Business of Apps Education 2026, FasterCapital
+  EdTech KPIs, Plane Product Metrics 2026
 status: active
 title: EdTech Product Metrics & Benchmarks (2025-2026)
 type: sota
@@ -16,7 +18,7 @@ type: sota
 
 ## Context
 
-EdTech has some of the highest Net Promoter Scores (NPS), but it also faces a retention crisis: users engage early and then drop off quickly. AI changes this pattern by personalizing the learning experience and improving retention.
+EdTech has one of the highest Net Promoter Scores (NPS), a sign that its products align with user needs. Yet it faces a retention crisis: users engage at first, then quickly drop off. AI changes the approach by personalizing the experience to improve retention.
 
 ---
 
@@ -38,9 +40,9 @@ EdTech has some of the highest Net Promoter Scores (NPS), but it also faces a re
 |---------|-----------|-------------|
 | DAU/MAU ratio | 15-25% (EdTech) | How often users return |
 | Average session duration | 8-15 min | Depth of engagement |
-| Sessions per week | 2-4 (upskilling), 5-7 (language) | Habit formation |
+| Sessions per week | 2-4 (upskilling), 5-7 (language learning) | Habit formation |
 | Course completion rate | 5-15% (MOOC), 40-60% (paid) | How often learners finish a course |
-| Content interaction rate | 30-50% | Active participation versus passive consumption |
+| Content interaction rate | 30-50% | Active interaction versus passive consumption |
 
 ### Conversion & Monetization
 
@@ -48,8 +50,8 @@ EdTech has some of the highest Net Promoter Scores (NPS), but it also faces a re
 |---------|-----------|----------|
 | Free → Paid conversion | 2-5% (B2C), 10-15% (B2B) | Depends on the free tier |
 | Trial → Paid | 15-25% | 14-day free trial |
-| Annual vs monthly split | 40-60% annual | Annual plans have lower churn |
-| Churn rate (monthly) | 3-7% (B2C), 2-4% (B2B) | EdTech churn is slightly higher than the SaaS average |
+| Annual vs. monthly split | 40-60% annual | Annual plans have lower churn |
+| Churn rate (monthly) | 3-7% (B2C), 2-4% (B2B) | EdTech churn is slightly above the SaaS average |
 | LTV:CAC ratio | >3:1 | Healthy unit economics |
 | NPS | 40-60 (EdTech average) | Higher than in most SaaS sectors |
 
@@ -61,7 +63,7 @@ EdTech has some of the highest Net Promoter Scores (NPS), but it also faces a re
 
 | Stage | Key metric | Question |
 |------|-----------------|--------|
-| **Awareness** | Traffic, sign-up rate | Do people discover us? |
+| **Awareness** | Traffic, sign-up rate | Do people find out about us? |
 | **Activation** | Time to first value, setup completion | Do users get value quickly? |
 | **Engagement** | Session frequency, depth | Do users return and engage more deeply? |
 | **Retention** | D30, M3 cohort retention | Do users stay over time? |
@@ -78,7 +80,7 @@ EdTech has some of the highest Net Promoter Scores (NPS), but it also faces a re
 | AI tutor / coaching | Engagement time +40% | High |
 | Adaptive assessment | Completion rate +20% | Medium |
 | Smart notifications | DAU/MAU +10-15% | Medium |
-| AI-generated content | 5-10× the content volume | Low (quality risk) |
+| AI-generated content | Content volume increases 5-10× | Low (quality risk) |
 
 ---
 
@@ -86,10 +88,10 @@ EdTech has some of the highest Net Promoter Scores (NPS), but it also faces a re
 
 ### Causes
 
-1. **Motivation fades:** Learning takes effort. Entertainment is easy, so users leave.
-2. **No immediate return:** Users see the results of learning in months, not minutes.
-3. **One-and-done:** Once users finish a course, they have no reason to return.
-4. **Content exhaustion:** When users run out of content, they leave.
+1. **Motivation fades:** Learning takes effort, while entertainment is easy. Users leave.
+2. **No immediate payoff:** Learners see results in months, not minutes.
+3. **One and done:** Users finish a course and have no reason to return.
+4. **Content runs out:** Users leave when they run out of material.
 
 ### Solutions (SOTA 2026)
 
@@ -99,15 +101,15 @@ EdTech has some of the highest Net Promoter Scores (NPS), but it also faces a re
 | **Social accountability** | Peer groups, study partners | IWE Club |
 | **Continuous content** | Evergreen and AI-generated content | Personalized assignments |
 | **Progress visibility** | Digital Twin, skill tree | IWE Digital Twin |
-| **Community as anchor** | Peer content, discussions | Discourse club |
+| **Community as anchor** | Content from peers, discussions | Discourse club |
 
 ---
 
 ## Key Takeaways for IWE
 
-1. **Community/club retention (20-30% at D30)** is the baseline for IWE, not the MOOC benchmark (8-15%).
+1. Use **community/club retention (20-30% at D30)** as the baseline, not MOOC retention (8-15%).
 2. **AI coaching** can increase engagement time by 40%, making it a priority for the premium tier.
-3. **A 40-60% completion rate for paid courses** is achievable with AI and community support.
-4. **NPS >50** is the target threshold (the EdTech average is 40-60).
-5. **A 2-5% free-to-paid conversion rate** is a realistic benchmark for community-led growth.
+3. **40-60% course completion** is achievable for paid courses with AI and community support.
+4. **NPS >50** is the target (EdTech average: 40-60).
+5. **2-5% free-to-paid conversion** is a realistic benchmark for community-led growth.
 

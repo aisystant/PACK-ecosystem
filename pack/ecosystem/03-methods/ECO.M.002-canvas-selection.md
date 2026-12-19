@@ -8,6 +8,7 @@ related:
 s2r_families:
 - F4
 - F7
+source: Miro, Creately, Ash Maurya
 status: active
 type: method
 ---
@@ -16,13 +17,13 @@ type: method
 
 ## Forces
 
-_(Optional) What competing pressures does the method balance?_
+_(Optional) The competing pressures this Method balances._
 
 | Force | Tension |
 |-------|---------|
-| Fast iteration (Lean Canvas, 20 minutes, weekly) ↔ rigorous strategic planning (BMC, 1–2 hours, quarterly) | The decision tree bases the choice on whether the product has reached product-market fit (PMF). The speed of Lean Canvas comes at the cost of the detail that BMC provides. |
-| Internal hypothesis validation ↔ external credibility | The team uses Lean Canvas with red, yellow, and green labels to track validation. It shares BMC with stakeholders and investors. One canvas does not serve both purposes at once. |
-| Keeping one canvas throughout ↔ switching canvases | The recommended practice is to use both in sequence. When the team switches from Lean Canvas to BMC after PMF, it can lose details about validated assumptions unless it defines how to carry them over. |
+| Fast iteration (Lean Canvas, 20 minutes, weekly) ↔ rigorous strategic planning (BMC, 1–2 hours, quarterly) | The Decision Tree bases the choice on whether the team has reached product-market fit (PMF). The Lean Canvas is quick to fill in, but it lacks the detail needed for BMC-level planning. |
+| Internal hypothesis validation ↔ external credibility | The team uses the Lean Canvas with red, yellow, and green status markers. The Decision Tree directs the team to share the BMC with Stakeholders and investors. Neither Artifact serves both purposes at once. |
+| Keeping one canvas throughout ↔ switching canvases | The recommended practice is to use both in sequence. When the team switches from Lean Canvas to BMC after PMF, it can lose nuance from validated Assumptions unless it defines how to transfer those insights. |
 
 ## Decision Tree
 
@@ -43,20 +44,20 @@ Are you pre-product-market fit?
 
 ## Best Practice 2026: Use both sequentially
 
-1. **Months 0–18:** Use Lean Canvas for validation
-   - Update it weekly
+1. **Months 0–18:** Use the Lean Canvas for validation.
+   - Update it weekly.
    - Focus: Problem-Solution Fit → Product-Market Fit
-   - Mark each block red, yellow, or green to indicate whether it is unknown, a hypothesis, or validated, respectively
+   - Mark each block red, yellow, or green to distinguish validated blocks, hypotheses, and unknowns.
 
-2. **After PMF:** Transfer validated insights to BMC
-   - Use BMC for strategic planning
-   - Update it quarterly
-   - Share it with investors, the team, and partners
+2. **After PMF:** Transfer validated insights to the BMC.
+   - Use the BMC for strategic planning.
+   - Update it quarterly.
+   - Share it with investors, the team, and partners.
 
 ## Application to IWE (2026)
 
-- **Now:** Use Lean Canvas while the team validates unit economics, channel strategy, and the retention model
-- **After the seed round:** Use BMC to present the business model to the team and investors
+- **Now:** Use the Lean Canvas while the team validates unit economics, the channel strategy, and the retention model.
+- **After the seed round:** Use the BMC to document the business model for the team and investors.
 
 ## Sources
 
@@ -65,10 +66,10 @@ Are you pre-product-market fit?
 
 ## Bias-Annotation
 
-_(Optional) Where does the Practitioner's attention tend to drift?_
+_(Optional) Where a Practitioner's attention tends to drift._
 
 | Bias | Direction of distortion |
 |------|--------------------------|
-| Filling in every block instead of testing the biggest risk | The Practitioner focuses on filling in every Lean Canvas block neatly. The decision tree instead calls for testing the riskiest assumption first, whether it concerns the problem, the solution, or the channel. |
-| The temptation to look "serious" | BMC can look more credible, which can tempt the Practitioner to switch before PMF (see "After the seed round" under "Application to IWE"). The choice of canvas then takes the place of evidence that the assumptions hold. |
+| Completing the canvas instead of testing the risk | The Practitioner focuses on filling in every Lean Canvas block neatly instead of testing the riskiest Assumption first, as the Decision Tree directs. That Assumption may concern the Problem, the solution, or the channel. |
+| The temptation to look more established | The BMC can look more credible, which tempts the Practitioner to switch before reaching PMF (see “After the seed round” in “Application to IWE”). The choice of canvas takes the place of evidence that the Assumptions hold. |
 

@@ -6,6 +6,7 @@ related:
 - ECO.M.001
 s2r_families:
 - F7
+source: SeedLegals US Financing Comparison, CRV SAFE Guide, Carta data 2026
 status: active
 type: distinction
 ---
@@ -16,50 +17,50 @@ type: distinction
 
 | Criterion | SAFE | Convertible Note | Priced Equity |
 |----------|------|------------------|---------------|
-| **How it works** | Agreement for future equity when a trigger event occurs | Debt that converts into equity | Immediate sale of shares at a fixed price |
-| **Maturity date** | No | Yes (typically 18–24 months) | N/A |
-| **Interest** | No | Yes (converts into equity) | N/A |
-| **Valuation cap** | Optional | Optional | Sets the valuation at the time of the round |
-| **When to use it** | Pre-seed, seed <$5M | Rarely (outdated) | Seed >$5M, Series A+ |
+| **What it is** | Agreement for future equity upon a trigger event | Debt that converts into equity | Immediate sale of shares at a fixed price |
+| **Maturity date** | None | Yes (typically 18–24 months) | N/A |
+| **Interest** | None | Yes (accrued interest converts into equity) | N/A |
+| **Valuation cap** | Optional | Optional | Valuation set at the time of the round |
+| **When to use** | Pre-seed, seed under $5M | Rarely (largely obsolete) | Seed over $5M, Series A and later |
 | **Dilution visibility** | Deferred until Series A | Deferred until Series A | Immediate |
 | **Legal cost** | $1–2K | $2–5K | $10–30K+ |
-| **Investor preference in 2026** | 90% at pre-seed (Carta) | <5% | Series A+ |
+| **Investor preference in 2026** | 90% at pre-seed (Carta) | <5% | Series A and later |
 
 ## Key Distinction (2026)
 
-SAFEs have overtaken convertible notes because they have no maturity date and are simpler to document. But SAFEs create a new problem: **stacking SAFEs makes total dilution hard to see**.
+SAFEs have largely replaced convertible notes. They have no maturity date and are simpler to document. But stacking SAFEs creates a new problem: **the combined dilution is hard to see in advance**.
 
 ## Failure Mode: SAFE Stacking Trap
 
 - Raise $200K at a $5M cap → expect about 4% dilution
-- Six months later, raise another $300K at a $6M cap → expect another 5%
-- Six months later, raise another $400K at an $8M cap → expect another 5%
+- Six months later, raise another $300K at a $6M cap → expect about 5% more
+- Six months later, raise another $400K at an $8M cap → expect about 5% more
 - Total expected dilution: about 14%
-- **What happens in a $15M Series A:** all three SAFEs convert → **actual dilution is 18–20%** because the valuation caps interact
-- Solution: use a post-money SAFE to fix the dilution, or use a priced round if you raise more than $5M
+- **What happens at a $15M Series A:** All three SAFEs convert → **actual dilution is 18–20%** because the valuation caps interact
+- Solution: Use a post-money SAFE to make dilution explicit, or run a priced round if you raise more than $5M
 
 ## 2026 Rule
 
-If you raise more than $5M at seed, use a priced equity round instead of a SAFE. A clearer cap table justifies the extra legal cost.
+If you raise more than $5M at seed, use a priced equity round rather than a SAFE. The added legal cost is worth the clarity it gives you about ownership on the cap table.
 
 ## EdTech Seed Context 2026
 
 **Investor Preference Trends (EdTech 2026):**
 
-Many early-stage investors prefer convertible notes or priced equity to SAFEs because these instruments offer more investor protection. This matters especially in EdTech, where sales cycles are long and burn rates are hard to predict.
+Many early-stage investors prefer convertible notes or priced equity to SAFEs to protect their investment. This is especially true in EdTech, where sales cycles are long and burn rates are unpredictable.
 
 **Stage-Instrument Mapping (2026):**
 
 | Stage | Typical Raise | Instrument | Reasoning |
 |-------|---------------|------------|-----------|
 | Pre-seed | <$1M | SAFE | Fast, simple, and founder-friendly |
-| Seed (<$3M) | $1–3M | SAFE | Most common in 2026; familiar to VCs |
+| Seed (<$3M) | $1–3M | SAFE | Most common in 2026; VCs know how it works |
 | Seed ($3–10M) | $3–10M | Priced Round | Investors need protection and clear ownership terms |
-| Series A+ | $10M+ | Priced Round | Standard approach with full due diligence |
+| Series A+ | $10M+ | Priced Round | Standard approach, with full due diligence |
 
 **Cost Breakdown (Legal/Admin):**
 - SAFE: $5–15K (templates and review)
-- Convertible Note: $10–25K (debt documents and terms)
+- Convertible Note: $10–25K (debt documentation and terms)
 - Priced Round: $40–120K (full cap table, shareholder agreements, and due diligence)
 
 **IWE Implication:**
