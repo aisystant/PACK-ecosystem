@@ -1,5 +1,5 @@
 engine_commit: 25d6f5caaffb88f0f04e7b06d1768dd3c6de1650
-generated_at: '2026-12-19T16:48:19Z'
+generated_at: '2026-12-19T17:19:00Z'
 files:
   README.md: af820ac082c51ab3e93eaa8d5a3c8506467f2871f481b087962526c3ec6106a9
   ontology.md: bed779392377043cd713b4a3d6769d38bcb2389af7ab94b329a8fd3a2edcb9c0
@@ -16,10 +16,10 @@ files:
   pack/ecosystem/02-distinctions/ECO.D.008-freemium-paid-vs-free-core.md: dccead85dafce5e07250dd130e57ae2f2267600c24491e03dad80cdb872be57f
   pack/ecosystem/02-distinctions/ECO.D.009-certification-as-value-driver-vs-product.md: 8a64348af373e3787291e3c789e9cb19f711c92ec1cce0eae74702e8a232821f
   pack/ecosystem/02-distinctions/ECO.D.013-cac-referral-vs-loyalty-budget.md: b03983957088cb1e9a2771aac02ea9fda3fad0c5c0c191f2fb4ef8e928c2b9eb
-  pack/ecosystem/02-distinctions/ECO.D.021-no-memory-vs-foreign-memory.md: 24ae350bdfc725995a7321ab7e6542024b52fab147cde1d4fe0e420008a63310
-  pack/ecosystem/02-distinctions/ECO.D.022-status-message-vs-converting-message.md: 51c94c64c13a9360f207c04b4f1a8f0ad4d30a2a5b113cadc65729f7ba8e6a9a
-  pack/ecosystem/02-distinctions/ECO.D.023-tuition-payment-vs-product-demand.md: 0807395230ce2b1e1deafe12aeed4d89eae1e6b573b8a536ac65e6f043d397ab
-  pack/ecosystem/02-distinctions/ECO.D.024-monotonic-milestone-vs-periodic-aggregate.md: 9e88ba740090da527248a9982bef4b39f71a403247a8c7abf4cb4478e46bf9e2
+  pack/ecosystem/02-distinctions/ECO.D.021-no-memory-vs-foreign-memory.md: 470e24f12ad0291abeb38f03407c132594731bc9003d5565c834e2066aa9189c
+  pack/ecosystem/02-distinctions/ECO.D.022-status-message-vs-converting-message.md: e755181418ed5daca68558ea8b0b221600f05b4f85c359773251d7128bca258c
+  pack/ecosystem/02-distinctions/ECO.D.023-tuition-payment-vs-product-demand.md: 955469731b56df990f36629cd185a4b13ba534074e54613a7e736aa23b14838f
+  pack/ecosystem/02-distinctions/ECO.D.024-monotonic-milestone-vs-periodic-aggregate.md: 264b5953073acb4c93229056baa774a914319df631e2ac19807d62c6d50bd8e8
   pack/ecosystem/02-distinctions/ECO.D.025-minimal-sufficient-intervention-vs-ongoing-guidance.md: 86f2d9451599268f0cd8ad41ec3e2a045fb79dd351d65af5523eb64ca54e2558
   pack/ecosystem/02-distinctions/ECO.D.026-ai-completed-task-vs-human-mastered-method.md: 5c930b42c0ca5ab4a68d59bf52bf2300a69ec1bb62e8ae9d0c38369c1a78656c
   pack/ecosystem/02-distinctions/ECO.D.027-taxonomy-crosswalk-vs-contradiction.md: 26603ffe4b9e4893a6d6332631c3d5c1d687a4fe8bd1316c91f3fd4a7510d264
@@ -51,7 +51,7 @@ files:
   pack/ecosystem/02-domain-entities/business/ECO.SC.001-payment-receipt.md: f1afa8a426c0b6d29ae204b86c2a062b67dfc95da7e1b139a53385aedb607bf9
   pack/ecosystem/02-domain-entities/business/ECO.SC.002-refund-policy.md: bee3106fd72e260cb3311a063797f694ac6068997ae18e3e97ff29f3b04a10fa
   pack/ecosystem/02-domain-entities/business/README.md: a9c9a11b4809332666a2560d3134961bede2d03dab8d0c477bc8abe4c4779854
-  pack/ecosystem/03-methods/ECO.M.001-fundraising.md: 11cbd231ff3f07edd9a67e60d9bf444db9b0cd2ccfcf0191d9e43f478afb737d
+  pack/ecosystem/03-methods/ECO.M.001-fundraising.md: fd1a18b021174554edc871bcf3928cc50694c1c841745f5118fd0d0c6d12da00
   pack/ecosystem/03-methods/ECO.M.002-canvas-selection.md: e26c23528a7363f5d892d9ff925784e3811822676fc72a091b314ae44fc67225
   pack/ecosystem/03-methods/ECO.M.003-jtbd-vpc.md: 70798917989e5cffa22dbef996355cb3af82a1d4f9c7c037ad0d65d9e06fd0ac
   pack/ecosystem/03-methods/ECO.M.004-gtm-strategy.md: 9ce5b5e090f4e3591412eb0ae4d7243de47802a26d67205bc08e38aeadb94ca7
@@ -79,7 +79,7 @@ files:
   pack/ecosystem/03-methods/ECO.M.026-audience-segment-description-13-blocks.md: 0161c2234a6eb0e937498ab88aa8d5b95a41b209a726bac1ac8db82f56811d5c
   pack/ecosystem/03-methods/ECO.M.027-benchmark-showcase-specific-competitor.md: b08ec95c46a440615b61a1d5388bd2d479a499dd2b94efe60f33ce957b9f5825
   pack/ecosystem/03-methods/ECO.M.028-signal-based-outbound.md: 65acc6420c88695df169492f71def45c7d33e9214acec46a4a20ad6e822574e3
-  pack/ecosystem/03-methods/ECO.M.029-five-step-corporate-client-qualification.md: e934133797026880655891c7f029682f45dffa8bc940ef9b8abb9c676c71fb26
+  pack/ecosystem/03-methods/ECO.M.029-five-step-corporate-client-qualification.md: 4839bfec513042b41a9b2ec44675a92038212342f0f2a770890423c3b02f4944
   pack/ecosystem/03-methods/ECO.M.030-triangulation-sale-vs-mechanism-vs-reproducibility.md: 118527e231c65c27bc3ccac3751df2fee9b139072f82e6c2fca0e1dfd9f56aa3
   pack/ecosystem/03-methods/ECO.M.031-launch-readiness-gate-four-conditions.md: e4a1210926c1c7cbf770bd0f0da0326798402a97ad6a4f4cce3a6fb89fe587b9
   pack/ecosystem/03-methods/ECO.M.032-ecosystem-design.md: e327f26c5bacb342dd645cef25671d8e8c6e80913548ff2132b6c70f83a3f342

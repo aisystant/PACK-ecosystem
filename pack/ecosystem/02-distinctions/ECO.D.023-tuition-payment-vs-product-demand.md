@@ -2,35 +2,34 @@
 created: 2026-09-15
 epistemic_stage: observed
 id: ECO.D.023
-name: Paying for training ≠ product demand; an internal pilot ≠ external paid demand;
-  returning on one's own initiative ≠ completing a mentor assignment
+name: Payment for training ≠ product demand; internal pilot ≠ external paid demand;
+  returning on one's own initiative ≠ returning for a Mentor assignment
 trust: draft
 type: distinction
 ---
 
-# ECO.D.023: Paying for training ≠ product demand; an internal pilot ≠ external paid demand; returning on one's own initiative ≠ completing a mentor assignment
+# ECO.D.023: Payment for training ≠ product demand; internal pilot ≠ external paid demand; returning on one's own initiative ≠ returning for a Mentor assignment
 
 ## Distinction
 
-Teams often combine three independent streams of evidence into a single “demand” metric, even though each measures something different: what people pay for, what a customer agrees to try, and why participants return.
+Three independent streams of evidence often get lumped into a single “demand” metric, even though they measure different things:
 
 | Stream | What it confirms | What it does NOT confirm |
-|-------|-------------------|--------------------------|
-| Payment for a practicum or mentor-led training | Willingness to pay for training | Demand for a standalone subscription to the IWE environment |
-| Payment for an environment subscription | Demand for the product (the platform) | — |
-| Corporate pilot | The customer decides internally to try the product | External paid demand in the open market |
+|--------|------------------|--------------------------|
+| Payment for a practicum or training with a Mentor | Willingness to pay for training | Demand for a subscription to the IWE Environment on its own |
+| Payment for an Environment subscription | Demand for the product (the Platform) | — |
+| Corporate pilot | The customer's internal decision to try the product | External paid demand in the open market |
 | A participant returns on their own initiative | The product provides value to the participant | — |
-| A participant returns to complete a mentor assignment | The participant completes the assignment | The product provides enough value for the participant to return on their own |
+| A participant returns to complete a Mentor assignment | Completion of the assignment | Value independent of the assignment: the participant might not return on their own |
 
 ## Rule
 
-Report each type of economic evidence separately in the coordinating Work Product card. Include the numerator, denominator, period, segment, and costs for each. Do not combine the evidence into a single “demand” or “retention” metric. If a cohort has not reached day 30, day-30 retention does not yet apply. It is not zero.
+Report each piece of economic evidence separately, with its numerator, denominator, reporting period, segment, and costs. Do not combine them into a single “demand” or “retention” metric. Day-30 retention does not apply to a cohort that has not yet reached day 30. That is not a zero result.
 
 ## Applicability
 
-Use this distinction in strategy sessions that interpret annual or quarterly economic figures for a product with multiple monetization channels (B2C subscriptions, mentor-led training, and B2B pilots).
+Use this Distinction in Strategy Sessions that interpret annual or quarterly economic figures for a product with multiple monetization channels (B2C subscriptions, training with a Mentor, B2B pilots).
 
 ## Related distinctions
-
-- ECO.D.010 (Subscription ≠ Purchase ≠ Donation) and ECO.D.011 (Retention signal ≠ Cancellation) apply the same discipline to economic signals at the payment-flow level rather than the strategic reporting level.
+- Related: ECO.D.010 (Subscription ≠ Purchase ≠ Donation), ECO.D.011 (Retention signal ≠ Cancellation). The same discipline of distinguishing economic signals applies at a different level: payment flows rather than strategic reporting.
 

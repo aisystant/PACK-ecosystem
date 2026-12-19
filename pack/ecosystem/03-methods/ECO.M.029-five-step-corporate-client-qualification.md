@@ -11,28 +11,27 @@ type: method
 
 ## Definition
 
-Five steps: qualify the lead → assess the current setup → map coverage → run a pilot with an explicit failure criterion → present a commercial proposal.
+Five steps: qualify the prospective client → document the current state → map coverage → run a pilot with an explicit failure criterion → make a commercial proposal.
 
-## Using an existing model
+## Use of an Existing Model
 
-The procedure uses a three-level functional model of the enterprise AI environment (objects → functions → modules). Prepare the model in advance so the discussion does not turn into a debate about a specific tool ("Why do we need GitHub?") before both sides agree on which function they need to cover.
+The procedure uses a three-level functional model of the enterprise AI environment (objects → functions → modules). Prepare the model in advance so that the conversation does not turn into a debate about a specific tool (“Why do we need GitHub?”) before both sides agree on which function they need to cover.
 
-## Pilot failure criterion
+## Pilot Failure Criterion
 
-Reuse the existing maturity model ("14 of the 17 indicators for Circle 1") rather than inventing a metric for the sale. If there is not enough evidence to assess the threshold, mark it explicitly as "not verified ≠ failed" so that missing data does not count as a negative result.
+The procedure reuses the existing stage model (“14 of 17 indicators for Circle 1”) rather than creating a sales-specific metric. If the evidence does not establish whether the pilot meets the threshold, mark the result “not verified ≠ failed.” This keeps missing data distinct from a negative result.
 
-## Transferable principle
+## Transferable Principle
 
-Use an existing maturity model to qualify enterprise clients instead of inventing a one-off readiness criterion for each deal. This keeps pilot results comparable across clients, regardless of the circumstances of any single sale.
+Use an existing maturity or stage model to qualify enterprise clients rather than inventing a one-off readiness criterion for each deal. This keeps the pilot criterion comparable across clients instead of tying it to the circumstances of a single sale.
 
-## Check
+## Verification
 
-A fresh review before publication of version 0.5.1 identified and resolved two mismatches between the example and the corresponding level of the model.
+A fresh-eyes review before publication of version 0.5.1 identified and resolved two mismatches between the example and the model level it illustrates.
 
-## Applies to
+## Applies To
 
-Enterprise sales and client engagements where an existing maturity model can supply the pilot criterion.
+Enterprise sales and client engagements where an existing maturity or stage model can provide the pilot criterion.
 
-## Links
--
+## Related Items
 
