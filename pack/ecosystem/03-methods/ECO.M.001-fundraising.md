@@ -16,44 +16,44 @@ updated: 2026-07-22
 
 # ECO.M.001: Fundraising
 
-> **Purpose:** This card is the source of truth for knowledge about fundraising for the ecosystem.
-> **Status:** Initial — this card collects the first set of findings and expands with each iteration.
+> **Purpose:** Source of truth for knowledge about raising capital for the ecosystem.
+> **Status:** Initial knowledge collection. This document grows with each iteration.
 
 ---
 
 ## 1. Definition
 
-Fundraising is a Method for raising external capital to scale the ecosystem. It includes preparing pitch materials, valuing the company, negotiating with investors, and structuring the deal.
+Fundraising is a method for raising external capital to scale the ecosystem. It covers preparing pitch materials, valuing the company, negotiating with investors, and structuring the deal.
 
-**Distinction:** Fundraising ≠ Sales. In fundraising, you sell a stake in the company’s future. In sales, you sell a product today.
+**Distinction:** Fundraising ≠ Sales. Fundraising sells a stake in the future. Sales sell a product now.
 
 ---
 
 ## Forces
 
-_Optional: What competing pressures does this Method balance?_
+_Optional. The competing pressures this method balances._
 
 | Force | Tension |
 |-------|---------|
-| Clarity ↔ Accuracy | “Clarity 100% > Accuracy 100%” (§7). A pitch that investors can understand in 60 seconds inevitably leaves out details that matter later in due diligence. |
-| Fundraising speed ↔ Deal terms (dilution) | Closing a round quickly (in weeks with a SAFE) reduces transaction costs but usually yields less favorable terms than a slower priced round with full due diligence. |
-| Optimistic narrative ↔ Forecast credibility | Investors respond to a confident traction narrative (§9), but a bottom-up model (§8) requires you to acknowledge risks and test sensitivity. Overconfidence leads to FM.FR.011 (no sensitivity analysis). |
+| Clarity ↔ Accuracy | “Clarity 100% > Accuracy 100%” (§7). A pitch that investors understand in 60 seconds necessarily leaves out details that matter later in due diligence. |
+| Fundraising speed ↔ Quality of terms (dilution) | A SAFE can close in weeks and reduce transaction costs, but it usually offers less favorable terms than a slower priced round with full due diligence. |
+| Optimistic narrative ↔ Credible forecast | Investors reward a confident account of traction (§9), but a bottom-up model (§8) requires you to acknowledge risks and test sensitivity. Overconfidence leads to FM.FR.011 (no sensitivity analysis). |
 
 ## 2. Key Terms (Ubiquitous Language)
 
 | Term | Definition |
 |------|------------|
-| **Pitch deck** | An 8–12-slide presentation for investors |
+| **Pitch deck** | An 8–12 slide presentation for investors |
 | **Elevator pitch** | A spoken description that takes 30 seconds or less |
 | **One-pager** | A one-page summary that helps investors decide whether to learn more |
-| **Pre-money valuation** | The company’s valuation BEFORE the investment |
-| **Post-money valuation** | The pre-money valuation plus the investment amount |
-| **Dilution** | A reduction in the founders’ ownership percentage when the company raises capital |
-| **Term sheet** | A document that outlines the deal terms before the parties finalize the legal agreements |
+| **Pre-money valuation** | The company's valuation before the investment |
+| **Post-money valuation** | Pre-money valuation plus the amount invested |
+| **Dilution** | The reduction in the founders' ownership percentage when the company raises capital |
+| **Term sheet** | A document that sets out the terms before the parties draw up the final legal agreements |
 | **SAFE** | Simple Agreement for Future Equity, a simplified financing instrument from YC |
 | **Convertible note** | A loan that converts into equity |
 | **Cap table** | A table that shows who owns what share of the company |
-| **Runway** | How many months the company can operate before it runs out of cash |
+| **Runway** | The number of months the company's cash can cover |
 | **Burn rate** | Monthly spending |
 | **ARR** | Annual Recurring Revenue |
 | **MRR** | Monthly Recurring Revenue |
@@ -65,13 +65,13 @@ _Optional: What competing pressures does this Method balance?_
 
 ---
 
-## 3. Rounds and Stages
+## 3. Funding Rounds and Stages
 
-| Stage | Typical Amount | Typical Valuation | What It Demonstrates |
+| Stage | Typical amount | Typical valuation | What it demonstrates |
 |-------|----------------|-------------------|----------------------|
-| **Pre-seed** | $100K–$1M | $2–10M | Idea + team + MVP |
-| **Seed** | $1M–$10M | $5–50M | Traction + PMF signals |
-| **Series A** | $10M–$30M | $30–100M | Proven PMF + repeatable growth |
+| **Pre-seed** | $100K–$1M | $2M–$10M | Idea + team + MVP |
+| **Seed** | $1M–$10M | $5M–$50M | Traction + PMF signals |
+| **Series A** | $10M–$30M | $30M–$100M | Proven PMF + repeatable growth |
 | **Series B** | $30M–$100M | $100M+ | Scale + unit economics |
 
 ---
@@ -90,8 +90,8 @@ _Optional: What competing pressures does this Method balance?_
 9. Financials
 10. Ask
 
-**YC framework (minimalist):**
-1. What do you do? (1 sentence)
+**YC framework (minimal):**
+1. What do you do? (One sentence)
 2. How big is the market?
 3. What progress have you made?
 4. What makes your approach unique?
@@ -100,92 +100,92 @@ _Optional: What competing pressures does this Method balance?_
 
 ## 5. Fundraising Distinctions
 
-> Sections 5.1–5.4 are part of this Method, not separate Pack entities. They do not have their own codes (SPF.SPEC.001).
+> Sections 5.1–5.4 are part of this method, not separate pack entities, and have no codes of their own (SPF.SPEC.001). The maintainers removed the former labels D.FR.001–004 on 5 November 2026 because they did not follow the code format and had no files of their own.
 
-### 5.1 Traction ≠ Vanity Metrics
+### 5.1 Traction ≠ Vanity metrics
 - **Traction:** Revenue, retention, NPS, paying customers, B2B contracts
-- **Vanity metrics:** Downloads, registrations, page views, social media followers
+- **Vanity:** Downloads, registrations, page views, social media followers
 
-### 5.2 Valuation ≠ Revenue Multiple
-- At seed, valuation reflects potential × team × competitive advantage, not just N × ARR.
-- Frameworks: Berkus, Scorecard, Risk Factor Summation
+### 5.2 Valuation ≠ Revenue multiple
+- At seed, valuation reflects potential × team × competitive moat, not just N × ARR.
+- Frameworks: Berkus, Scorecard, and Risk Factor Summation.
 
-### 5.3 Dilution Is an Exchange, Not a Loss
-- If investors receive 20% for $10M at a $50M post-money valuation, the founders own 80% of a company valued at $50M.
+### 5.3 Dilution is an exchange, not a loss
+- Sell 20% for $10M at a $50M post-money valuation, and the founders own 80% of a company worth $50M.
 - Rule of thumb: 15–25% dilution per round is normal. More than 30% is a red flag.
 
-### 5.4 PMF Signals (Seed Stage)
+### 5.4 PMF signals (seed stage)
 - Retention above 40% after 6 months
-- Organic growth through word of mouth
+- Organic growth (word of mouth)
 - Customers who pay without discounts
-- B2B customers who make repeat purchases
+- Repeat purchases from B2B customers
 - NPS above 50
 
 ---
 
 ## Bias-Annotation
 
-_Optional: Where does the Practitioner’s attention tend to drift?_
+_Optional. Where the practitioner's attention tends to drift._
 
-| Bias | Direction of Distortion |
-|------|-------------------------|
-| Vanity metrics instead of traction | Practitioners gravitate toward numbers that are easy to show, such as downloads and registrations, instead of more meaningful numbers that are harder to obtain, such as revenue and retention. See §5.1. |
-| Optimism through top-down projections | “$100B TAM × 1%” feels convincing to founders because it lets them ignore funnel bottlenecks. A bottom-up model (cohort × conversion × ARPU) exposes the weaknesses that a top-down model hides. |
+| Bias | Direction of distortion |
+|------|--------------------------|
+| Vanity metrics in place of traction | Practitioners gravitate toward numbers that are easy to show, such as downloads and registrations, rather than meaningful numbers that take more work to obtain, such as revenue and retention. See §5.1. |
+| Optimism through top-down projections | “$100B TAM × 1%” looks convincing to founders precisely because it ignores bottlenecks in the funnel. A bottom-up model (cohort × conversion × ARPU) exposes weaknesses that a top-down projection hides. |
 
 ## 6. Failure Modes
 
-| Mistake | Consequence | How to Avoid It |
+| Mistake | Consequence | How to avoid it |
 |---------|-------------|-----------------|
-| Inflated pre-money valuation | A later down round undermines trust. | Use benchmarks for the stage and industry. |
-| No clear ask (how much and for what) | Investors do not understand what they are funding. | Create a table: spending category → amount → expected result. |
-| Traction gap (too little data) | “Come back when you have grown.” | Show the Trajectory, not just a snapshot. |
-| Weak team (no business lead) | “Who will sell the product?” | Show a hiring plan or how advisors will fill the gap. |
-| No competitor slide | Investors see the founders as naive. | Show an honest comparison with the alternatives. |
-| Unsupported forecasts | Investors see the projections as wishful thinking. | Build a bottom-up forecast: segment × conversion × ARPU. |
+| Inflated pre-money valuation | A later down round erodes trust. | Use benchmarks for your stage and sector. |
+| No clear ask (amount and use of funds) | Investors do not know what they are funding. | Show a table: use → amount → outcome. |
+| Traction gap (too little data) | “Come back when you are bigger.” | Show a trajectory, not a snapshot. |
+| Weak team (no business lead) | “Who will sell?” | Show a plan to hire or bring in an advisor. |
+| No slide on competitors | “These founders are naive.” | Show an honest matrix comparing your product with the alternatives. |
+| Unsupported projections | “This is wishful thinking.” | Build a bottom-up model: segment × conversion × ARPU. |
 
 ---
 
 ## 7. YC First Minute Rule — Seed Pitch Construction
 
-> Source: Michael Seibel, YC Managing Director
+> Source: Michael Seibel, YC Managing Director.
 
-**Problem:** 90% of founders build their pitch around a template (Problem → Solution → Market → Team), but investors make up their minds in the first minute.
+**Problem:** 90% of founders follow a pitch template (Problem → Solution → Market → Team), but investors make up their minds in the first minute.
 
 **Method:**
 
-1. **Lead with Impressive** — use the first slide to show what is strongest about the company:
-   - If you have traction, show a growth chart with a clear time frame.
-   - If the team has a strong track record, show its credentials.
+1. **Lead with Impressive** — put the company's strongest point on the first slide:
+   - If you have traction, show a growth chart with a time frame.
+   - If your team's track record stands out, show its credentials.
    - If you have a non-obvious insight, start with it.
 
 2. **60-Second Clarity Test:**
-   - Investors should understand what you do within 60 seconds.
-   - Use two sentences and one concrete example to make the point unmistakable.
+   - Investors need to understand what you do within 60 seconds.
+   - Use two sentences and one concrete example. Make the pitch impossible to misunderstand.
    - Jargon is a red flag: it signals insecurity.
 
 3. **Traction Must Have a Time Frame:**
-   - “Grew to 10K users” tells the investor little.
-   - “Grew from 0 to 10K users in 8 weeks” is impressive.
-   - Momentum = traction / time.
+   - “Grew to 10K users” tells investors little.
+   - “Grew from 0 to 10K users in 8 weeks” shows impressive growth.
+   - Momentum = traction / time
 
 4. **Design Principles:**
    - Legibility: Make each slide readable from 5 meters away.
-   - Simplicity: Present one idea per slide.
-   - Obviousness: Make each chart understandable without explanation.
-   - **Clarity 100% > Accuracy 100%:** It is better to be 80% accurate and 100% clear than the reverse.
+   - Simplicity: Use one idea per slide.
+   - Obviousness: Make charts readable without explanation.
+   - **Clarity 100% > Accuracy 100%:** Prefer 80% accurate and 100% clear to the reverse.
 
 **Failure modes:**
 - FM.FR.005: Template-following — the template buries the strongest point.
-- FM.FR.006: Showing off complexity — jargon makes investors tune out.
-- FM.FR.007: Traction without a time frame — “10K users” lacks context.
+- FM.FR.006: Complexity flex — jargon makes investors tune out.
+- FM.FR.007: Traction without a time frame — “10K users” gives no context.
 
 ---
 
 ## 8. Bottom-Up SaaS Financial Projections
 
-> Sources: Finro Financial, GoLimelight SaaS Forecasting Guide (2026)
+> Sources: Finro Financial, GoLimelight SaaS Forecasting Guide (2026).
 
-**Problem:** Top-down projections ($100B TAM × 1%) do not convince seed investors in 2026. Investors want to see unit economics.
+**Problem:** Top-down projections ($100B TAM × 1%) do not persuade seed investors in 2026. They want to see unit economics.
 
 **Formula:**
 ```
@@ -195,109 +195,109 @@ Revenue (month M) = Σ(Cohorts) × Conversion Rate × ARPU × Retention Curve
 **Components:**
 
 1. **Cohort:** A group of users you acquire in the same month. At seed, model 12–24 cohorts.
-2. **Conversion Rates:** Signup → Activation (40–60%) → Trial (20–40%) → Paid (10–25% in EdTech in 2026)
-3. **ARPU:** $10–50 per month (B2C), $100–500 per month (B2B SMB). Model expansion with 10–20% in annual upsells.
-4. **Retention Curve:** M1: 100%, M3: 60–70%, M12: 40–50%, M24: 30–40%
+2. **Conversion Rates:** Signup → Activation (40–60%) → Trial (20–40%) → Paid (10–25% in EdTech in 2026).
+3. **ARPU:** $10–$50/month (B2C), $100–$500/month (B2B SMB). Model expansion with annual upsells of 10–20%.
+4. **Retention Curve:** M1: 100%, M3: 60–70%, M12: 40–50%, M24: 30–40%.
 
-**2026 Benchmarks (Seed Stage <$1M ARR):**
-- LTV: $500–2,000 (EdTech B2C)
+**2026 Benchmarks (Seed Stage, <$1M ARR):**
+- LTV: $500–$2,000 (EdTech B2C)
 - CAC payback: <12 months (excellent), <18 months (acceptable)
 - Burn multiple: <1.5x (excellent), <2x (good), >3x (red flag)
 - MoM growth: 15–25% (seed), 10–20% (Series A)
 
 **Failure modes:**
 - FM.FR.008: Top-down only — “$100B market × 1%” leads to immediate rejection.
-- FM.FR.009: Single-line forecast — “We will grow 10x per year,” with no cohort breakdown.
-- FM.FR.010: Vanity metrics — “10M users,” with no revenue per user.
-- FM.FR.011: No sensitivity analysis — the forecast includes only a best-case scenario.
+- FM.FR.009: Single-line forecast — “We will grow 10x per year” without a cohort breakdown.
+- FM.FR.010: Vanity metrics — “10M users” without revenue per user.
+- FM.FR.011: No sensitivity analysis — the forecast shows only the best case.
 
 ---
 
 ## 9. Investor Psychology (2026)
 
-> Sources: YC, Sequoia (2026)
+> Sources: YC, Sequoia (2026).
 
-**What investors look for first:**
-- **Traction > Deck:** ARR, users, and engagement matter more than slides.
-- **Bottom-up model:** Show realistic forecasts (segment × conversion × ARPU).
-- **Team credibility:** Show Domain expertise or success in a related area.
-- **Problem-solution fit:** Address a clear pain point, not a nice-to-have.
+**Investor priorities on first review:**
+- **Traction > Deck:** Investors look at ARR, users, and engagement, not slides.
+- **Bottom-up model:** Show realistic projections (segment × conversion × ARPU).
+- **Team credibility:** Show domain expertise or success in a related field.
+- **Problem-solution fit:** Solve a clear pain point, not a nice-to-have.
 
 **Common reasons for rejection:**
 - No traction ($0 ARR at seed is a red flag in 2026)
 - Top-down financials
 - Vague differentiation (“AI-powered learning platform”)
-- Founders selling their own shares before they can show traction. This diverts attention from the funding tranche and raises a red flag.
+- A founder selling shares early without proven traction (it distracts from the funding ask and raises a red flag)
 
-**Rules for an investor narrative, as distinct from an essay or vision statement:**
-- Investors want to see one product, one price, one growth trend, and how you plan to use the funding in the first 6 months.
-- Include the vision if it helps, but use precise figures: “$10 per month today, 500 paying customers, $60K ARR.”
-- Discuss founder secondary sales after the investment shows results, not in the first deck.
+**Rules for the investment narrative (as distinct from an opinion piece or vision statement):**
+- Investors want one product, one price, one growth trend, and a clear account of how you will use the funds in the first 6 months.
+- Include the vision, but make the numbers concrete: “$10/month today, 500 paying customers, $60K ARR,” not vague estimates.
+- Discuss a founder secondary sale after the investment has demonstrated success, not in the first deck.
 
 ### 9.1 Traction Threshold + Engagement Psychology (2025–2026)
 
-> Sources: Top US Seed Investors 2025–2026 (derrickwhitehead.com), YC Guide to Seed Pitching, How VC Pitch Decks Really Work in 2026 (fundingblueprint.io)
+> Sources: Top US Seed Investors 2025–2026 (derrickwhitehead.com), YC Guide to Seed Pitching, How VC Pitch Decks Really Work in 2026 (fundingblueprint.io).
 
-**Traction Threshold.** For an EdTech or SaaS seed round, meet at least one of these thresholds:
-- **$5,000 MRR**, OR
-- **500 weekly active users**, OR
+**Traction Threshold.** An EdTech or SaaS seed round requires at least one of these three signals:
+- **$5,000 MRR**, or
+- **500 weekly active users**, or
 - **5 signed enterprise LOIs** (Letters of Intent)
 
-Without at least one of these, the chances of raising a seed round are close to zero.
+Without at least one of these signals, the chance of raising a seed round is close to zero.
 
 **Psychology of Engagement:**
-- **2-Minute Rule** — Investors spend an average of 2 minutes and 24 seconds on a deck. They scan it rather than reading it in order.
-- **Talk Ratio** — The more the investor talks, the more likely they are to invest. Invite them into the conversation instead of doing all the talking.
-- **Yes/No Forcing** — A direct yes-or-no question makes it harder to defer the decision. Avoid settling for “maybe” or “let me think about it.”
+- **2-Minute Rule** — Investors spend an average of 2 minutes and 24 seconds reviewing a deck. They scan it rather than reading it in order.
+- **Talk Ratio** — “The more the investor talks, the more likely they are to invest.” Give the investor room to speak rather than speaking for them.
+- **Yes/No Forcing** — A direct yes-or-no question creates discomfort and prompts the investor to decide. Avoid settling for “maybe” or “let me think about it.”
 
 **New Standard (2025).** A pitch deck alone is not enough. Top founders also provide:
-1. **Brief memo** — A 1–2-page executive summary
+1. **Brief memo** — A 1–2 page executive summary
 2. **Data room** — Metrics, financials, and contracts (see §12)
 
-**60-Second Rule.** Earn every additional minute of the investor’s attention. Lead with your strongest point rather than following the standard template. If traction is your strongest point, start there. If the team is your strongest point, start with the team.
+**60-Second Rule.** Earn each additional minute of an investor's attention. Start with your strongest point, not the first item in the standard template. If traction is your strongest point, start with traction. If it is the team, start with the team.
 
 ---
 
 ## 10. Pitch Deck Structure (YC Template 2026)
 
 12 slides (10–15 minutes):
-1. **Problem:** Creators struggle with complexity.
-2. **Solution:** The IWE ecosystem (methodology + Platform + community)
-3. **Why now:** AI agents serve as an Exoskeleton: they strengthen thinking rather than replace it.
-4. **Market:** EdTech reaches $44.5B by 2026. The niche is adult professional development.
-5. **Business model:** Red Hat model (open methodology, paid Infrastructure)
+1. **Problem:** Creators are overwhelmed by complexity.
+2. **Solution:** IWE ecosystem (methodology + platform + community)
+3. **Why now:** AI agents act as an Exoskeleton: they strengthen thinking rather than replacing it.
+4. **Market:** EdTech reaches $44.5B by 2026; the niche is adult professional development.
+5. **Business model:** Red Hat (open methodology, paid infrastructure)
 6. **Traction:** 13K users, $X ARR, Y% MoM growth
-7. **Product:** Digital Twin + agents + guides
-8. **Competition:** Comparison matrix (see ECO.D.002)
+7. **Product:** Digital Twin + Agents + Guides
+8. **Competition:** Matrix (see ECO.D.002)
 9. **Go-to-market:** Community-led growth
 10. **Financials:** Bottom-up ARR projection (3 years)
 11. **Team:** Founders + advisors
-12. **Ask:** $10M seed at a $16M pre-money valuation, with 18 months of runway
+12. **Ask:** $10M seed at $16M pre-money, with 18 months of runway
 
 ---
 
 ## 11. Term Sheet Essentials (Seed 2026)
 
-- **Instrument:** SAFEs are the most common instrument. For rounds over $5M, use priced equity (see ECO.D.001).
-- **Valuation:** The overall median pre-money valuation in 2026 is $16M. See §11A for the breakdown by subtype.
+- **Instrument:** SAFE is the most common. Above $5M, use priced equity (see ECO.D.001).
+- **Valuation:** $16M median pre-money valuation across the market in 2026. See §11A for the breakdown by subtype.
 - **Discount:** 15–20% is typical for a SAFE.
-- **Pro rata rights:** Investors want the right to participate in Series A.
+- **Pro-rata:** Investors want the right to participate in Series A.
 - **Board:** No board seats at seed. Observer rights are acceptable.
 - **Vesting:** 4 years with a 1-year cliff is standard.
-- **Liquidation preference:** 1x non-participating preferred.
+- **Liquidation preference:** 1x, with non-participating preferred shares.
 
-### 11A. Pre-Money Valuations Breakdown + Instrument Selection + Cap Table (2026)
+### 11A. Pre-Money Valuation Breakdown, Instrument Selection, and Cap Table (2026)
 
-> Sources: SAFEs vs Convertible Notes vs Priced Rounds (seedlegals.com), Seed Round Valuation 2025 Complete Guide (flowjam.com)
+> Sources: SAFEs vs Convertible Notes vs Priced Rounds (seedlegals.com), Seed Round Valuation 2025 Complete Guide (flowjam.com).
 
-**Pre-Money Valuations by Subtype:**
+**Pre-money valuations by subtype:**
 
-| Subtype | Range | Cluster | Median | Notes |
-|---------|-------|---------|--------|-------|
+| Subtype | Range | Cluster | Median | Comment |
+|---------|-------|---------|--------|---------|
 | **EdTech/SaaS (non-AI)** | $8M–$20M | $12M–$16M | ~$14M | Baseline valuation |
-| **AI-Education** | $15M–$30M | — | — | AI commands a premium, but investors demand stronger traction. By 2026, the AI hype had cooled, and investors wanted real metrics. |
+| **AI-Education** | $15M–$30M | — | — | AI premium, with stricter traction requirements. AI hype cooled by 2026, so investors want real metrics. |
 
-> The $16M figure in §11 is the overall market median. The median for non-AI EdTech is $14M. AI education commands a premium.
+> The $16M figure in §11 is the overall market median. The non-AI EdTech median is $14M. AI-Education commands a premium.
 
 **SAFE vs Convertible Note vs Priced Round:**
 
@@ -314,7 +314,7 @@ Without at least one of these, the chances of raising a seed round are close to 
 **Cap Table Best Practices (After a $10M Seed Round):**
 - Founders: 60–70%
 - Seed investors: 25–35%
-- Employee option pool: 10–15% (set aside BEFORE the deal)
+- Employee option pool: 10–15% (set it aside before the deal)
 
 **Golden rule:**
 - Founders retain **>50%** after seed.
@@ -324,18 +324,18 @@ Without at least one of these, the chances of raising a seed round are close to 
 
 ## 12. Due Diligence — What to Prepare (Seed 2025–2026)
 
-> Sources: 4Degrees, Kruze Consulting, Papermark, StartUpNV, Zyner.io
+> Sources: 4Degrees, Kruze Consulting, Papermark, StartUpNV, Zyner.io.
 
-**Principle:** Investors review six areas. They do a lighter review at seed, but you still need a data room.
+**Principle:** Investors review six areas. The review is lighter at seed, but a data room is still essential.
 
 ### Six Areas of Review
 
-| Area | What Investors Check | Minimum for Seed |
-|------|----------------------|------------------|
-| **1. Finance** | P&L, cash flow, burn rate, runway, unit economics | Bottom-up financial model + current P&L + cap table |
-| **2. Product and Market** | PMF signals, retention, TAM/SAM, competitive positioning | Metrics (retention, NPS, MoM growth) + competitive matrix |
-| **3. Team** | Founder-market fit, Domain expertise, organizational structure | Founder bios + advisory board + hiring plan |
-| **4. Legal** | Incorporation, IP ownership, contracts, litigation | Certificate of incorporation + IP assignments + SAFEs or convertible notes |
+| Area | What investors review | Seed minimum |
+|------|-----------------------|--------------|
+| **1. Financials** | P&L, cash flow, burn rate, runway, unit economics | Bottom-up financial model + current P&L + cap table |
+| **2. Product and market** | PMF signals, retention, TAM/SAM, competitive positioning | Metrics (retention, NPS, MoM growth) + competitive matrix |
+| **3. Team** | Founder-market fit, domain expertise, organizational structure | Founder bios + advisory board + hiring plan |
+| **4. Legal** | Incorporation, IP ownership, contracts, litigation | Certificate of incorporation + IP assignment + SAFEs or notes |
 | **5. Technology** | Architecture, scalability, security, technical debt | Architecture diagram + security baseline |
 | **6. Operations** | Processes, key risks, insurance | PROCESSES.md + basic risk register |
 
@@ -352,21 +352,21 @@ Without at least one of these, the chances of raising a seed round are close to 
 07_Compliance/     — privacy policy, ToS, licenses
 ```
 
-**Tools:** Notion, Google Drive, Papermark (document view analytics). At seed, a well-organized Google Drive is enough.
+**Tools:** Notion, Google Drive, and Papermark (view analytics). At seed, a well-organized Google Drive is enough.
 
 ### Failure Modes (Due Diligence)
 
 | Mistake | Consequence |
 |---------|-------------|
-| FM.FR.012: No data room before the first meeting | An investor asks for access. A 2–3-week delay stalls momentum. |
-| FM.FR.013: Errors in the cap table | Errors raise a red flag, prompt deeper legal review, and can lead to rejection. |
-| FM.FR.014: The company does not own its IP | This stops the deal. Investors do not close without IP assignments. |
+| FM.FR.012: No data room before the first meeting | An investor asks for it, and a 2–3 week delay costs you momentum. |
+| FM.FR.013: Errors in the cap table | The errors raise a red flag, trigger a deeper legal review, and lead to rejection. |
+| FM.FR.014: The company does not own the IP | Deal-breaker. Investors do not close without an IP assignment. |
 
 ---
 
 ## 13. Investor Outreach — Pipeline and CRM
 
-> Sources: Visible.vc, TechStars, Prospeo, Future Ventures, HubSpot/LinkedIn Benchmark
+> Sources: Visible.vc, TechStars, Prospeo, Future Ventures, HubSpot/LinkedIn Benchmark.
 
 ### Investor Funnel
 
@@ -380,53 +380,53 @@ Target list (100-200)
             → Close (80-90% of term sheets)
 ```
 
-**Key benchmark:** 5–10% conversion from target list to close. To close with one investor, aim for 10–20 first meetings and 100+ contacts in the pipeline.
+**Key benchmark:** 5–10% conversion from target list to close. To close with one investor, you need 10–20 first meetings and 100+ contacts in the pipeline.
 
 ### Pipeline Stages (CRM)
 
-| Stage | Action | Typical Timing |
-|-------|--------|----------------|
-| **1. Research** | Build a list of 100–200 prospects. Filter by stage, sector, typical investment size, and geography. | 1–2 weeks |
+| Stage | Action | Typical time |
+|-------|--------|--------------|
+| **1. Research** | Build a long list of 100–200 investors. Filter by stage, sector, investment size, and geography. | 1–2 weeks |
 | **2. Warm intro** | Ask for introductions through mutual contacts, portfolio companies, or LinkedIn. | Top priority: conversion is 3–5x higher than with cold outreach. |
-| **3. Cold outreach** | Send a personalized, three-sentence email: what you do, your traction, and your ask. | Response rate: 5–10% |
+| **3. Cold outreach** | Write a personalized, three-sentence email: what you do, your traction, and your ask. | Reply rate: 5–10% |
 | **4. First meeting** | Allow 30 minutes. Aim for a second meeting, not a close. | — |
-| **5. Follow-up** | Send materials (deck, one-pager, metrics) within 24 hours. | — |
-| **6. Deep dive** | Allow 60 minutes for a product demo and a closer look at the financial model and team. | — |
+| **5. Follow-up** | Send the deck, one-pager, and metrics within 24 hours. | — |
+| **6. Deep dive** | Allow 60 minutes for a product demo, the financial model, and a closer look at the team. | — |
 | **7. Due diligence** | Open the data room, answer questions, and arrange reference calls. | 2–6 weeks |
 | **8. Term sheet** | Negotiate terms. | 1–2 weeks |
 | **9. Close** | Finalize the legal documents. | 2–4 weeks |
 
-### CRM for a Seed-Stage Startup
+### CRM for Seed-Stage Startups
 
-| Tool | Best For | Price |
+| Tool | Best for | Price |
 |------|----------|-------|
 | Google Sheets / Notion | Pre-seed, <50 contacts | Free |
-| OpenVC CRM | Seed, fundraising-focused | Free |
-| Visible.vc | Seed and later, investor updates and pipeline management | $50+ per month |
-| HubSpot Startup | Scaling companies that need a full CRM | Free for startups |
+| OpenVC CRM | Seed, focused on fundraising | Free |
+| Visible.vc | Seed and later, investor updates + pipeline | $50+/month |
+| HubSpot Startup | Scale, full-featured CRM | Free (for startups) |
 
 ### Failure Modes (Outreach)
 
 | Mistake | Consequence |
 |---------|-------------|
-| FM.FR.015: Bulk email without personalization | You gain a reputation for spam and get 0% conversion. |
-| FM.FR.016: No plan for warm introductions | Conversion with cold outreach alone is one-third to one-fifth the rate for warm introductions. |
+| FM.FR.015: Mass emails without personalization | You develop a reputation for spam and see 0% conversion. |
+| FM.FR.016: No warm introduction strategy | Cold outreach alone converts at one-third to one-fifth the rate. |
 | FM.FR.017: Fewer than 50 contacts in the pipeline | At typical conversion rates, the pipeline is too small to close the round. |
-| FM.FR.018: No follow-up within 24 hours | Investor interest declines exponentially. |
+| FM.FR.018: No follow-up within 24 hours | Investor interest decays exponentially. |
 
 ---
 
 ## 14. Case Studies: EdTech Seed Rounds, 2024–2026
 
-> Sources: Reach Capital, DreamXWeb, TechCrunch, Crunchbase
+> Sources: Reach Capital, DreamXWeb, TechCrunch, Crunchbase.
 
 ### Benchmark: Average EdTech Seed Round
 
 | Metric | 2024 | 2025–2026 |
 |--------|------|-----------|
-| Average seed round (non-AI) | ~$4M | ~$4–5M |
-| Average seed round (AI-native) | ~$7.8M | ~$8–10M |
-| Post-money valuation | $16–20M | $20–30M (AI-native) |
+| Average seed round (non-AI) | ~$4M | ~$4M–$5M |
+| Average seed round (AI-native) | ~$7.8M | ~$8M–$10M |
+| Post-money valuation | $16M–$20M | $20M–$30M (AI-native) |
 
 ### Case Studies
 
@@ -437,92 +437,88 @@ Target list (100-200)
 - Lesson: Voice-first AI and measurable outcomes support a premium valuation.
 
 **MagicSchool AI** (K–12 AI tools)
-- Started as a Replit prototype and raised $45M in 2025.
-- Fastest-growing K–12 EdTech company
-- Lesson: A fast MVP drives teacher adoption, and funding follows traction.
+- Started as a Replit prototype and raised $45M in 2025
+- Fastest-growing EdTech company in K–12
+- Lesson: A fast MVP helps teachers adopt the product. Funding follows traction.
 
 **Jotit** (handwriting + digital learning)
-- Raised a $10M seed round in 2025, led by Owl Ventures.
-- Niche product that combines handwriting recognition and learning
-- Lesson: A niche focus and a strong lead investor help close a seed round.
+- Raised a $10M seed round led by Owl Ventures in 2025
+- Niche product: handwriting recognition + learning
+- Lesson: A clear niche and a strong lead investor help close a seed round.
 
 **Duolingo** (public-company benchmark)
-- $1B+ ARR (2025), 50M daily active users, and 11.5M paying subscribers
-- Added 148 AI-powered courses in April 2025.
-- Lesson: Gamification, AI, and a large free tier can support profitability even at 2% conversion.
+- $1B+ ARR (2025), 50M DAU, 11.5M paid subscribers
+- 148 new AI-powered courses in April 2025
+- Lesson: Gamification, AI, and a large free tier can support profitability at 2% conversion.
 
 ### Patterns in Successful EdTech Seed Rounds, 2024–2026
 
-1. **AI-native > AI-enhanced:** Products built around AI, rather than adding it as a Feature, command twice the valuation.
-2. **Measurable outcomes:** Track retention, learning gains, and time to Competency rather than vanity metrics.
-3. **Teacher and learner adoption first:** Build traction through word of mouth rather than paid marketing.
-4. **Start in a niche, then expand:** Start with a narrow focus and expand after you establish PMF.
+1. **AI-native > AI-enhanced:** Products built around AI, rather than products with AI as a feature, command twice the valuation.
+2. **Measurable outcomes:** Track retention, learning gains, and time to competency, not vanity metrics.
+3. **Teacher and learner adoption first:** Build traction through word of mouth, not paid marketing.
+4. **Niche → expand:** Start with a narrow focus and expand after you reach PMF.
 
 ---
 
 ## 15. EdTech-Specific Requirements (2026)
 
-> Sources: Qubit Capital, Educate-Me, WeAreFounders, Data-Mania
+> Sources: Qubit Capital, Educate-Me, WeAreFounders, Data-Mania.
 
-### 15.1. Pedagogical Market Fit (PMF-edu) Is Essential
+### 15.1 Pedagogical Market Fit (PMF-edu) — Required
 
-In 2026, EdTech investors use external learning scientists to assess product effectiveness. Startups that cannot demonstrate effectiveness face a **30–50% valuation discount**.
+In 2026, EdTech venture investors use external learning scientists to assess product effectiveness. Startups without evidence of effectiveness face a **30–50% valuation discount**.
 
-**What you need:**
+**What investors require:**
 - Pre- and post-tests with a control group
 - Measurable learning outcomes, not engagement metrics
-- Pilot results: participant count, percentage skill gain, and retention rate
-- Teacher or instructor testimonials backed by qualitative and quantitative evidence
+- Pilot results: number of participants, percentage improvement in skills, and retention rate
+- Teacher or instructor testimonials with qualitative and quantitative evidence
 
 **Distinction:** PMF-edu ≠ PMF. See ECO.D.007.
 
-### 15.2. Fundraising Timing — Seasonality
+### 15.2 Fundraising Timing — Seasonality
 
-EdTech investors do most of their deals in **Q3, Q4, and early Q1** (July through December, plus January).
+EdTech investors concentrate deal-making in **Q3–Q4 and the start of Q1** (July through December, plus January).
 
-**Tactic:** Start outreach at least **8 months before you run out of cash** to catch peak dealmaking periods.
+**Tactic:** Start outreach **at least 8 months before your cash runs out** so you can reach investors during peak deal-making periods.
 
-### 15.3. 2026 Trends: AI + Workforce Upskilling
+### 15.3 2026 Trends: AI + Workforce Upskilling
 
 Investors prioritize:
-- **AI integration** (AI that improves learning outcomes, not a ChatGPT wrapper)
-- **Job-Aligned Workforce Upskilling** (corporate training and reskilling)
-- **Active Learning** (deliberate Practice, not content consumption)
+- **AI integration:** Use AI to improve learning outcomes, not just to wrap ChatGPT.
+- **Job-Aligned Workforce Upskilling:** Corporate training and reskilling.
+- **Active Learning:** Deliberate practice, not content consumption.
 
-### 15.4. Seed and Series A Stay Strong as Mega-Rounds Cool
+### 15.4 Seed and Series A Stay Strong While Mega-Rounds Cool
 
-Global EdTech VC funding stabilizes at $12.6B in 2026. Seed and Series A remain strong for companies with sound fundamentals. Mega-rounds ($50M+) have cooled.
+Global EdTech venture funding stabilizes at $12.6B in 2026. Seed and Series A funding remains strong for companies with sound fundamentals. Mega-rounds ($50M+) have cooled.
 
 ---
 
 ## 16. EdTech Unit Economics — Benchmarks (2026)
 
-> Sources: WeAreFounders, Data-Mania, Averi.AI, Proven SaaS
+> Sources: WeAreFounders, Data-Mania, Averi.AI, Proven SaaS.
 
-| Metric | EdTech 2026 | SaaS Average | Notes |
-|--------|-------------|--------------|-------|
-| **Monthly churn** | 9.6% | 3–5% | Highest among SaaS verticals (38x the enterprise rate of 0.25%) |
-| **NRR** | >106% | >110% | NRR above 106% correlates with 2.5x faster growth. |
+| Metric | EdTech 2026 | SaaS average | Comment |
+|--------|-------------|--------------|---------|
+| **Monthly churn** | 9.6% | 3–5% | Highest among SaaS sectors (38x the enterprise rate of 0.25%) |
+| **NRR** | >106% | >110% | NRR above 106% corresponds to 2.5x faster growth. |
 | **Expansion revenue** | 40% of new ARR | 30% | Key to growth when churn is high |
-| **CAC** | $1,143 average | $800–1,200 | Best-in-class education benchmark: $42 with a 3.8-month payback |
+| **CAC** | $1,143 average | $800–$1,200 | Best-in-class education benchmark: $42 with a 3.8-month payback period |
 | **LTV:CAC** | >3:1 | >3:1 | Healthy |
-| **CAC payback** | 6.8 months (median) | 12 months | A 3.8-month payback in the education segment means faster profitability. |
-| **Visitor-to-trial conversion** | 10.3% | 7–10% | EdTech-specific benchmark |
-| **Seed → Series A progression** | 12% (2023) | — | Down from 41% in 2020. Evidence matters more than potential. |
+| **CAC payback** | 6.8 months median | 12 months | A 3.8-month payback period in EdTech supports faster profitability. |
+| **Visitor-to-trial** | 10.3% | 7–10% | EdTech-specific |
+| **Seed → Series A graduation** | 12% (2023) | — | Down from 41% in 2020. Investors favor proof over potential. |
 
 **Failure modes:**
-- FM.FR.019: Ignoring 9.6% churn in the financial model leads to unrealistic forecasts.
-- FM.FR.020: Without an expansion revenue strategy, churn erodes growth.
+- FM.FR.019: Ignoring 9.6% monthly churn in the financial model produces unrealistic forecasts.
+- FM.FR.020: Without an expansion revenue strategy, churn eats into growth.
 
 ---
 
-## 17. TODO
+## 17. TODO (Future Additions)
 
-- [ ] Method: Term sheet negotiation tactics
-- [ ] Method: Monthly or quarterly investor update Template
-- [x] ~~SOTA: Updated EdTech funding data for Q1 2026~~ → §15 + §16
-
----
-
-> Reference Template: `SPF/pack-template/03-methods/_method-card-template.md`.
+- [ ] Method: term sheet negotiation tactics
+- [ ] Method: monthly or quarterly investor update template
+- [x] ~~SOTA: latest EdTech funding data for Q1 2026~~ → §15 + §16
 

@@ -1,5 +1,5 @@
 engine_commit: 25d6f5caaffb88f0f04e7b06d1768dd3c6de1650
-generated_at: '2026-12-19T16:33:20Z'
+generated_at: '2026-12-19T16:46:20Z'
 files:
   README.md: af820ac082c51ab3e93eaa8d5a3c8506467f2871f481b087962526c3ec6106a9
   ontology.md: bed779392377043cd713b4a3d6769d38bcb2389af7ab94b329a8fd3a2edcb9c0
@@ -16,23 +16,23 @@ files:
   pack/ecosystem/02-distinctions/ECO.D.008-freemium-paid-vs-free-core.md: dccead85dafce5e07250dd130e57ae2f2267600c24491e03dad80cdb872be57f
   pack/ecosystem/02-distinctions/ECO.D.009-certification-as-value-driver-vs-product.md: 8a64348af373e3787291e3c789e9cb19f711c92ec1cce0eae74702e8a232821f
   pack/ecosystem/02-distinctions/ECO.D.013-cac-referral-vs-loyalty-budget.md: b03983957088cb1e9a2771aac02ea9fda3fad0c5c0c191f2fb4ef8e928c2b9eb
-  pack/ecosystem/02-distinctions/ECO.D.021-no-memory-vs-foreign-memory.md: 7254869c7a7d18a26e52024e2fecbff2ad8e38305ead86aeaa1e202f46ea9d49
-  pack/ecosystem/02-distinctions/ECO.D.022-status-message-vs-converting-message.md: 4dbc938fa80ceb6d8422f38d545f618e5256b19ed6acfe9a337e8037d5a24731
-  pack/ecosystem/02-distinctions/ECO.D.023-tuition-payment-vs-product-demand.md: 5333a01c189077ee2a2baaced4e5f534c468e5657bc6100e17b4e0a4bb5cc84e
-  pack/ecosystem/02-distinctions/ECO.D.024-monotonic-milestone-vs-periodic-aggregate.md: cc567377019a4058bd0b61168c1aa8cabbfc596fbc47b59f6483fae091bd6254
+  pack/ecosystem/02-distinctions/ECO.D.021-no-memory-vs-foreign-memory.md: 24ae350bdfc725995a7321ab7e6542024b52fab147cde1d4fe0e420008a63310
+  pack/ecosystem/02-distinctions/ECO.D.022-status-message-vs-converting-message.md: 51c94c64c13a9360f207c04b4f1a8f0ad4d30a2a5b113cadc65729f7ba8e6a9a
+  pack/ecosystem/02-distinctions/ECO.D.023-tuition-payment-vs-product-demand.md: 0807395230ce2b1e1deafe12aeed4d89eae1e6b573b8a536ac65e6f043d397ab
+  pack/ecosystem/02-distinctions/ECO.D.024-monotonic-milestone-vs-periodic-aggregate.md: 9e88ba740090da527248a9982bef4b39f71a403247a8c7abf4cb4478e46bf9e2
   pack/ecosystem/02-distinctions/ECO.D.025-minimal-sufficient-intervention-vs-ongoing-guidance.md: 86f2d9451599268f0cd8ad41ec3e2a045fb79dd351d65af5523eb64ca54e2558
   pack/ecosystem/02-distinctions/ECO.D.026-ai-completed-task-vs-human-mastered-method.md: 5c930b42c0ca5ab4a68d59bf52bf2300a69ec1bb62e8ae9d0c38369c1a78656c
   pack/ecosystem/02-distinctions/ECO.D.027-taxonomy-crosswalk-vs-contradiction.md: 26603ffe4b9e4893a6d6332631c3d5c1d687a4fe8bd1316c91f3fd4a7510d264
   pack/ecosystem/02-distinctions/ECO.D.036-imya-produkta-i-podzagolovok.md: 8601de1a6523d45d2f4d48a88327d2d834d33026b0abee2c75011cb0389ba5f1
   pack/ecosystem/02-distinctions/ECO.D.037-method-author-vs-description-author.md: 2cf94a5b216695273fe44ffb5b1f2fc182d171e1c8c10cc0f5d4281030139432
-  pack/ecosystem/02-domain-entities/ECO.ARCH.001-ecosystem-architecture.md: e019127844bf2dd41cd7477f4c6b55574f70b74df994c9a1b426d1c47143d459
-  pack/ecosystem/02-domain-entities/ECO.ARCH.002-digital-twin-binding-rule.md: 61c33f24d2f9a0c2f23280e459085404111dab9ee5b0a4ad44b664f3cd07d3c6
-  pack/ecosystem/02-domain-entities/ECO.ARCH.003-work-to-system-description-rule.md: e5ece54da5c7ff679b3b3dca23a13e536f3dd42cd451de61831974776b03b85b
-  pack/ecosystem/02-domain-entities/ECO.CONCEPT.001-ecosystem-concept.md: a2bccfecba5bad182c8953b88a37411f5495b9bda837bcd47900a5895dfc668a
+  pack/ecosystem/02-domain-entities/ECO.ARCH.001-ecosystem-architecture.md: c0f956c09b9d0dbcdf81b2d7973d901c73b4d46957b5d870f35e8dd0eeb92537
+  pack/ecosystem/02-domain-entities/ECO.ARCH.002-digital-twin-binding-rule.md: 030a8513f96a4384defb9b14cf41298bc442ed21efe7d631e228ac3df14ad945
+  pack/ecosystem/02-domain-entities/ECO.ARCH.003-work-to-system-description-rule.md: 26837376c6e964ee53a15b3eb41979f8d0905bc8f01734809fb8f73e3f12d24f
+  pack/ecosystem/02-domain-entities/ECO.CONCEPT.001-ecosystem-concept.md: e885844e78cd2583b4b29b3c73591f4ccf31497044d372da56afcfb85dad988c
   pack/ecosystem/02-domain-entities/ECO.CONCEPT.002-creators-manifesto.md: b8dc8b4712276d7d24bf3ca566569ad6d338f0f7470e02711e080a81c7fc5d60
   pack/ecosystem/02-domain-entities/ECO.PIPE.001-promotion-pipeline.md: 834195a1b9e01b4bd05e914f1d7d2dc22f148eeff713cd702beb6b3a71baef8e
   pack/ecosystem/02-domain-entities/ECO.PIPE.002-production-pipeline.md: 808148b9fb722f02f56187ea9084e82f5d9d2e5f6afdc8a02be7671aab4cd4fb
-  pack/ecosystem/02-domain-entities/ECO.PRIN.001-ecosystem-principles.md: 94bf17378164424546df4d595ea91536f9b7280e969e63b96a3d4a73f3cc7f98
+  pack/ecosystem/02-domain-entities/ECO.PRIN.001-ecosystem-principles.md: 798fced442647ad87d7409c75753766f14681f15ee4216d4e66a499f4277c3b8
   pack/ecosystem/02-domain-entities/ECO.ROLE.001-ecosystem-roles.md: d1930963e4afd478cbc960d1d6e9b3942196ca72893e07f996fe3a45ef7974ad
   pack/ecosystem/02-domain-entities/ECO.SC.003-promotion-service.md: b30e563778ef6d86ccfbffbd18baaeb50ceb05fa0ff2640343765101a30a446e
   pack/ecosystem/02-domain-entities/ECO.SC.004-value-without-registration.md: fd4d7cdd09814572bf8e5359b0268e79619bec64f3d00691c285eb518dc16b49
@@ -40,8 +40,8 @@ files:
   pack/ecosystem/02-domain-entities/ECO.SC.006-paid-access-non-portable-contribution.md: c90753d15514d756a08fbb5c0a02af0fdb2261ff91aa57f8ac58932538265867
   pack/ecosystem/02-domain-entities/ECO.SC.007-author-keeps-authorship.md: 70a36ce256ff47ecf550f78a40780d4ecad64157aa913c1fa0b51571e245443a
   pack/ecosystem/02-domain-entities/ECO.SC.008-organization-gets-role-conveyor.md: 5a45a3c194d8cec8abd2dd0582b5a50646c53533870f7e1d1b0d6ba9ae2f90cf
-  pack/ecosystem/02-domain-entities/ECO.SC.009-not-alone-on-the-path-of-development.md: 71a5a4eb5d2298a016bccd795039e365294c3f9a4577c47729b346357eadb4fd
-  pack/ecosystem/02-domain-entities/ECO.SC.010-teach-culture-of-work-with-ai.md: 14d90c313bacce02be8053fca4ed362c414fce4a7a64180118872a30c11ca049
+  pack/ecosystem/02-domain-entities/ECO.SC.009-not-alone-on-the-path-of-development.md: 387400923260c455dfb357fedce1bd3038d763f3c4ca3ed28859fc4ed0e15279
+  pack/ecosystem/02-domain-entities/ECO.SC.010-teach-culture-of-work-with-ai.md: f828fc573c10eb8695cadea5db59234cd8e3007fcf567d9437951451f1739488
   pack/ecosystem/02-domain-entities/ECO.SYS.001-lead.md: 9a5ca2d9b8abb3632e12ab6bac4ca7980bc1a77187a3d85a34fc76fc68f5bbc6
   pack/ecosystem/02-domain-entities/ECO.SYS.002-community.md: c32529d247cf5a429f344177a6967afb32d1782488da4b00d56a409b3f087650
   pack/ecosystem/02-domain-entities/ECO.SYS.003-community-member.md: 4b3cde5a67cf126422a43108e209702b593889943b7f57f190070f0043795b00
@@ -51,7 +51,7 @@ files:
   pack/ecosystem/02-domain-entities/business/ECO.SC.001-payment-receipt.md: f1afa8a426c0b6d29ae204b86c2a062b67dfc95da7e1b139a53385aedb607bf9
   pack/ecosystem/02-domain-entities/business/ECO.SC.002-refund-policy.md: bee3106fd72e260cb3311a063797f694ac6068997ae18e3e97ff29f3b04a10fa
   pack/ecosystem/02-domain-entities/business/README.md: a9c9a11b4809332666a2560d3134961bede2d03dab8d0c477bc8abe4c4779854
-  pack/ecosystem/03-methods/ECO.M.001-fundraising.md: d0c041b20d78b486f3e4ab45fc464c1d78cb8ba9627f187b9b70b1ae81ba71be
+  pack/ecosystem/03-methods/ECO.M.001-fundraising.md: 11cbd231ff3f07edd9a67e60d9bf444db9b0cd2ccfcf0191d9e43f478afb737d
   pack/ecosystem/03-methods/ECO.M.002-canvas-selection.md: e26c23528a7363f5d892d9ff925784e3811822676fc72a091b314ae44fc67225
   pack/ecosystem/03-methods/ECO.M.003-jtbd-vpc.md: 70798917989e5cffa22dbef996355cb3af82a1d4f9c7c037ad0d65d9e06fd0ac
   pack/ecosystem/03-methods/ECO.M.004-gtm-strategy.md: 9ce5b5e090f4e3591412eb0ae4d7243de47802a26d67205bc08e38aeadb94ca7
@@ -79,7 +79,7 @@ files:
   pack/ecosystem/03-methods/ECO.M.026-audience-segment-description-13-blocks.md: 0161c2234a6eb0e937498ab88aa8d5b95a41b209a726bac1ac8db82f56811d5c
   pack/ecosystem/03-methods/ECO.M.027-benchmark-showcase-specific-competitor.md: b08ec95c46a440615b61a1d5388bd2d479a499dd2b94efe60f33ce957b9f5825
   pack/ecosystem/03-methods/ECO.M.028-signal-based-outbound.md: 65acc6420c88695df169492f71def45c7d33e9214acec46a4a20ad6e822574e3
-  pack/ecosystem/03-methods/ECO.M.029-five-step-corporate-client-qualification.md: c22ea7f56468fafecffbb9bcc31fe41b6c0fdf286ec95e237b58a281fea04dbc
+  pack/ecosystem/03-methods/ECO.M.029-five-step-corporate-client-qualification.md: e934133797026880655891c7f029682f45dffa8bc940ef9b8abb9c676c71fb26
   pack/ecosystem/03-methods/ECO.M.030-triangulation-sale-vs-mechanism-vs-reproducibility.md: 118527e231c65c27bc3ccac3751df2fee9b139072f82e6c2fca0e1dfd9f56aa3
   pack/ecosystem/03-methods/ECO.M.031-launch-readiness-gate-four-conditions.md: e4a1210926c1c7cbf770bd0f0da0326798402a97ad6a4f4cce3a6fb89fe587b9
   pack/ecosystem/03-methods/ECO.M.032-ecosystem-design.md: e327f26c5bacb342dd645cef25671d8e8c6e80913548ff2132b6c70f83a3f342
@@ -97,7 +97,7 @@ files:
   pack/ecosystem/06-sota/ECO.SOTA.006-edtech-regulatory-2025-2026.md: 4647037098f1bc86ff445991ff90236186d340691f5dd3a920291c0144b044ae
   pack/ecosystem/06-sota/ECO.SOTA.007-remote-first-teams-2025-2026.md: 18d03d997358cb309b3bab95b3c12fb9141306abbcb72d85059dc8558519ee66
   pack/ecosystem/07-map/ECO.MAP.001.md: 11a74ec5dcc0ee3687dd75b4d0183b8eed1a0773f0434f680bb73da025d07647
-  pack/ecosystem/07-map/ECO.MAP.003-five-documents.md: 0ffab153f4b6c999e7dc5f734dc19d8c9a69638557b6c3b5659ae7a6368588ef
+  pack/ecosystem/07-map/ECO.MAP.003-five-documents.md: 786298170723a20e409c63c9a097c8b6b326ae0755d8db2d3d09d71f086427a4
   pack/ecosystem/07-map/ECO.MAP.004-attention-objects-index.md: 2bc6d0f98f8efabeff8da5166328225b2dea2c1c1476e6324e442222b688e1b3
   pack/ecosystem/07-map/ECO.MAP.BIND.001-pack-to-db.md: bf451b75784c9f2c1f92b184925f2fc2c96d69fca7127292e9b36fed0d149310
   pack/ecosystem/07-map/s2r-view.md: 4c6b27e1f5ca329fbfebce3b102b42e3e42af87ff0ebe2a43175b11484c09df7
