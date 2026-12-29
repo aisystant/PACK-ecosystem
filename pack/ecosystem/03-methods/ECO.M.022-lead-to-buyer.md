@@ -11,9 +11,9 @@ related:
 s2r_families:
 - F1
 status: draft
-summary: Method for moving a Lead from the “completed first contact” state to the
-  “buyer” boundary state, when the Lead’s view of the world or of themselves changes
-  (System 1)
+summary: A method for moving a Lead from 'completed first contact' to the 'buyer'
+  boundary state—the point when the Lead changes how they see the world or themselves
+  (head of promotion, system 1)
 type: method
 valid_from: 2026-07-10
 ---
@@ -22,48 +22,48 @@ valid_from: 2026-07-10
 
 ## 1. Definition
 
-This Method moves a Lead (`ECO.SYS.001`, state 2, “completed first contact or diagnostic assessment”) to the “buyer” boundary state. This is the point at which the Lead exits the system by deciding to buy or join. The Method focuses on communicating the offer and changing how the Lead sees the world or themselves.
+This method moves a Lead (`ECO.SYS.001`) from state 2 (“completed first contact or diagnosis”) to the “buyer” boundary state. This is the point at which the Lead exits the Lead system and decides to buy or join. The head of promotion describes the method as “getting the message across and changing how the Lead sees the world or themselves.”
 
 ## Forces
 
-_(Optional) The competing pressures this Method balances._
+_(Optional) The competing pressures the method balances._
 
 | Force | Tension |
 |-------|---------|
-| Clear limits on what the Pack models ↔ the temptation to explain the psychological mechanism | The Method identifies the transition point. §4 explicitly excludes the mechanism behind the decision, including the marketing funnel and the psychology of choice. Maintaining that distinction takes deliberate effort. |
-| A lean model with no extra entity ↔ the operational convenience of a buyer object | As §5 explains, the Pack does not define `ECO.SYS.004-buyer`. The transition is a composite event (`#11 lead.CLAIM` + `#3 payment.PAYMENT`), not a persistent entity. A buyer object would, however, be convenient for CRM and reporting. |
-| A broadly applicable Method ↔ only one verified example | §2 defines the input and output in terms of `ECO.SYS.001`, but §3 gives only one instance-level example. |
+| A clear boundary for what the pack models ↔ the temptation to explain the psychological mechanism | The method identifies the transition. Section 4 explicitly excludes how the Lead makes the decision, including the marketing funnel and the psychology of choice. Keeping those out of scope takes deliberate effort. |
+| Keeping the model lean ↔ the convenience of having an object to work with | Section 5 specifies that the model does not create `ECO.SYS.004-buyer`. The transition is a composite event (`#11 lead.CLAIM` + `#3 payment.PAYMENT`), not a persistent entity. A buyer object would be more convenient for CRM and reporting. |
+| A general method ↔ only one verified example | Section 2 defines the input and output for `ECO.SYS.001` in general, but Section 3 gives only one instance-level example. |
 
 ## 2. Input and output
 
-- **Input:** A Lead in state 2 (completed first contact). The Lead may also have passed the communication quality check (`ECO.M.024-lead-persona-verification`, `may`).
-- **Output:** The instance exits `ECO.SYS.001` at the “buyer” boundary state. The Pack does not model the buyer as a separate System. See `ECO.SYS.001-lead.md §Boundary states`.
+- **Input:** A Lead in state 2 (completed first contact). The Lead may also have passed a communication quality check (`ECO.M.024-lead-persona-verification`, `may`).
+- **Output:** The instance leaves `ECO.SYS.001` and reaches the “buyer” boundary state. This state is not a separate system in the pack. See “Boundary states” in `ECO.SYS.001-lead.md`.
 
 ## 3. Instance-level example (level 1)
 
-The Systematic Practice Marathon is the first paid step. It starts to change how the Lead sees the world or themselves (System 1). In the Personal Development domain, a composite trigger for the automated Onboarding sequences implements this Method.
+The Systematicity Marathon is the first paid step. It starts to change how the Lead sees the world or themselves (head of promotion, system 1). A composite trigger for the automated onboarding sequences implements the method in the Personal Development (LR) domain.
 
-## 4. What it does not cover
+## 4. Out of scope
 
-- The exact mechanism behind the Lead’s decision, including the marketing funnel and the psychology of choice. These are operational concerns outside the scope of the Pack model.
-- The next transition, “buyer → Community Member.” A separate Method covers it: `ECO.M.023-buyer-to-member`.
-- A database bridge to a subscription or payment table, if such a table is added.
+- The exact decision-making mechanism, including the marketing funnel and the psychology of choice. This falls outside what the pack models and belongs to the head of promotion's operational remit.
+- The later transition from “buyer” to “community member.” The separate method `ECO.M.023-buyer-to-member` covers it.
+- The bridge to the database, including any future subscriptions or payments table. This belongs to the related work.
 
 ## 5. Open questions — resolved on 11 July 2026
 
-The Gap Matrix (`ECO.MAP.BIND.001-pack-to-db.md`, §Gap Matrix, item 1) found no separate buyer table in Neon outside the existing `ECO.SYS.001/002/003` model. The database represents the transition as a composite event, `#11 lead.CLAIM` + `#3 payment.PAYMENT(succeeded)`, rather than as a persistent entity. The Pack does not define `ECO.SYS.004-buyer`. The Method still ends at the named boundary of `ECO.SYS.001`, which now has an explicit database equivalent.
+The gap matrix (`ECO.MAP.BIND.001-pack-to-db.md`, “Gap Matrix,” item 1) found no separate “buyer” table in Neon that the existing `ECO.SYS.001/002/003` model fails to account for. The database represents the transition as a composite event, `#11 lead.CLAIM` + `#3 payment.PAYMENT(succeeded)`, not as a persistent entity. The model does not add `ECO.SYS.004-buyer`. The method's output remains a named boundary of `ECO.SYS.001`, now with an explicit database equivalent.
 
 ## Bias-Annotation (tentative)
 
-Tentative — this card is still a draft. Practice has not yet validated it.
+Tentative — this card is still a draft and has not yet been calibrated through practice.
 
 | Bias | Direction of distortion |
 |------|--------------------------|
-| Treating the example as the boundary | Readers may take the specific example in §3 as the definition of the Method and overlook the general boundary of `ECO.SYS.001` in §2. They may read the Method as the Systematic Practice Marathon rather than as a general pattern. |
-| Focusing on implementation instead of the Method | The composite event in §5 (`payment.PAYMENT succeeded`) can draw attention to database mechanics and away from the question in §1 and §3: what changes in how the Lead sees themselves or the world? |
-| Overlooking what the Method does not cover | Practitioners may bring the psychology of choice back into scope despite its explicit exclusion in §4. It can be more engaging and easier to grasp than a formal boundary state. |
+| Mistaking the example for the boundary | Readers may take the Systematicity Marathon example in Section 3 as the definition of the method, rather than looking to the general `ECO.SYS.001` boundary in Section 2. |
+| Focusing on the implementation instead of the method | The composite event in Section 5 (`payment.PAYMENT succeeded`) can draw attention to database mechanics and away from the question in Sections 1 and 3: what changes in how the Lead sees themselves or the world? The head of promotion focuses on that change. |
+| Underestimating what is out of scope | Practitioners may drift back to the psychology of choice even though Section 4 excludes it. It is more engaging and easier to grasp than the formal definition of a boundary state. |
 
 ---
 
-> Card format reference: `SPF/pack-template/03-methods/_method-card-template.md`.
+> 23 July 2026 — The card moved to the expanded format (Forces + Bias-Annotation). Format reference: `SPF/pack-template/03-methods/_method-card-template.md`.
 

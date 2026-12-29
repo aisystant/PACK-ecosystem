@@ -14,8 +14,8 @@ related:
 s2r_families:
 - F1
 status: draft
-summary: A potential ecosystem participant who has not yet bought or joined. The Lead
-  is an object system with a traceable state throughout the Promotion Funnel.
+summary: A potential ecosystem participant who has not yet bought or joined, modeled
+  as a system with a traceable state throughout the Promotion Funnel
 type: sys
 valid_from: 2026-07-10
 ---
@@ -26,59 +26,59 @@ valid_from: 2026-07-10
 
 ## Owner
 
-The Head of Promotion (`DP.ROLE.082`) owns the domain content: Lead types and reasons why transitions do not complete. The Head of Promotion makes structural changes, such as revising this schema or adding top-level states, only through the R5 Architect.
+The head of promotion (`DP.ROLE.082`) owns the domain content: lead types and reasons why a transition does not complete. The head of promotion can change the system structure, including this schema and its top-level states, only through the R5 Architect.
 
 ## Instance level
 
-`instance_level: yes` — Lead instances exist in the Neon database.
+`instance_level: yes` — the Lead system has instances in the Neon database.
 
 ## States
 
-| # | State | Description | Entry/exit point |
-|---|-------|-------------|------------------|
-| 1 | **cold** | Has not interacted with the ecosystem | System entry (Lead creation) |
-| 2 | **completed first contact or diagnostic assessment** | Has interacted with the ecosystem, for example through the Navigator Bot or the R28 Diagnostician, but has not bought anything | Transition `1→2` — apply the communication verification method here |
-| 3 | **buyer** *(boundary state)* | Has decided to buy or join | Transition `2→3` — exit from ECO.SYS.001 via `ECO.M.022-lead-to-buyer` |
+| # | State | Description | Entry or exit point |
+|---|-----------|----------|---------------------|
+| 1 | **cold** | Has not interacted with the ecosystem | Enters the system when a lead instance is created |
+| 2 | **completed first contact or diagnosis** | Has interacted with the ecosystem, for example through the Navigator Bot or the R28 Diagnostician, but has not bought anything | The communication verification method applies at transition `1→2` |
+| 3 | **buyer** *(boundary)* | Decides to buy or join | Transition `2→3` exits ECO.SYS.001 through `ECO.M.022-lead-to-buyer` |
 
-State 3 is a **boundary state** (see Boundary states below). The instance leaves the Lead system and enters an intermediate state before reaching `ECO.SYS.002` or `ECO.SYS.003`.
+State 3 is a **boundary state** (see Boundary states below). The instance leaves the Lead system and enters an intermediate stage before `ECO.SYS.002` or `ECO.SYS.003`.
 
 ## Boundary
 
-**In scope:** Any contact with the ecosystem before a purchase or membership begins, regardless of the channel (marketing, one-on-one contact with a Mentor, or organic discovery).
+**In scope:** any contact with the ecosystem before a purchase or membership begins, regardless of the channel (marketing, one-on-one mentoring, or organic discovery).
 
 **Out of scope:**
-- A buyer who has decided to buy is outside ECO.SYS.001 (see Boundary states).
-- A Community Member (`ECO.SYS.003`) belongs to a different system, with a different role and set of methods.
-- A separate classification of why Leads decline or drop out remains in the Backlog for conversion metrics.
+- A buyer who decides to purchase is already outside ECO.SYS.001 (see Boundary states).
+- A Community Member (`ECO.SYS.003`) belongs to a different system, plays a different role, and uses a different set of methods.
+- A separate classification of why leads decline or drop out remains in the backlog for conversion metrics.
 
 ## Boundary states
 
-**Buyer (exit state of `ECO.M.022-lead-to-buyer`).** On 11 July 2026, the decision was to treat Buyer as a named boundary state, not a separate Pack system. Neon has no separate buyer table. The transition uses a composite event: `#11 lead.CLAIM` + `#3 payment.PAYMENT(succeeded)`, immediately followed by `#4 subscription.CONTRACT`. The Pack does not define `ECO.SYS.004-buyer`.
+**Buyer (output state of `ECO.M.022-lead-to-buyer`).** On 11 July 2026, the pack owner decided to treat buyer as a named boundary state, not a separate system in the pack. The pack-to-database gap matrix (`07-map/ECO.MAP.BIND.001-pack-to-db.md`, Gap Matrix, item 1) identifies no buyer table in Neon that falls outside `ECO.SYS.001/002/003`. The transition uses the composite event `#11 lead.CLAIM` + `#3 payment.PAYMENT(succeeded)`, immediately followed by `#4 subscription.CONTRACT`. The pack does not define `ECO.SYS.004-buyer`.
 
-The database event sequence supports the model in `ECO.SC.003`: three object systems (Lead, Community, Community Member) and two funnels.
+The database mapping confirms the structure described in `ECO.SC.003`: three systems that model objects (Lead, Community, and Community Member) and two funnels.
 
 ## Invariants
 
-1. Every Lead who enters the Promotion Funnel has a traceable state throughout the funnel (see the invariant in `ECO.SC.003`).
-2. The transition from `cold` to `completed first contact or diagnostic assessment` requires an explicit interaction method, such as a marketing trigger, contact with a Mentor, or organic discovery. A Lead does not advance on its own.
-3. Transition `2→3` (to buyer) is irreversible within ECO.SYS.001. The Lead does not return to the cold or warm state. Renewed interest after a refusal requires a new Lead instance or explicit reactivation. The Pack does not yet formalize this process.
+1. Every lead that enters the Promotion Funnel has a traceable state throughout the funnel (see the Invariant section of `ECO.SC.003`).
+2. The transition `cold → completed first contact` requires an explicit interaction method, such as a marketing trigger, a mentor interaction, or organic discovery. A lead does not change state on its own.
+3. Transition `2→3` (to buyer) is irreversible within ECO.SYS.001. A lead does not return to a cold or warm state. Renewed interest after a refusal requires a new lead instance or explicit reactivation. The system does not yet formalize this case.
 
 ## Methods
 
 | Method | Transition | File |
-|--------|------------|------|
-| `ECO.M.022-lead-to-buyer` | `2` (first contact complete) → `3` (buyer, boundary state) | `03-methods/ECO.M.022-lead-to-buyer.md` |
-| `ECO.M.024-lead-persona-verification` | No state transition. Checks communication quality during transitions `1→2` and `2→3`. | `03-methods/ECO.M.024-lead-persona-verification.md` |
+|-------|---------|------|
+| `ECO.M.022-lead-to-buyer` | `2 (completed first contact) → 3 (buyer, boundary state)` | `03-methods/ECO.M.022-lead-to-buyer.md` |
+| `ECO.M.024-lead-persona-verification` | Checks communication quality at transitions `1→2` and `2→3` without changing the state | `03-methods/ECO.M.024-lead-persona-verification.md` |
 
 ## Related systems
 
-- `ECO.SYS.002-community.md` — A Lead reaches the Community through `ECO.M.023-buyer-to-member`, rather than directly from ECO.SYS.001.
-- `ECO.SYS.003-community-member.md` — The adjacent system for Community Member status.
-- `ECO.PIPE.001-promotion-pipeline.md` — Manages the Lead's entire path using the methods of this system.
+- `ECO.SYS.002-community.md` — a lead reaches Community indirectly through `ECO.M.023-buyer-to-member`, not directly from ECO.SYS.001.
+- `ECO.SYS.003-community-member.md` — the adjacent system that models Community Member status.
+- `ECO.PIPE.001-promotion-pipeline.md` — the Promotion Funnel coordinates the lead's full journey through the methods in this system.
 
 ## Scenarios
 
-1. **A Lead interacts with the Navigator Bot but does not buy the Marathon.** The Lead moves from cold to completed first contact or diagnostic assessment and stays in state 2 indefinitely.
-2. **A Marathon Mentor exchanges one-on-one messages with a Lead.** Before sending a message, the Mentor can run `ECO.M.024-lead-persona-verification` (see scenario 3 in `ECO.SC.003`).
-3. **A Lead decides to buy the Marathon.** The Lead makes transition `2→3`, exits ECO.SYS.001 via `ECO.M.022-lead-to-buyer`, and enters the buyer boundary state.
+1. **A lead uses the Navigator Bot but does not buy the Marathon.** The state changes from cold to completed first contact or diagnosis. The lead remains in state 2 indefinitely.
+2. **A Marathon mentor exchanges one-on-one messages with a lead.** Before sending a message, the mentor can run `ECO.M.024-lead-persona-verification` (see scenario 3 in `ECO.SC.003`).
+3. **A lead decides to buy the Marathon.** At transition `2→3`, the lead exits ECO.SYS.001 through `ECO.M.022-lead-to-buyer` and enters the buyer boundary state.
 
