@@ -4,13 +4,13 @@
 
 > **Repository type:** `Pack`
 
-> Pack (domain reference) for the Intelligence Development Ecosystem
+> Pack (domain passport) for the Intelligence Development Ecosystem domain
 
 ## What this is
 
-This Pack is the **source of truth** for the Intelligence Development Ecosystem domain. The **Intelligence Development Ecosystem** brings together organizations, people, communities, and technical systems so that people and AI can develop together. It includes the Community of Engineer-Managers, the community, the IT platform, Aisystant Corp, personal and team AI environments, and other participants. The Community of Engineer-Managers is an organization within the ecosystem. The IT platform and IWE are technical components of the ecosystem.
+This pack is the **source of truth** for the Intelligence Development Ecosystem domain. The **Intelligence Development Ecosystem** brings together organizations, people, communities, and technical systems so that people and AI can develop together. It includes the Community of Engineer-Managers, the community, the IT platform, Aisystant Corp, personal and team AI environments, and other participants. The Community of Engineer-Managers is an organization within the ecosystem. The IT platform and IWE are technical components of the ecosystem.
 
-**At the individual level, three systems develop: the person, their AI environment, and the Iron Human, the system they form when they work together. The ecosystem has six levels of analysis: individual, team, organization, community, society, and civilization.** For a full description of the levels and the elements of the ecosystem's culture, see [domain boundaries](pack/ecosystem/01-domain-contract/01A-bounded-context.md).
+**At the individual scale, three systems develop: the person, their AI environment, and the Iron Human, the system they form by working together. The ecosystem has six scales: individual, team, organization, community, society, and civilization.** For a full description of the scales and what the culture includes, see [domain boundaries](pack/ecosystem/01-domain-contract/01A-bounded-context.md).
 
 ## Repository type
 
@@ -32,8 +32,8 @@ PACK-ecosystem/
         │   └── 01B-distinctions.md
         ├── 02-domain-entities/        # Domain entities
         ├── 03-methods/                # Assessment methods
-        ├── 04-work-products/          # Work Products
-        ├── 05-failure-modes/          # Common failure modes
+        ├── 04-work-products/          # Work products
+        ├── 05-failure-modes/          # Common mistakes
         ├── 06-sota/                   # SoTA annotations
         └── 07-map/                    # Relationship maps
 ```
@@ -44,8 +44,8 @@ PACK-ecosystem/
 |---------|-------------|
 | **Ecosystem** | A system of connected components that support intelligence development |
 | **Seamlessness** | The absence of barriers between components |
-| **Component** | A resource, service, or community in the ecosystem |
-| **Development Path** | A Trajectory through the components |
+| **Component** | A resource, service, or community within the ecosystem |
+| **Development path** | A trajectory through the components |
 
 ## Upstream
 
@@ -64,17 +64,17 @@ PACK-ecosystem/
 
 ---
 
-*This Pack follows SPF (Second Principles Framework).*
+*This pack follows SPF (Second Principles Framework).*
 
-## For subscribers (access through the Pack catalog)
+## For subscribers (access through the pack catalog)
 
-A subscription gives you **read-only** access to this Pack. Use `git pull` to get updates. To adapt material, copy it into your own Pack and credit the source.
+The subscription gives you **read-only** access to this pack. Use it without editing it. Get updates with `git pull`. To adapt material, copy it into your own pack and credit the source.
 
 **What to look for (example prompts for your agent):**
-- "How do we position the ecosystem? Find the wording in the ecosystem Pack."
-- "Describe the user journey from first contact to joining the community."
-- "What services and resources does the ecosystem include?"
-- "Find out how our funnel differs from a traditional course."
+- “How is the ecosystem positioned? Find the wording in the ecosystem pack.”
+- “Describe the user's path from first contact to joining the community.”
+- “What services and resources are part of the ecosystem?”
+- “Find out how our funnel differs from a traditional course.”
 
-**What is not here:** presentation techniques (see PACK-rhetoric) and event formats (see the Community of Engineer-Managers pack (not published in English)).
+**What this pack does not cover:** presentation techniques (see PACK-rhetoric) and event formats (see the Community of Engineer-Managers pack (not published in English)).
 

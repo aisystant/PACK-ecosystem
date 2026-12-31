@@ -19,58 +19,58 @@ valid_from: 2026-10-05
 
 # ECO.M.004: Go-to-Market Strategy (GTM)
 
-> **Purpose:** A Method for bringing an ecosystem or product to market, from positioning to acquiring the first paying users.
+> **Purpose:** A method for bringing an ecosystem or product to market, from positioning to acquiring the first paying users.
 
 ---
 
 ## 1. Definition
 
-A GTM strategy is a plan for reaching a product's target audience. It defines who you sell to, which channels you use, what message you deliver, and which sales model you follow.
+A GTM strategy defines how a product reaches its target audience: who to sell to, which channels to use, what message to convey, and which model to follow.
 
-**Distinction:** GTM ≠ marketing plan. A GTM strategy sets the strategic choices: who to sell to, why they buy, and how to reach them. A marketing plan sets out the tactics.
+**Distinction:** GTM ≠ marketing plan. GTM makes the strategic choices: who, why, and how. A marketing plan sets out the activities that put those choices into practice.
 
 ---
 
 ## Forces
 
-_Optional: The competing pressures this Method balances._
+_(Optional) The competing pressures the method balances._
 
 | Force | Tension |
 |-------|---------|
-| PLG (self-service, low ARPU) ↔ Proof-Led Growth/Selling (B2B evidence, high ACV) | §2 Three GTM models: PLG is a baseline requirement for B2C, but it is not enough for B2B deals above $10K ACV. The self-service loop competes for resources with collecting outcome data and developing case studies. |
-| Low-cost organic acquisition (referrals at ~$150 CAC) ↔ fast but expensive paid search (~$800 CAC) | §3 Acquisition channels: Word of mouth costs less but grows slowly. Paid search reaches people faster but costs more. |
-| Differentiation through a new category ↔ clarity through an existing or adjacent category | §4 Positioning: “Do not create a new category unless the payoff is clear.” Weigh the potential advantage of a new category against the lower cost and greater clarity of an existing one. |
+| PLG (self-serve, low ARPU) ↔ Proof-Led Growth/Selling (outcomes data for B2B, high ACV) | §2 Three GTM models: PLG is a baseline requirement for B2C, but it is not enough for B2B deals with an ACV above $10K. The self-serve loop competes for resources with collecting outcomes data and developing case studies. |
+| Low-cost organic acquisition (referrals at ~$150 CAC) ↔ fast but expensive paid search (~$800 CAC) | §3 Acquisition channels: word of mouth drives slower growth at lower cost, while paid search reaches people faster at a higher cost. |
+| Differentiation through a new category ↔ clarity through an existing or adjacent category | §4 Positioning: "Do not create a new category without a clear payoff." A new category can set the product apart, but an existing category costs less to use and is easier for customers to understand. |
 
 ---
 
-## 2. Three GTM models for EdTech (2025–2026)
+## 2. Three GTM Models for EdTech (2025–2026)
 
 | Model | How it works | When it works | Example |
-|--------|------|---------------|--------|
-| **Product-Led Growth (PLG)** | Free product → self-service → conversion to a paid plan | B2C, mass markets, low ARPU | Duolingo, Notion |
+|-------|--------------|---------------|---------|
+| **Product-Led Growth (PLG)** | Free product → self-serve use → conversion to paid use | B2C, mass market, low ARPU | Duolingo, Notion |
 | **Community-Led Growth (CLG)** | Community → trust → adoption → upsell | B2C and B2B, products for specialists | IWE, Replit, Figma |
-| **Proof-Led Growth** | Outcome data → case studies → enterprise deals | B2B, K–12 districts, universities | MagicSchool, Canvas |
+| **Proof-Led Growth** | Outcomes data → case studies → enterprise deals | B2B, K–12 districts, universities | MagicSchool, Canvas |
 
-**State of the art in 2026:** PLG is a baseline requirement, and a free trial is essential. However, PLG is not enough for B2B deals above $10K ACV. Proof-Led Growth is gaining traction: “districts buy outcomes, not software.”
+**State of the art in 2026:** PLG is a baseline requirement (a free trial is essential), but it is not enough for B2B deals with an ACV above $10K. Proof-led growth is gaining traction: "districts buy outcomes, not software."
 
-**Clarification: Proof-Led Selling (PLS)** extends Proof-Led Growth. In PLG, the product convinces users *as they use it*. In PLS, outcome data convinces buyers *before they use the product*. The evidence can include case studies, efficacy reports, and ROI calculators. PLS applies to B2B deals above $10K ACV.
+**Clarification: Proof-Led Selling (PLS)** extends Proof-Led Growth. In PLG, the product convinces users *as they use it*. In PLS, evidence of outcomes convinces buyers *before they use the product*, through case studies, efficacy reports, and ROI calculators. PLS applies to B2B deals with an ACV above $10K.
 
 ---
 
-## 3. Acquisition channels: cost and effectiveness
+## 3. Acquisition Channels: Cost and Effectiveness
 
 | Channel | CAC (B2B SaaS) | CAC (EdTech B2C) | Characteristics |
-|-------|----------------|-------------------|-------------|
-| **Referral / Word of mouth** | ~$150 | ~$30–50 | Most effective. Requires an excellent product. |
-| **Organic / SEO + Content** | $480–940 (long term: $290) | $50–150 | Results compound over time. |
+|---------|----------------|-----------------|-----------------|
+| **Referrals / Word of Mouth** | ~$150 | ~$30–50 | Most effective. Requires an excellent product. |
+| **Organic / SEO + Content** | $480–940 (long term: $290) | $50–150 | Benefits compound over time. |
 | **Paid Search** | ~$800 | $100–300 | Fast but expensive. |
-| **Community events** | $200–500 | $30–100 | High conversion, limited scale. |
-| **Partnerships (B2B)** | $300–600 | — | Work through integrators and LMS platforms. |
+| **Community Events** | $200–500 | $30–100 | High conversion, limited scale. |
+| **Partnerships (B2B)** | $300–600 | — | Through integrators and LMS platforms. |
 
 **EdTech benchmarks:**
-- LTV:CAC ratio: at least 3:1 for sustainable growth; below 2:1 signals a Problem.
-- CAC payback: 3.8 months for top EdTech companies; 12 months is acceptable; more than 18 months is a red flag.
-- Churn (B2B SaaS EdTech): up to 9.6%, above the SaaS average. Prioritize retention.
+- LTV:CAC ratio: at least 3:1 for sustainable growth; below 2:1 signals a problem.
+- CAC payback: 3.8 months for top EdTech companies, 12 months is acceptable, and more than 18 months is a red flag.
+- Churn (B2B EdTech SaaS): up to 9.6%. This exceeds the SaaS average, so prioritize retention.
 
 ---
 
@@ -78,59 +78,59 @@ _Optional: The competing pressures this Method balances._
 
 ### April Dunford — Obviously Awesome (5 Steps)
 
-1. **Competitive alternatives** — What do customers do today instead of using our product?
-2. **Unique attributes** — What can we do that the alternatives cannot?
+1. **Competitive alternatives** — What does the customer do today instead of using our product?
+2. **Unique attributes** — What can our product do that the alternatives cannot?
 3. **Value** — What value do these attributes create?
-4. **Target customers** — Who benefits most from that value?
+4. **Target customers** — Who cares most about that value?
 5. **Market category** — Which category do we compete in?
 
-**Rule:** Do not create a new category unless the payoff is clear. Positioning in an existing or adjacent category costs less and is easier for customers to understand.
+**Rule:** Do not create a new category without a clear payoff. Positioning the product in an existing or adjacent category costs less and is easier for customers to understand.
 
-### IWE positioning statement (example)
+### IWE Positioning Statement (Example)
 
-> IWE is an intellectual work environment for a person or team within the Intelligence Development Ecosystem. It helps people organize their work with AI and supports the development of both the people and the Environment itself.
+> IWE is an Intellectual Work Environment for a person or team within the intelligence development ecosystem. It helps people organize joint work with AI and supports the development of both the people and the environment itself.
 
-The Community of Engineer-Managers is one organization within the ecosystem. Other participants include Aisystant Corp, the Community, and the IT Platform. No single organization or technical System represents the whole ecosystem. The [Domain boundaries](../01-domain-contract/01A-bounded-context.md) describe three Systems at the individual level and six levels of outcomes.
+The Community of Engineer-Managers is one organization within the ecosystem, alongside Aisystant Corp, the community, the IT platform, and other participants. No single organization or technical system constitutes the entire ecosystem. The [domain boundaries](../01-domain-contract/01A-bounded-context.md) describe three systems at the individual scale and six scales of outcomes.
 
-**Hypothesis about the ecosystem's competitive advantage:** The ecosystem can use a shared methodology to connect the development of people, their AI Environments, and the Iron Human Systems they form together. It can turn that methodology into lasting ways of living and working for individuals, teams, and communities, contributing to the culture of society as a whole. Identifying the main Constraint is one Method for doing this work. This statement captures the agreed intent. The actual advantage and its effects require separate evidence.
+**Hypothesis about the ecosystem's competitive advantage:** The ecosystem can use a common methodology to connect the development of people, their AI environments, and the Iron Human systems they form together. It can turn that methodology into lasting ways of living and working for individuals, teams, and communities, contributing to the wider culture. Finding the main constraint is one method used in this effort. This statement records the agreed intent. Separate evidence is needed to show whether the ecosystem achieves the advantage and what effects it produces.
 
 ---
 
-## 5. Procurement timing (B2B EdTech)
+## 5. Procurement Timing (B2B EdTech)
 
-| Segment | Budget cycle | Key windows |
-|---------|-------------|---------------|
-| K–12 districts (US) | Fiscal year: July–June | Outbound: October–March. Budgeting: March–April. |
-| Higher Ed (US) | Academic year: September–May | Decisions for the following year: February–May. |
+| Segment | Budget Cycle | Key Windows |
+|---------|--------------|-------------|
+| K–12 districts (US) | Fiscal year: July–June | Outbound: October–March. Budgets: March–April. |
+| Higher education (US) | Academic year: September–May | Decisions for the following year: February–May. |
 | Corporate L&D | Calendar year | Q4 planning → Q1 procurement. |
 
-**Failure mode:** If you start outbound outreach to K–12 districts after March, you have to wait a full fiscal year.
+**Failure mode:** If you start outbound for K–12 after March, you have to wait a full fiscal year.
 
 ---
 
-## 6. Failure modes (GTM)
+## 6. Failure Modes (GTM)
 
 | ID | Mistake | Consequence |
-|----|--------|-------------|
-| FM.GTM.001 | Feature-led messaging instead of outcome-led messaging | “AI-powered platform” is noise. “We cut time to competency by 40%” is a signal. |
-| FM.GTM.002 | Relying on a single channel and putting the entire budget into paid acquisition | CAC rises without any compounding gains. |
-| FM.GTM.003 | No ideal customer profile (ICP) | The messaging lacks focus, and conversion is low. |
+|----|---------|-------------|
+| FM.GTM.001 | Feature-led messaging instead of outcome-led messaging | "AI-powered platform" is noise. "We cut time to competency by 40%" is a signal. |
+| FM.GTM.002 | Relying on one channel and putting everything into paid acquisition | CAC rises, and the benefits do not compound. |
+| FM.GTM.003 | No defined ideal customer profile (ICP) | Unfocused messaging and low conversion. |
 | FM.GTM.004 | PLG without a retention loop | Free users do not convert. |
-| FM.GTM.005 | A Community without a loop that delivers recurring value | The Community dies out when members stop getting value from it. |
+| FM.GTM.005 | Community without a value loop | The community dies out if members do not get value regularly. |
 
 ---
 
 ## Bias-Annotation
 
-_Optional: Where a Practitioner's attention tends to drift. Failure modes describe what goes wrong. This section describes where attention goes instead._
+_(Optional) Where the practitioner's attention tends to drift. Failure modes describe what goes wrong; this section describes what draws attention away from what matters._
 
 | Bias | Direction of distortion |
 |------|--------------------------|
-| Feature-led messaging is quick to write, but outcome-led messaging requires data | At the deadline, you can pull a feature-led claim like “AI-powered platform” straight from the Roadmap. A claim like “We cut time to competency by 40%” (§6, FM.GTM.001) requires customer cases and figures that may not be available yet. Under deadline pressure, attention shifts to what is ready now. |
-| Practitioners overvalue paid search and undervalue Community acquisition and referrals | When choosing channels (§3), paid search draws attention because it yields fast, visible results that are easy to report. Referrals and Community channels get less attention even though §3 shows that they have lower CAC. |
-| Immediate product metrics take precedence over the customer's calendar | Practitioners focus on internal product metrics and lose sight of the customer's budget cycle (§5). As a result, they start outbound outreach too late. |
+| Feature-led messaging is ready immediately, but outcome-led messaging has to wait for data | At the deadline, you can pull a feature-led line ("AI-powered platform") straight from the roadmap. An outcome-led claim ("We cut time to competency by 40%"; §6, FM.GTM.001) needs customer examples and figures that may not be available yet. Under deadline pressure, attention goes to what is ready now. |
+| Paid search gets too much weight; community and referrals get too little | When choosing channels (§3), practitioners favor paid search because it produces quick, visible results and gives them metrics they can easily report. They give less weight to referrals and community events, even though the CAC figures in §3 show that those channels cost less per customer. |
+| Current product metrics take precedence over the customer's calendar | In §5, attention shifts to internal product metrics and away from the customer's fiscal year and budget calendar. As a result, outbound starts too late. |
 
 ---
 
-> Card format reference: `SPF/pack-template/03-methods/_method-card-template.md`.
+> On 23 July 2026, the card moved to an expanded format (Forces + Bias-Annotation). Format template: `SPF/pack-template/03-methods/_method-card-template.md`.
 

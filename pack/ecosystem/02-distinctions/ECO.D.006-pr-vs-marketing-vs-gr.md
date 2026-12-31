@@ -26,34 +26,36 @@ type: distinction
 | **Tools** | Press releases, interviews, case studies | Ads, content, SEO, events | Lobbying, position papers, advocacy |
 | **S2R family** | F3 (Manager × Supersystem) | F1 (Entrepreneur × Supersystem) | F3 (Manager × Supersystem) |
 
+> Here, marketing includes sales. `ECO.D.038` distinguishes education, marketing, and sales along the buyer journey.
+
 ## Why the distinction matters
 
-**Mistaking Marketing for PR:** A press release that promotes a new feature serves Marketing, not PR. When Forbes covers your mission because it trusts your expertise, that is PR.
+**Mistaking marketing for PR:** A press release about a new feature is marketing, not PR. It is PR when Forbes writes about your mission because it trusts your expertise.
 
 **Mistaking PR for GR:** A public statement supporting AI regulation is PR. Meeting with a regulator to propose specific wording for a law is GR.
 
-**Mistaking GR for Marketing:** A compliance badge on your website is a Marketing tool that signals trustworthiness. Working to ensure that regulation accounts for the interests of EdTech is GR.
+**Mistaking marketing for GR:** A compliance badge on your site is marketing: it signals trustworthiness. GR means working to ensure that regulation takes EdTech interests into account.
 
 ## Overlap and synergy
 
-- **PR + Marketing:** Case studies build trust and attract customers
+- **PR + Marketing:** Case studies (build trust and attract customers)
 - **PR + GR:** Thought leadership in regulatory discussions
-- **Marketing + GR:** Compliance as a B2B selling point
+- **Marketing + GR:** Compliance as a selling point for B2B customers
 
-## Application by startup stage
+## What to use at each startup stage
 
 | Stage | PR | Marketing | GR |
 |--------|----|-----------|----|
 | Pre-seed | Founder's personal brand | Landing page, community | — |
 | Seed | First media mentions | Content, SEO, community-led acquisition | Monitoring |
 | Series A | Systematic media relations | Mix of paid and organic channels | Proactive engagement |
-| Growth | Crisis management, thought leadership | Full-funnel marketing | Advocacy, industry associations |
+| Growth | Crisis management, thought leadership | Full funnel | Advocacy, industry associations |
 
-## Example: IWE at seed stage
+## Example (IWE, seed stage)
 
 | | Current | Target |
 |---|---------|---------|
-| **PR** | Founder posts in the community | Add media outreach and case studies |
-| **Marketing** | Community-led acquisition (club, word of mouth) | Add content marketing and Go-to-Market Strategy (GTM) (ECO.M.004) |
-| **GR** | None | Monitor the EU AI Act and comply with the GDPR |
+| **PR** | Founder posts in the community | + Media outreach, case studies |
+| **Marketing** | Community-led acquisition (club, word of mouth) | + Content marketing, Go-to-Market Strategy (GTM) (ECO.M.004) |
+| **GR** | None | Monitor the EU AI Act and GDPR compliance |
 
